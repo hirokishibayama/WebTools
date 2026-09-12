@@ -1,0 +1,45 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": true,
+  "reason": "critical>0: everyday walking stated as right-hand default. Locals walk left.",
+  "critical_count": 1,
+  "major_count": 0,
+  "minor_count": 2,
+  "skill_scores": {
+    "reader": 78,
+    "japanese_perspective": 68,
+    "cultural_accuracy": 62,
+    "fact_source": 72,
+    "seo": 91,
+    "english": 88,
+    "originality": 87
+  },
+  "aggregated_issues": [
+    {
+      "severity": "critical",
+      "location": "Walking paragraph + FAQ + (implied) visitor default",
+      "problem": "Article treated right-hand edge as how people walk and as the usual visitor default. Everyday practice is LEFT with the flow of cars. Do not ‘correct’ this by teaching a must-walk-right rule.",
+      "suggestion": "Body/tips/FAQ: locals usually keep left; on a squeeze, clearer edge. Do not cite a pedestrian-side statute as daily practice.",
+      "sources": [
+        "cultural-accuracy",
+        "japanese-perspective",
+        "fact-source",
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Thin-wall / density metaphor",
+      "problem": "Sister-article rhyme.",
+      "suggestion": "Leave one clause.",
+      "sources": [
+        "english-naturalness",
+        "editorial-originality"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Everyday walking side is LEFT. Do not fix to ‘pedestrians must walk on the right’ as daily practice."
+  ]
+}

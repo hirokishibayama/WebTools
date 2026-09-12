@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Sleep vs call as who must participate is an Everyday Japan angle, not a reprint of manner posters.",
+    "Platform two-sentences-then-next-train is a frequency-system insight, not Wikipedia.",
+    "Voice memo called out as the same acoustic object is a useful supplement."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Escalator sibling in acoustic paragraph",
+      "problem": "Crowding-manners family is fair; the link is slightly template.",
+      "suggestion": "The trapped-in-your-errand paragraph already carries the idea."
+    }
+  ]
+}

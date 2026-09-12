@@ -1,0 +1,38 @@
+{
+  "round": 1,
+  "revised_paths": [
+    "content/articles/why-japanese-houses-are-so-small/article.md",
+    "content/drafts/why-japanese-houses-are-so-small/draft.md"
+  ],
+  "status_unchanged": "review",
+  "changes": [
+    {
+      "issue": "Closing Search Console shop talk",
+      "action": "Replaced with “the size question visitors keep asking”; kept land/lots answer."
+    },
+    {
+      "issue": "FAQ H2 Feel Small vs sister feel-different",
+      "action": "Renamed to “Why Japanese Houses Are Small FAQ.”"
+    },
+    {
+      "issue": "Exclusive-area vs balcony washer ambiguity",
+      "action": "Clarified indoor corridors/baths/kitchen count toward exclusive area; balconies often outside the number."
+    },
+    {
+      "issue": "Anti-minimalism restatement density",
+      "action": "Merged standalone “tiny living” tip into manners tip; left short-answer and closing framing."
+    },
+    {
+      "issue": "McMansion snark",
+      "action": "Softened to “large suburban houses in North America.”"
+    },
+    {
+      "issue": "jō as sole childhood metric",
+      "action": "Hedged: jō talk (esp. washitsu) coexists with m² on listings."
+    }
+  ],
+  "not_done": [
+    "No new facts, national m² averages, or zoning percentages invented.",
+    "No publish; status remains review."
+  ]
+}

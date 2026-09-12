@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [
+    {
+      "severity": "major",
+      "location": "Short answer — train pole barrier",
+      "problem": "Slightly exotic germ lead-in in the why-list.",
+      "suggestion": "Optional demote to later ‘sometimes’; not a revision trigger alone."
+    }
+  ],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "COVID dryers / teacher checks / BYO siblings",
+      "problem": "Hedges present; easy to over-read.",
+      "suggestion": "Optional polish."
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 86,
+    "fact_source": 84,
+    "seo": 90,
+    "english": 87,
+    "originality": 86
+  },
+  "final_summary": "PASS without revision this pass. Not universal; hankachi ≠ tenugui; used cloth is personal. Top leftover issue is the train-pole germ image in the intro. Publishable.",
+  "slug": "why-japanese-people-carry-handkerchiefs",
+  "title": "Why Japanese People Carry Handkerchiefs",
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
+}

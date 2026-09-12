@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Format is discounter-plus-qualified-counter, not Matsukiyo mythology.",
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 90,
+    "english": 87,
+    "originality": 85
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "vest color / Create as major",
+      "problem": "Staff-role cue is over-specified; Create’s footprint is more regional than the peer list implies.",
+      "suggestion": "Prefer the pharmacist window; keep a multi-chain list without equalizing scale.",
+      "sources": [
+        "japanese-perspective",
+        "cultural-accuracy"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Medicine remains a department, not the whole building.",
+    "Tax-free tourists and local bulk snacks share a floor without collapsing into one shopper."
+  ]
+}

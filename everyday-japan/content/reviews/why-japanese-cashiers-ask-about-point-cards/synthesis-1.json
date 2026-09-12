@@ -1,0 +1,73 @@
+{
+  "round": 1,
+  "slug": "why-japanese-cashiers-ask-about-point-cards",
+  "title": "Why Do Japanese Cashiers Ask About Point Cards So Often?",
+  "overall_score": 84,
+  "skill_scores": {
+    "reader": 83,
+    "japanese_perspective": 78,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 87,
+    "english": 79,
+    "originality": 90
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity.",
+      "sources": [
+        "cultural-accuracy"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity.",
+      "sources": [
+        "cultural-accuracy"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "History/context",
+      "problem": "Background is qualitative; fine, but human should spot-check any named reforms.",
+      "suggestion": "Keep hedges; no new numbers without sources.",
+      "sources": [
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "seo_title / H2",
+      "problem": "SERP title is strong; confirm primary keyword appears once in first screen.",
+      "suggestion": "Human gate for final SERP copy.",
+      "sources": [
+        "seo-intent"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 8,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major < 2; optional polish only",
+  "priority_notes": [
+    "Keep status=review until human editorial approval.",
+    "Do not invent statistics.",
+    "Preserve hedges and sister-article distinctions."
+  ],
+  "scored_at": "2026-09-12T00:20:00+09:00"
+}

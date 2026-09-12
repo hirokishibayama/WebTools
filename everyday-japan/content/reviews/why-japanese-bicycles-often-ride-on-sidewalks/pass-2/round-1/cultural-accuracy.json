@@ -1,0 +1,25 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Does not claim Japan is a sidewalk-cycling country; names the visual majority as practice, not statute.",
+    "Regional/design variation (boulevard signs, shopping streets, no-sidewalk lanes) is built in.",
+    "Sports cyclists vs commuters vs parenting bikes are different conflicts, not one national character.",
+    "Avoids ‘Japanese people are polite so they yield’ myth; speed and fear of cars do the work."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Helmets paragraph",
+      "problem": "Helmets are a real 2023-era effort-obligation story but sit beside the sidewalk question and can be read as a second legal essay.",
+      "suggestion": "Keep one sentence on the poster-vs-street gap; do not let helmets become a parallel thesis."
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips — keep right or left",
+      "problem": "Risk of importing a foreign sidewalk convention as if it were Japanese.",
+      "suggestion": "Predictability yes; assigned side no."
+    }
+  ]
+}

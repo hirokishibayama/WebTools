@@ -1,0 +1,38 @@
+{
+  "reviewer": "fact-source",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Signal obedience is correctly a Road Traffic Act duty, contrasted with train-car manners.",
+    "No invented yen fines, survey percentages, or campaign years.",
+    "Jaywalking FAQ refuses to collapse unsignaled crossing into one English penalty.",
+    "Flashing green as ‘finish, don’t begin’ matches ordinary teaching at wide Tokyo crossings."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Empty Streets / Learn to Stop — cameras",
+      "problem": "Camera-on-the-pole as a waiting cause mixes security CCTV with implied automated pedestrian ticketing. That causation is not established in the draft.",
+      "suggestion": "Hedge or cut. Everyday pressure is other pedestrians, school zones, and officers. Do not invent enforcement stats."
+    },
+    {
+      "severity": "minor",
+      "location": "What the Law Actually Says — ‘fines can apply’",
+      "problem": "True but unspecified; number-hungry readers may invent a figure.",
+      "suggestion": "Keep ‘possible’ and ‘not a promise.’ Do not add a yen amount without a cited ordinance."
+    }
+  ],
+  "verified": [
+    "Road Traffic Act requires pedestrians to obey traffic signals.",
+    "Elementary traffic-safety visits and 横断歩道 practice are ordinary.",
+    "Flashing pedestrian green is a warning that red is coming.",
+    "Bicycles are generally treated as vehicles, not pedestrians with wheels."
+  ],
+  "questionable": [
+    "Pole/station cameras as a reason people wait: being observed is real; camera ticketing of pedestrians is an over-read if implied as common."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any future fine amount, ordinance number, or named campaign year needs a cited notice—do not invent one now."
+  ]
+}

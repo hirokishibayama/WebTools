@@ -1,0 +1,31 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No fake cashless-ratio statistic.",
+    "IC / QR / credit expansion from 2000s–2020s is labeled fact; 'optional methods' is labeled interpretation.",
+    "Otoshidama-as-envelope and Bank of Japan still issuing notes are ordinary facts."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Reporting on Japan’s cashless ratio",
+      "problem": "Correctly refuses a single percentage, but still alludes to 'government and industry figures' without naming a series.",
+      "suggestion": "Leave unnamed rather than inventing a METI number; the hedge is the responsible move."
+    }
+  ],
+  "verified": [
+    "Transit IC, QR apps such as PayPay, and wider credit acceptance in urban retail",
+    "Cash-only independents still easy to find",
+    "Otoshidama as physical New Year envelopes remains common",
+    "Konbini and bank ATMs remain a dense cash refill network"
+  ],
+  "questionable": [
+    "Street-crime environment as a reason people still carry notes (risk environment is real; causal weight is soft)"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any future numeric 'cashless ratio' claim"
+  ]
+}

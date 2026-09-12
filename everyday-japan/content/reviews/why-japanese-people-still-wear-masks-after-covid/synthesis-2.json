@@ -1,0 +1,36 @@
+{
+  "round": 2,
+  "slug": "why-japanese-people-still-wear-masks-after-covid",
+  "title": "Why Do Japanese People Still Wear Masks After COVID?",
+  "overall_score": 90,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 90,
+    "fact_source": 91,
+    "seo": 91,
+    "english": 89,
+    "originality": 89
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Optional Tool motivations; visitor-tip shape vs sister; national-character phrasing",
+      "problem": "Light residual overlap and one slightly essayistic line remain after revision.",
+      "suggestion": "No further revision required in this pass; optional polish only.",
+      "sources": ["reader-experience", "editorial-originality", "english-naturalness", "seo-search-intent"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 1,
+  "needs_revision": false,
+  "revision_reason": null,
+  "priority_notes": [
+    "Round-1 majors cleared: policy once, magazine prose, local bag item, one inventory",
+    "Not a clone of why-japanese-people-wear-masks-even-when-not-sick",
+    "status remains review — do not publish in this pass"
+  ],
+  "overlap_checked": "why-japanese-people-wear-masks-even-when-not-sick",
+  "scored_at": "2026-08-21T17:20:00+09:00"
+}

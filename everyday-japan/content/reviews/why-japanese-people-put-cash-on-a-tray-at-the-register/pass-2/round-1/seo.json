@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Query (cash tray / why not hand-to-hand) is answered immediately; karuton is in description and body.",
+    "FAQ names the tray, hygiene myth, card pay, tipping confusion.",
+    "Cash-still-matters and gift-giving siblings are bounded."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Gift-giving paragraph",
+      "problem": "Useful ‘don’t put a present on the karuton,’ slightly extra for the core query.",
+      "suggestion": "Keep one sentence; the full gift economy lives in the other article."
+    }
+  ]
+}

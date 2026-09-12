@@ -1,0 +1,27 @@
+{
+  "round": 1,
+  "pass": 2,
+  "edited_paths": [
+    "content/articles/why-japanese-cities-have-so-many-one-way-streets/article.md",
+    "content/drafts/why-japanese-cities-have-so-many-one-way-streets/draft.md"
+  ],
+  "changes": [
+    {
+      "issue": "Everyday walking stated as right-hand edge",
+      "action": "Body now: usually on the left, with the flow of cars; clearer edge on a squeeze."
+    },
+    {
+      "issue": "Visitor tip only said ‘keep to the edge’",
+      "action": "Tip now: locals usually keep left with the cars; on a squeeze, whichever edge is clear."
+    },
+    {
+      "issue": "FAQ taught right-hand as usual default",
+      "action": "FAQ now: in daily life people usually keep left with the cars. No statute, no must-walk-right."
+    }
+  ],
+  "preserved": [
+    "Arrows as substitute for width; not a national maze",
+    "Split from no-sidewalk article",
+    "Did not add Road Traffic Act article numbers or a legal exam"
+  ]
+}

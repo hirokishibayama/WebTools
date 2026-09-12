@@ -1,0 +1,24 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 76,
+  "status": "revise",
+  "strengths": [
+    "Explicit remainder: volume / humidity / retail hygiene vs careful presentation sister article",
+    "Job-of-each-layer framing and 'sorting is not a guilt eraser' are Everyday Japan-specific",
+    "Drugstore blister + hotel wastebasket bulk angle is stronger than generic packaging explainers"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Konbini onigiri wrap; Visitor Tips 'fukuro wa irimasen'",
+      "problem": "Onigiri pull-tab pedagogy and bag-decline phrase closely echo why-japanese-packaging-is-so-careful; risks reading as a clone with a new title.",
+      "suggestion": "Compress onigiri to volume evidence (layers per meal); keep bag tip one line; push produce-tray and blister bulk as the unique center."
+    },
+    {
+      "severity": "minor",
+      "location": "Overall structure",
+      "problem": "Two moods → jobs list → local tension → forces → scenes → tips → FAQ mirrors the sister template.",
+      "suggestion": "Accept series skeleton; differentiate body content so remainder stays plastic volume."
+    }
+  ]
+}

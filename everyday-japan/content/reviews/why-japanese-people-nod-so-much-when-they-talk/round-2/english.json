@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Receipt vs decision is now the main frame. Ballet, load-bearing, footage, and extra radio are gone.",
+    "Opening line is physical (chin ticks) instead of synesthetic (‘sound of nodding’).",
+    "No ‘Japan is a country where’ or ‘this unique aspect’ filler."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "When People Do Not Nod — ‘The other camera matters.’",
+      "problem": "Leftover film metaphor after cutting ‘footage.’ Slightly cute for the section’s job (exceptions).",
+      "suggestion": "Plain: ‘The other scenes matter.’ or drop the line and start with Annoyance."
+    },
+    {
+      "severity": "minor",
+      "location": "Why the Head Keeps Time — ‘without turning it into a national soul’",
+      "problem": "Anti-mysticism tic. The section already refuses harmony-as-essence two paragraphs later.",
+      "suggestion": "‘without turning it into national character’ or cut the clause."
+    }
+  ]
+}

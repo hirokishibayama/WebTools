@@ -1,0 +1,49 @@
+{
+  "round": 2,
+  "slug": "do-japanese-people-bow-to-their-friends",
+  "title": "Do Japanese People Bow to Their Friends?",
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 89,
+    "fact_source": 87,
+    "seo": 91,
+    "english": 87,
+    "originality": 89
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Closing Insight — system working as designed",
+      "problem": "The drop is habit and role, slightly over-neat as a designed system.",
+      "suggestion": "Keep the friendship-signal close; “as designed” is optional polish.",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — calibration / waist folds",
+      "problem": "Double “mark”; “waist folds” for bows.",
+      "suggestion": "Optional wording pass. Not a second revision trigger.",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro through close",
+      "problem": "Thesis recap is still loud in several sections.",
+      "suggestion": "House structure. Optional later trim of the close.",
+      "sources": ["reader-experience"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 3,
+  "needs_revision": false,
+  "revision_reason": "critical=0, major=0 after round 1. Proceed to Final Decision.",
+  "priority_notes": [
+    "Remainder intact: waist bow drops among peers; exceptions parents/genkan/real favors; nod ≠ ojigi",
+    "Article frontmatter stays status: review; no publish"
+  ],
+  "existing_articles_count": 53,
+  "scored_at": "2026-08-17T23:50:00+09:00"
+}

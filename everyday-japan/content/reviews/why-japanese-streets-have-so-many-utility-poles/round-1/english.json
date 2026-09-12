@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese Streets Have So Many Utility Poles without drifting into stereotypes.",
+    "Avoids stiff encyclopedia tone in openings and closings.",
+    "Hedging language reads as careful, not evasive."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closing",
+      "problem": "Final paragraph slightly restates the short answer.",
+      "suggestion": "End on one fresh concrete image."
+    }
+  ]
+}

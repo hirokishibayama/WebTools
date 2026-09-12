@@ -1,0 +1,36 @@
+{
+  "reviewer": "reader-experience",
+  "score": 76,
+  "status": "revise",
+  "strengths": [
+    "Opening department-store / konbini / ramen scenes make the question concrete in under a minute.",
+    "Short answer early: workplace script, asymmetry, smile-or-nod — visitors get the payoff without waiting.",
+    "Visitor tips and FAQ answer the real doorway anxiety (freeze, deep bow, shout back)."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Intro short-answer + “A Welcome That Is Not About You Personally”",
+      "problem": "Editorial scaffolding (“Keep the remainder narrow. Persistence belongs to…”) reads like an internal brief, not a magazine feature. First-time readers hit sister-link routing before the local why.",
+      "suggestion": "Replace with one clean scope sentence (this article is the door greeting only) and soft sister links, matching still-bow / what-to-do tone."
+    },
+    {
+      "severity": "major",
+      "location": "End of welcome section vs end of “When Shops Skip”",
+      "problem": "Near-duplicate “if you only visit flagship / quiet independents, both are real” paragraphs. Mid-article feel of déjà vu; dropout risk.",
+      "suggestion": "Keep one instance (prefer the Skip section closer) and cut the earlier copy."
+    },
+    {
+      "severity": "major",
+      "location": "service *aisatsu*; noren",
+      "problem": "Unglossed Japanese terms break the visitor contract in PHILOSOPHY (brief explanation on first use).",
+      "suggestion": "Gloss aisatsu (挨拶) and noren (暖簾) on first appearance."
+    },
+    {
+      "severity": "minor",
+      "location": "“Fact vs interpretation:” / “**Interpretation:**” labels",
+      "problem": "Worksheet headers slightly interrupt flow.",
+      "suggestion": "Keep at most one label, or fold into prose."
+    }
+  ]
+}

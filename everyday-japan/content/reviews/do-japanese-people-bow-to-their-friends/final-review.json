@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "overall_score": 88,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Closing Insight — system working as designed",
+      "problem": "The drop is habit and role, slightly over-neat as a designed system.",
+      "suggestion": "Keep the friendship-signal close; “as designed” is optional polish.",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — calibration / waist folds",
+      "problem": "Double “mark”; “waist folds” for bows.",
+      "suggestion": "Optional wording pass. Not blocking.",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro through close",
+      "problem": "Thesis recap is still loud in several sections.",
+      "suggestion": "House structure. Optional later trim of the close.",
+      "sources": ["reader-experience"]
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 89,
+    "fact_source": 87,
+    "seo": 91,
+    "english": 87,
+    "originality": 89
+  },
+  "final_summary": "PASS after one revision. Waist bow still drops among peers; exceptions stay parents, genkan, and real favors; a nod is not ojigi. Round 1 fixed the hinge/jargon collision and the ungrammatical parents sentence. Frontmatter remains status: review; do not publish.",
+  "slug": "do-japanese-people-bow-to-their-friends",
+  "title": "Do Japanese People Bow to Their Friends?",
+  "scored_at": "2026-08-17T23:52:00+09:00"
+}

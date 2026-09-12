@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 62,
+  "status": "fail",
+  "strengths": [
+    "Not a national maze; arterials, new towns, rural two-way caveated",
+    "One-way as paint-and-sign vs widening, not unique spatial philosophy",
+    "Bicycle exceptions as plates under the sign"
+  ],
+  "issues": [
+    {
+      "severity": "critical",
+      "location": "How Japanese People Drive (and Walk) / FAQ ‘Can I walk against the traffic?’",
+      "problem": "The draft presented everyday walking as ‘usually toward the right-hand edge’ and told visitors the ‘usual default’ is the right-hand edge. In daily life locals usually keep LEFT with the flow of cars. A legal-facing-traffic rule is not what the street looks like, and teaching right-edge as daily practice misleads visitors.",
+      "suggestion": "Describe left-with-the-flow as everyday practice; on a squeeze, the clearer edge. Do not ‘fix’ the article into a must-walk-right visitor rule."
+    }
+  ]
+}

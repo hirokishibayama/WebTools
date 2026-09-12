@@ -1,0 +1,24 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Clear unique remainder: entry/service bow + irasshaimase as workplace script, volume as room design, one-way asymmetry.",
+    "Aha: department-store chorus as coordination of zone loops, not personal fanfare.",
+    "Sister cluster used as boundaries rather than a Wikipedia ojigi retell."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Casualization changed the costume…” paragraph",
+      "problem": "Near-echo of still-bow-every-day wording; intentional cross-link but slightly clone-y.",
+      "suggestion": "Keep one short sentence + link; do not expand the casualization thesis here."
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips vs what-should-you-do sister",
+      "problem": "Smile/nod / don’t over-bow overlaps protocol article — acceptable if kept door-specific (don’t shout irasshaimase; don’t freeze for chorus).",
+      "suggestion": "Preserve entry-only tips; avoid expanding general matching theory."
+    }
+  ]
+}

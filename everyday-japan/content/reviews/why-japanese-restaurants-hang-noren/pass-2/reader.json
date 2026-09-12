@@ -1,0 +1,24 @@
+{
+  "reviewer": "reader-experience",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Side-street cloth vs dark doorway is a clear hook.",
+    "Open/closed custom, sento, and malls-without-noren answer the visitor question.",
+    "Tips: don’t wipe, don’t block lunch, absence ≠ inauthentic."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Short answer vs shopkeeper air paragraph",
+      "problem": "Lede lists kitchen smell control as a job; later text says fans do the air work and scientific odor claims are a stretch. Readers get two answers.",
+      "suggestion": "Drop smell from the short-answer bundle; keep shade, open/closed, mark."
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor tip “Look for a hours sign”",
+      "problem": "Grammar slip.",
+      "suggestion": "an hours sign."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Visitor vs local question contrast remains the strongest local hinge.",
+    "Part-time training + occupational asymmetry still read as everyday Japan.",
+    "aisatsu gloss helps visitors map the local word without inventing memoir."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Managers / training clip hedges",
+      "problem": "Still observational typicality, not surveyed.",
+      "suggestion": "Keep as-is; do not add fake citations."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "No invented prevalence or filtration percentages; FAQ warns against treating ad % as personal guarantees.",
+    "Season window, sugi/hinoki lead, eye exposure limits, and retail visibility are hedged appropriately.",
+    "Postwar forestry kept qualitative (“widely reported,” multifactorial) — matches research caveats.",
+    "Sister articles linked for COVID/courtesy layers instead of overclaiming causation."
+  ],
+  "verified": [
+    "Kafunshō (花粉症) as everyday term for pollen allergy / hay fever",
+    "Japanese cedar (sugi) and cypress (hinoki) as primary public pollen drivers",
+    "Pollen information (kafun jōhō) appears with weather in media practice",
+    "Masks reduce inhaled exposure imperfectly; do not protect eyes",
+    "Pollen-season masking predates COVID as a seasonal habit"
+  ],
+  "questionable": [
+    "“a large share of the country” — interpretive prevalence without a cited figure (safer as “many people”)"
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Opening — “large share of the country”",
+      "problem": "Implies quantified mass without a number; article correctly omits fake %, but wording still leans statistical.",
+      "suggestion": "Hedge to many people / common enough to shape retail and forecasts."
+    },
+    {
+      "severity": "minor",
+      "location": "Cedar, Cypress… — postwar forestry paragraph",
+      "problem": "Causal story is widely told but multifactorial; already hedged, still the densest claim block.",
+      "suggestion": "Keep current hedges; do not add hectares, %, or “forestry alone caused kafunshō.”"
+    }
+  ]
+}

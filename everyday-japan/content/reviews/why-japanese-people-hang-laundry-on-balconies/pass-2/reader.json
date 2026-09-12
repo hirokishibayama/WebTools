@@ -1,0 +1,24 @@
+{
+  "reviewer": "reader-experience",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Hook is a Tuesday balcony, not a folklore postcard.",
+    "Visitor tips on drips, pollen, and photographing neighbors are usable.",
+    "FAQ answers the dryer question without a fake national statistic."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Intro through FAQ and close",
+      "problem": "The correct anti-myth—dryers exist; this is not nature-worship—is restated so often that washer placement, drips, and futons compete with the same thesis.",
+      "suggestion": "Keep the hedge in the short answer, one FAQ, and the close; let the middle stay logistical."
+    },
+    {
+      "severity": "minor",
+      "location": "Take-off-shoes internal link in drying paragraph",
+      "problem": "The shoes link is a mild mid-article detour from laundry.",
+      "suggestion": "Keep one shoes mention in the futon-cleanliness tip only."
+    }
+  ]
+}

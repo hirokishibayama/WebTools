@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "overall_score": 88,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Count change aloud",
+      "problem": "Slight overgeneralization of narration vs visible count.",
+      "suggestion": "Optional hedge."
+    },
+    {
+      "severity": "minor",
+      "location": "Two-handed tip / series glue",
+      "problem": "Optional performance and metaphors.",
+      "suggestion": "Optional polish."
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 91,
+    "fact_source": 85,
+    "seo": 91,
+    "english": 88,
+    "originality": 87
+  },
+  "final_summary": "PASS without revision. Tray is a counting tool, not distrust; exceptions (no tray, IC, stalls) are in place. Top leftover issue is ‘count aloud’ as if universal. Publishable.",
+  "slug": "why-japanese-people-put-cash-on-a-tray-at-the-register",
+  "title": "Why Japanese People Put Cash on a Tray at the Register",
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
+}

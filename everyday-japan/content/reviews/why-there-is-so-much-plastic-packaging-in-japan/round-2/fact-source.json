@@ -1,0 +1,28 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "No fake recycling rates",
+    "2020 bag charges and 2022 plastics act still hedged as edge measures",
+    "Humidity causation softened to interactive pressures"
+  ],
+  "verified": [
+    "Nationwide plastic shopping-bag charges from July 2020",
+    "Act on Promotion of Resource Circulation for Plastics (2022) for specified single-use items",
+    "Municipal sorting variation"
+  ],
+  "questionable": [],
+  "unsupported": [],
+  "needs_source": [
+    "Generic packaging recycling frameworks (acceptable without inventing rates)"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Policy subsection",
+      "problem": "Frameworks remain unnamed beyond the 2022 act.",
+      "suggestion": "Optional Containers and Packaging Recycling Law nod later — no percentages."
+    }
+  ]
+}

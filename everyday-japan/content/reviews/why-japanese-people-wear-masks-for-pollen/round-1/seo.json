@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title/intro match the search: why masks for pollen in Japan — not a generic mask culture dump.",
+    "Natural keywords: kafunshō, cedar/cypress, pollen season, drugstore, eye symptoms.",
+    "FAQ covers season timing, mask efficacy (hedged), COVID distinction, universality, visitor purchase.",
+    "Sister links satisfy related intent without hijacking the page into a full mask-stack rewrite."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 — When Masks Are Not About Pollen…",
+      "problem": "Necessary honesty section; slightly long relative to core pollen intent.",
+      "suggestion": "Keep boundaries; no need to expand further into flu/COVID detail (already deferred)."
+    }
+  ]
+}

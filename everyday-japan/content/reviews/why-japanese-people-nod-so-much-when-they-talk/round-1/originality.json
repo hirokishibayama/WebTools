@@ -1,0 +1,30 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 73,
+  "status": "revise",
+  "strengths": [
+    "Unique remainder is real: aizuchi/unazuki as listening receipts, silent listener as cold, machine-gun hai mocked locally, mid-utterance landings.",
+    "Visitor skill — hear a receipt vs a decision — is not a Wikipedia aizuchi stub and not another ojigi explainer.",
+    "When People Do Not Nod gives the article a second camera, which most ‘Japanese nodding’ explainers skip."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Short answer; H2 The Nod Is Not a Bow; friends ‘thanks for yesterday’; FAQ Is this the same as bowing?; close",
+      "problem": "In a 2026-08-17 cluster already covering sorry, thank-you bows, friends, still-bow, handshake, and what-to-do-when-bowed-to — plus existing handshake-bow, phone-bow, sumimasen, and soft-no — this page spends first-body acreage on ojigi fences. The unique remainder (listening aizuchi/unazuki) is delayed and diluted. The friends head-dip sentence is that article’s job. ‘Visitors mix three pictures’ restages the bow series.",
+      "suggestion": "One fence: this is not a greeting bow; link once. Give the body to landings, silent-listener duty, hai-as-follow, and hierarchical not-interrupting. Do not narrate phone-bows or friends’ thanks-dips here."
+    },
+    {
+      "severity": "minor",
+      "location": "When People Do Not Nod — ‘one job, not a portrait of the country’",
+      "problem": "Cluster template sentence, also used around shop bows the same day.",
+      "suggestion": "Rewrite without the portrait line."
+    },
+    {
+      "severity": "minor",
+      "location": "Cross-links to daijoubu, soft no, yoroshiku",
+      "problem": "Soft-no and daijoubu are on-intent (nod ≠ yes). Yoroshiku as ‘closing phrases are a different tool’ is a mild cluster handshake; it does not explain nodding.",
+      "suggestion": "Keep soft-no / daijoubu. Make yoroshiku a single see-also, not a body beat."
+    }
+  ]
+}

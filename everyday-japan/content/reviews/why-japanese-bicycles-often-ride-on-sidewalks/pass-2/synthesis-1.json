@@ -1,0 +1,67 @@
+{
+  "round": 1,
+  "revision_required": false,
+  "reason": "critical=0 and major=0. Leftovers are helmet aside, keep-side walking tip, and a few sibling stitches.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 7,
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 87,
+    "originality": 87
+  },
+  "priority_notes": [
+    "No critical error: roadway default and sidewalk exceptions are correctly framed.",
+    "Cultural accuracy and Japanese perspective agree the mix is design + fear, not national politeness.",
+    "Helmet language is hedged; do not let a polish pass turn it into unsourced statute.",
+    "SEO high; SEO must not force rewrite. Revision not required."
+  ],
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "id": "bike-helmets",
+      "location": "What the Law Says — helmets",
+      "problem": "Off-spine legal aside; readers may upgrade ‘expectations’ to a hard helmet law.",
+      "suggestion": "Keep one campaign-vs-street sentence; no invented dates or penalties.",
+      "sources": [
+        "cultural-accuracy",
+        "fact-source",
+        "seo-search-intent"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "bike-keep-side",
+      "location": "Visitor Tips — walking",
+      "problem": "Keep right or left can sound like a Japanese sidewalk rule.",
+      "suggestion": "Predictability without assigned sides.",
+      "sources": [
+        "reader-experience",
+        "cultural-accuracy"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "bike-sibling-glue",
+      "location": "Eat-while-walking / grim-sentence / mamachari grandparent",
+      "problem": "Small over-maps and self-commentary.",
+      "suggestion": "Optional polish.",
+      "sources": [
+        "reader-experience",
+        "english-naturalness",
+        "editorial-originality",
+        "japanese-perspective"
+      ]
+    }
+  ],
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "slug": "why-japanese-bicycles-often-ride-on-sidewalks",
+  "title": "Why Japanese Bicycles Often Ride on Sidewalks",
+  "existing_articles_count": 46,
+  "pass": 2
+}

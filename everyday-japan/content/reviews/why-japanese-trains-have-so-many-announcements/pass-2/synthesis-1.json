@@ -1,0 +1,30 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Audio is operational, not a national love of narration; lines differ.",
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 90,
+    "english": 87,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Selective hearing taught twice",
+      "problem": "Locals-filter-until-delay appears in the local-perspective section and again in visitor-fatigue.",
+      "suggestion": "Leave COVID/through-running/last-train; skip a third filter lecture.",
+      "sources": [
+        "reader-experience"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Do not collapse this into the punctuality article.",
+    "Keep bilingual density as network-variable, not nationwide."
+  ]
+}

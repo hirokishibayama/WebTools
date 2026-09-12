@@ -1,0 +1,32 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Rejects the Westernizing story: two scripts, audience change, ojigi still does rank/apology/thanks.",
+    "Variation is built in: hotel vs neighborhood shop, export firm vs domestic team, morning meeting vs izakaya, people who dislike being touched.",
+    "The hybrid is overlap, not a mystic third ritual or a clever ‘fusion greeting.’",
+    "‘Westerners shake hands’ is correctly called a crude pairing; visitors from bow-or-nod cultures are acknowledged.",
+    "COVID is leftover caution, not a national percentage."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Why a Handshake Appears — classification triggers",
+      "problem": "Treating the switch as language/passport/check-in underplays how often the category is visual. That is not a stereotype to avoid; it is the ordinary sorting locals do, including the unfair mismatches the article already half-describes.",
+      "suggestion": "Add appearance as a common, imperfect trigger next to language and passport. Keep the returnee and fluent-resident mismatches. No percentages."
+    },
+    {
+      "severity": "minor",
+      "location": "Why a Handshake Appears — ‘hotel manuals’",
+      "problem": "School English handshake-as-Western-greeting is fair. ‘Hotel manuals’ as a document class is plausible training talk, not a verified national text.",
+      "suggestion": "Hedge: hotel training / guest-facing work, not ‘manuals have long presented’ as if citing a corpus."
+    },
+    {
+      "severity": "minor",
+      "location": "Izakaya introduction — alcohol and force",
+      "problem": "Enthusiastic drunken handshake is recognizable. One paragraph is fine; more would tilt into izakaya stereotype.",
+      "suggestion": "Leave as a single setting beat. Do not generalize to ‘Japanese people drink and grab hands.’"
+    }
+  ]
+}

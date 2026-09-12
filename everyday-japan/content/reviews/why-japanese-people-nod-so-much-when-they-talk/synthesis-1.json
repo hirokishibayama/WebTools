@@ -1,0 +1,80 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-nod-so-much-when-they-talk",
+  "title": "Why Do Japanese People Nod So Much When They Talk?",
+  "overall_score": 74,
+  "skill_scores": {
+    "reader": 81,
+    "japanese_perspective": 74,
+    "cultural_accuracy": 72,
+    "fact_source": 83,
+    "seo": 86,
+    "english": 77,
+    "originality": 73
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "First H2, short answer fence, friends thanks-dip, FAQ/close ojigi",
+      "problem": "Unique remainder is listening aizuchi/unazuki. The first body section and friends head-dip spend acreage on the 2026-08-17 ojigi cluster (handshake-bow, phone-bow, friends-bow). Searchers for nodding hit a bow article; Japanese/cultural contrast of unazuki vs eshaku gets blurred.",
+      "suggestion": "One fence sentence: not a greeting bow. Lead with silent-listener duty and mid-turn landings. Cut friends’ ‘thanks for yesterday’ in-between. Keep FAQ bow question short.",
+      "sources": ["editorial-originality", "reader-experience", "cultural-accuracy", "seo-search-intent"]
+    },
+    {
+      "severity": "major",
+      "location": "Ojigi ‘often from the neck and sometimes from the waist’",
+      "problem": "Eshaku already uses the neck. Calling ojigi a neck nod collapses greeting bows into unazuki — the mix-up the article exists to prevent.",
+      "suggestion": "Ojigi = greeting/thanks/apology bows. Unazuki = small chin drop during the other person’s turn. Do not define ojigi as a neck nod.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "major",
+      "location": "School name-call hai as early drill; Interpretation ‘school response drills’; shop pair trains other rooms",
+      "problem": "Roll-call hai and clerk kashikomarimashita are not the classroom that produces izakaya unazuki. Locals would not sign that glue; it is an unsupported causal pipeline.",
+      "suggestion": "Home un at pauses stays. School ‘are you listening?’ is attention, not origin. Shop hai is the same syllable, not the installer. Hedge the Interpretation box.",
+      "sources": ["japanese-perspective", "fact-source"]
+    },
+    {
+      "severity": "major",
+      "location": "Traffic control / not a signature; business FAQ",
+      "problem": "Receipt-not-vote is too clean for hierarchical talk. Junior aizuchi is often also not-interrupting. Still not a purchase order — but not only ‘the message arrived.’",
+      "suggestion": "Keep ‘not a signed plan.’ Hedge: with a senior, the nod can also mean staying out of the way. Confirm who/when/what.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "major",
+      "location": "‘Western-style paragraph break’",
+      "problem": "English speakers backchannel too. The cartoon West-waiting-for-paragraphs oversells uniqueness.",
+      "suggestion": "English has mm-hmm too; Japanese landings often come earlier and denser. No Western-paragraph stereotype.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "major",
+      "location": "Metaphor stack across body",
+      "problem": "Receipt, vote, contract, traffic control, radio, load-bearing pause, metronome, ballet, footage, purchase order. Mixed metaphors and cluster stock (‘portrait of the country’) flatten the voice.",
+      "suggestion": "Keep receipt vs decision. Cut ballet, load-bearing, footage, extra radio, portrait line.",
+      "sources": ["english-naturalness", "editorial-originality", "reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Opening Sō sō / tsūjitemasu ka / yoroshiku body beat / Maynard nameless cite / recap scenes",
+      "problem": "そうそう is affiliative; 通じてますか is presenter register; yoroshiku does not explain nodding; izakaya/meeting scenes recap the hook.",
+      "suggestion": "Opening: hai/un/ē. Everyday ‘are you listening?’ Shop/yoroshiku as see-also only. Compress recap scenes.",
+      "sources": ["cultural-accuracy", "japanese-perspective", "editorial-originality", "reader-experience", "fact-source"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 6,
+  "minor_count": 1,
+  "needs_revision": true,
+  "revision_reason": "major ≥ 2 (ojigi-cluster acreage; neck-bow blur; school/shop causal glue; hierarchy hedge; Western-paragraph stereotype; metaphor stack)",
+  "priority_notes": [
+    "[major/originality+reader+cultural] Return the body to aizuchi/unazuki; one ojigi fence only",
+    "[major/cultural] Do not define ojigi as a neck nod; hedge hierarchical aizuchi",
+    "[major/jp+fact] Unglue roll-call hai and shop scripts from dinner-table unazuki",
+    "[major/cultural] Drop Western paragraph-break cartoon",
+    "[major/english] One metaphor frame: receipt vs decision"
+  ],
+  "existing_articles_count": 53,
+  "scored_at": "2026-08-17T23:28:00+09:00"
+}

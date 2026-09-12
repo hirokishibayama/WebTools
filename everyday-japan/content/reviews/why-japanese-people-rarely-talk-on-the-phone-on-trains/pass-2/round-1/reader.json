@@ -1,0 +1,19 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Hook contrasts the expected ‘I’m on the train’ call with typing; the question is immediate.",
+    "Texting-vs-voice is the aha visitors actually need.",
+    "Tips are practical (silent, no speaker, platform callback, don’t police others).",
+    "FAQ covers illegal?, texting, priority seats, sleep comparison, international family calls."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Women-only cars paragraph",
+      "problem": "A reader in the phone-manners article may stall on a safety-car aside.",
+      "suggestion": "One sentence is enough: phone rule does not change there. Avoid inviting extra etiquette invention at length."
+    }
+  ]
+}

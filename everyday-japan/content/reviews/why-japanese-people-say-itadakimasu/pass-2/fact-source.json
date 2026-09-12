@@ -1,0 +1,37 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Itadaku as humble receive is correct.",
+    "Kyūshoku group recitation is a real, widespread school pattern, hedged by district/era.",
+    "No fake postwar “standardized origin” date."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Buddhist receiving-language history",
+      "problem": "Etymology/history without a cited path.",
+      "suggestion": "Stay at “brushes against”; do not add a century."
+    },
+    {
+      "severity": "minor",
+      "location": "Phrase older than anyone now eating kyūshoku",
+      "problem": "Reasonable, not sourced.",
+      "suggestion": "Keep as editorial, not a dated origin."
+    }
+  ],
+  "verified": [
+    "Itadakimasu is a common pre-meal phrase; gochisōsama is the common closer.",
+    "Many elementary school lunches cue a group itadakimasu.",
+    "Usage is uneven by setting, age, and whether someone cooked."
+  ],
+  "questionable": [
+    "Direct descent from Buddhist receiving-language as the live meaning.",
+    "Relative rudeness ranking of skipping gochisōsama vs itadakimasu (strong local sense, not a rulebook)."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any curriculum quote if a later edit names a specific shokuiku guideline."
+  ]
+}

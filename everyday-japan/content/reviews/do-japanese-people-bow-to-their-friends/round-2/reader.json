@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Opening contrast is immediate and visual: client waist bow, then sidewalk otsukare. The search question is answered in the next breath.",
+    "Hinge-as-bow is gone, so the middle third is easier to follow. Service mode / friend mode in the tips is usable on a trip.",
+    "Exceptions (parents, genkan, real favor) and nod ≠ ojigi stay in the reader’s hands through FAQ and close."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Intro, Why the Waist Bow Drops, tips, FAQ, close",
+      "problem": "The drop / exceptions / nod map is still taught at full volume in several places. House structure wants a recap; a traveler who already got it in the opening may skim.",
+      "suggestion": "Optional later trim of the close so it does not re-list every role pair. Not required for this round."
+    }
+  ]
+}

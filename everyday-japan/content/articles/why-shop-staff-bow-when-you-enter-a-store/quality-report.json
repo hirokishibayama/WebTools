@@ -1,0 +1,70 @@
+{
+  "slug": "why-shop-staff-bow-when-you-enter-a-store",
+  "title": "Why Do Shop Staff Bow When You Enter a Store?",
+  "introduction": {
+    "slug": "why-shop-staff-bow-when-you-enter-a-store",
+    "rewritten": false,
+    "introduction_score": 86,
+    "introduction_path": "assets/why-shop-staff-bow-when-you-enter-a-store/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-shop-staff-bow-when-you-enter-a-store",
+    "patched": false,
+    "japanese_perspective_score": 87,
+    "perspective_path": "assets/why-shop-staff-bow-when-you-enter-a-store/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 87,
+    "japanese_perspective": 87,
+    "reader_engagement": 86,
+    "seo_quality": 86,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Shows nuance / limits (shops that skip)",
+        "Fact vs interpretation separated",
+        "One-way asymmetry; no must-bow-back claim",
+        "Entry/service remainder distinct from ojigi history and thank-you bows",
+        "Web-backed fact check 2026-08-21 (MHLW mask dates; kafunshō; METI bag charge; building ratios; irasshaimase training)"
+      ],
+      "japanese_perspective": [
+        "Staff training without invented first-person memoir",
+        "Customers often do not bow back; not personal tourist welcome"
+      ],
+      "reader_engagement": [
+        "Opening has department-store / konbini / ramen hook",
+        "Visitor tips + FAQ",
+        "When shops skip or shrink the greeting"
+      ],
+      "seo_quality": [
+        "Title matches intent",
+        "Six required internal links present",
+        "No keyword stuffing"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-21T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-21T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ],
+  "word_count": 2337,
+  "status": "published",
+  "human_review": "pending",
+  "publish": false
+}

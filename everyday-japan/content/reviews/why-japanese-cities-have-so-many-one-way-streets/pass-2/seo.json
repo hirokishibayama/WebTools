@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title matches one-way streets in Japanese cities",
+    "FAQ covers all streets? sidewalks? widen? taxis? unique?",
+    "Does not cannibalize the no-sidewalk article"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Walk-against-traffic FAQ",
+      "problem": "Searchers do ask which side to walk; the answer must match daily life.",
+      "suggestion": "Keep the H3; fix the practice."
+    }
+  ]
+}

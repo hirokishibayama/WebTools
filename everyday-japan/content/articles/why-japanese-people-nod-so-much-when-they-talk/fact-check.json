@@ -1,0 +1,48 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Frequent nodding in Japanese talk is often unazuki with aizuchi (hai, un, etc.).",
+      "status": "supported",
+      "note": "Everyday observation plus conversation-research literature; not universal."
+    },
+    {
+      "claim": "Hai in that slot often means “I follow / I hear you,” not “I agree.”",
+      "status": "supported",
+      "note": "Context-dependent; article does not claim hai never means yes."
+    },
+    {
+      "claim": "Listening nods are the same as ojigi (greeting bows).",
+      "status": "false",
+      "note": "Article contrasts waist/greeting bows with mid-turn unazuki."
+    },
+    {
+      "claim": "Silence can feel cold or uncooperative to the speaker.",
+      "status": "interpretation-flagged",
+      "note": "Common local report; causation inferred and labeled."
+    },
+    {
+      "claim": "Japanese aizuchi is more frequent than typical English backchannels.",
+      "status": "interpretation-flagged",
+      "note": "Directional only. Maynard and Kita & Ide (2007) cited by existence; no fake ratio."
+    },
+    {
+      "claim": "All Japanese people nod on every clause.",
+      "status": "false-stereotype",
+      "note": "Article lists exceptions: annoyance, phones, exhaustion, personality, public quiet."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note situational, personality, and register variation",
+    "Do not invent aizuchi frequency statistics"
+  ],
+  "notes": [
+    "No unsourced exact frequencies",
+    "Optional internal link /do-japanese-people-bow-to-their-friends may not be live",
+    "Status remains review",
+    "Web verification 2026-08-17: Kita & Ide 2007 (Journal of Pragmatics) and Maynard aizuchi literature support directional backchannel frequency without treating sample ratios as a census; Japanese business-manner sources (会釈約15° / 敬礼約30° / 最敬礼約45°) confirm training categories, not law; Plaza Homes / Japanese business etiquette guides confirm some Japanese people offer a handshake to foreigners; Ide 1998 and Maddux et al. 2011 support apology-as-relationship/remorse rather than always blame. Human review approved for publish."
+  ],
+  "human_review_required": true,
+  "status": "published"
+}

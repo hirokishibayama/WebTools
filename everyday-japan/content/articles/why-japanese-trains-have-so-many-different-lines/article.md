@@ -124,7 +124,7 @@ Station numbering (letters plus numbers on subway maps) was added partly to help
 
 **Follow the app for a door-to-door route, then follow station signs for the company name.** Google, Apple, and Japanese apps are built for this fragmentation. The signage uses operator names; your memory should too.
 
-**An IC card is the practical unifier.** Buy or tap one that works in that region. You still need to stay inside paid areas correctly, but you avoid assembling paper tickets for every company.
+**An IC card is the practical unifier.** Buy or tap one that works in that region. You still need to stay inside paid areas correctly, but you avoid assembling paper tickets for every company. For why those cards also work at shops and vending machines, see [why Japanese people use IC cards everywhere](/why-japanese-people-use-ic-cards-everywhere). Station [wayfinding signs](/why-japanese-train-stations-have-so-many-signs) and occasional [women-only cars](/why-japanese-trains-have-women-only-cars) add more layers once you are past the ticket gate.
 
 **Do not assume “subway” equals all urban trains.** JR Yamanote, Osaka Loop, and many private lines are urban and not subway-branded.
 

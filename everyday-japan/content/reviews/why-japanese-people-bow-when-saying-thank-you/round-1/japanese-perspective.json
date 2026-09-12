@@ -1,0 +1,26 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Locals would recognize the real question: missing thanks, not missing degrees. “They do not notice a fifteen-degree success” is how people actually talk about aisatsu.",
+    "Snack-plus-dip and the teacher prompting the class after a visitor leaves are the ordinary childhood pattern, not an invented first-person memoir.",
+    "Shop drill versus private skip is right: identical clerk bows are a unit, not a ranking of the onigiri; tossing arigatō over a shoulder while the kettle boils is the home version.",
+    "Clerk finishing the trained bow toward empty space is a shop-floor fact Japanese readers would nod at. “Thanks that stays only in the throat can feel unfinished” is the local sense without mysticism.",
+    "No “Japanese people think…” mind-read of a national soul. Uniqueness is explicitly not how locals narrate this."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "When People Do Not Bow With Thanks — younger peers",
+      "problem": "“Flick a hand” is a slightly foreign picture of a teenager thanking a classmate. More often it is a muttered ありがと, a chin dip, or a raised hand—not a wave.",
+      "suggestion": "Say a verbal thanks or a small nod; keep “fold at the waist” as what private youth usually skip."
+    },
+    {
+      "severity": "minor",
+      "location": "How Thanks Gets a Body / Real-Life Scenarios",
+      "problem": "The local lens is strongest on the shop floor and the doorway parcel. Everyday thanks-bows that are not retail—someone holding a door, passing a document across a desk, letting you off the elevator first—are thinner, so the habit can read as a service script more than a life script.",
+      "suggestion": "One non-retail adult beat (desk handoff or held door) would make the childhood lesson feel continuous without adding a new section."
+    }
+  ]
+}

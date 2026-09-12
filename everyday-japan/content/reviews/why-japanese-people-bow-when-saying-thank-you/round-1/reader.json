@@ -1,0 +1,32 @@
+{
+  "reviewer": "reader-experience",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Konbini receipt while the reader is already folding change: the puzzle is visible before the question is asked. Wrap counter and doorway parcel in the next beat show the remainder is not only retail.",
+    "Short answer lands the unique claim—thanks has a physical size; greeting/thanks/sorry do different jobs; a nod is enough; a held deep bow for a receipt is too much.",
+    "The local-versus-visitor split (how deep? versus did you actually thank them?) is the aha a traveler can use. Clerk bowing to empty space and the second-thanks-drops-the-body note are concrete.",
+    "Tips are operational, not anxious: take the slip and move; asymmetry with staff is normal; do not drop the bag to perform an angle.",
+    "FAQ matches real follow-ups (same as hello? same as sorry? how deep? always? texting?)."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer → Why the Phrase Comes With a Hinge → Tips → FAQ → close",
+      "problem": "Three-jobs, phrase-plus-hinge, and “a small nod / do not hold a deep bow for a receipt” are restated until the last third feels like a recap of the recap. The middle already taught it.",
+      "suggestion": "Keep the thesis fully in the short answer and once in Interpretation. Let scenarios and tips enact it. Cut the third pass of the three-job split under “Greeting, thanks, and sorry stay separate jobs.”"
+    },
+    {
+      "severity": "minor",
+      "location": "Hook — “the finished bag, the phrase, the hinge”",
+      "problem": "“Hinge” is the article’s metaphor for the bow, but the first use arrives before the movement is named. A first-time reader may think it is a literal bag hinge.",
+      "suggestion": "Keep the word; attach it once to the body (“the phrase, the bow—the same hinge”) before using it as a nickname."
+    },
+    {
+      "severity": "minor",
+      "location": "How Thanks Gets a Body — yoroshiku paragraph",
+      "problem": "Useful remainder against mixing closers, but it is a sidebar in the local-experience section. A reader tracking childhood snacks and shop drills has to change topic.",
+      "suggestion": "One sentence in the jobs section or FAQ is enough; do not let yoroshiku become a second article inside this one."
+    }
+  ]
+}

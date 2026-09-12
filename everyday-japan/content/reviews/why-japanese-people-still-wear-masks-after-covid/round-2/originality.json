@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Remainder stays post-COVID still — not a clone of the not-sick pollen/pre-COVID hub.",
+    "Thesis still visible ≠ still mandatory remains distinct.",
+    "Skip-the-lecture tip still differentiates visitor guidance from the sister page."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor tips structure",
+      "problem": "Posted signs / carry one / don’t over-read faces still overlap the sister checklist shape.",
+      "suggestion": "Acceptable cluster hygiene; keep the lecture tip as the delta."
+    }
+  ]
+}

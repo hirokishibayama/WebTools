@@ -1,0 +1,54 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Nationwide plastic shopping-bag charges began 1 July 2020.",
+      "status": "supported",
+      "note": "METI / Containers and Packaging Recycling Law framework; retailers set prices."
+    },
+    {
+      "claim": "Act on Promotion of Resource Circulation for Plastics enforced 1 April 2022.",
+      "status": "supported",
+      "note": "MOE materials; targets design/reduction including specified single-use items — not a full packaging ban."
+    },
+    {
+      "claim": "Household sorting rules vary by municipality; sorting ≠ source reduction.",
+      "status": "supported",
+      "note": "Aligned with sister trash-sorting article; no national single calendar."
+    },
+    {
+      "claim": "Japan has solved plastic waste / high national recycling rate cited.",
+      "status": "false-stereotype",
+      "note": "Article hedges and does not invent recycling percentages."
+    },
+    {
+      "claim": "All Japanese packaging is gift aesthetics / omiyage care.",
+      "status": "false",
+      "note": "Differentiated from careful-packaging sister article; volume/humidity/retail focus."
+    },
+    {
+      "claim": "Supermarket produce trays, konbini onigiri film, drugstore blisters are common scenes.",
+      "status": "supported",
+      "note": "Widespread retail observation; not claimed as universal for every SKU."
+    },
+    {
+      "claim": "All Japanese people love excess plastic.",
+      "status": "false-stereotype",
+      "note": "Article includes local irritation and reduction experiments."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Do not invent national recycling rates",
+    "Do not claim all produce is wrapped",
+    "Policy progress is uneven by chain and category",
+    "Trash sorting differs by city/ward"
+  ],
+  "notes": [
+    "status: review; publish: false",
+    "Cross-link careful-packaging for care/gift remainder",
+    "Web-backed dates: bag fees 2020-07-01; Plastic Resource Circulation Act 2022-04-01",
+    "Web verification 2026-08-21: MHLW/Asahi/Reuters confirm mask personal judgment from 13 Mar 2023 and Category 5 from 8 May 2023; kafunshō/sugi season and mask use widely reported in Japanese clinical and forecast sources; METI plastic bag charge from 1 Jul 2020; kenpei/yōseki and shop irasshaimase+bow are standard building/service training topics. Owner-approved publish."
+  ],
+  "human_review_required": true,
+  "status": "published"
+}

@@ -1,0 +1,41 @@
+{
+  "round": 1,
+  "article_path": "content/articles/why-shop-staff-bow-when-you-enter-a-store/article.md",
+  "draft_synced": "content/drafts/why-shop-staff-bow-when-you-enter-a-store/draft.md",
+  "changes": [
+    {
+      "issue_ids": ["M1-meta-scaffolding"],
+      "change": "Replaced “Keep the remainder narrow / Persistence belongs to…” with reader-facing sister links (“covers persistence / protocol / thank-you hinge”) and “This article stays at the door.”"
+    },
+    {
+      "issue_ids": ["M2-duplicate-both-real"],
+      "change": "Removed duplicate flagship-vs-indie paragraph from welcome section; kept one closer in Skip section as “Both scenes are ordinary Japan.”"
+    },
+    {
+      "issue_ids": ["M3-unglossed-terms"],
+      "change": "Glossed aisatsu (挨拶) — set greetings — and noren (暖簾) — short entrance curtain — on first use."
+    },
+    {
+      "issue_ids": ["m1-training-video-hedge"],
+      "change": "Hedged training line: managers often; in many shops, the training clip shows facing the door."
+    },
+    {
+      "issue_ids": ["m2-cheap-wording"],
+      "change": "Replaced “cheap” with “quick” / “simple” in dip and closing sections."
+    },
+    {
+      "issue_ids": ["m3-worksheet-labels"],
+      "change": "Removed “Fact vs interpretation:” and “**Interpretation:**” headers; folded claims into prose."
+    },
+    {
+      "issue_ids": ["cultural funeral-angle soft"],
+      "change": "Hotel tip: “deep, ceremonial bow” instead of “funeral angle.”"
+    }
+  ],
+  "not_changed": [
+    "No new facts invented",
+    "Remainder kept to entry/service + irasshaimase; ojigi history not retold",
+    "status remains review; no publish",
+    "Casualization paragraph left short with sister link (m4)"
+  ]
+}

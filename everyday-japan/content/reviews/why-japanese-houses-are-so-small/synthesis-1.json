@@ -1,0 +1,63 @@
+{
+  "round": 1,
+  "revision_required": true,
+  "reason": "critical=0, major=2 (merged). Trigger: major ≥ 2.",
+  "skill_scores": {
+    "reader": 86,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 89,
+    "fact_source": 85,
+    "seo": 87,
+    "english": 82,
+    "originality": 86
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Closing — “Search Console keeps hearing”",
+      "problem": "Analytics/CMS shop talk breaks reader-facing magazine voice and does not serve housing-search intent.",
+      "suggestion": "Rewrite as the size question visitors keep asking; keep the plain land/lots answer.",
+      "sources": ["reader-experience", "english-naturalness", "seo-search-intent"]
+    },
+    {
+      "severity": "major",
+      "location": "FAQ H2 — “Why Japanese Houses Feel Small FAQ”",
+      "problem": "“Feel small” bleeds into sister article “homes feel different”; this URL must stay size/footprint-owned.",
+      "suggestion": "Rename to “Why Japanese Houses Are Small FAQ” (or “Japanese House Size FAQ”).",
+      "sources": ["seo-search-intent", "editorial-originality"]
+    },
+    {
+      "severity": "minor",
+      "location": "What “Small” Usually Means — what the m² number includes",
+      "problem": "Indoor niches count toward exclusive area; balcony washer space often does not — absolute wording can mis-teach listing math.",
+      "suggestion": "Clarify indoor corridors/baths/fixtures vs balcony often outside exclusive area.",
+      "sources": ["cultural-accuracy", "fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Local perspective / tips / FAQ / closing",
+      "problem": "Not-poverty / not-minimalism / not-costume thesis restated often enough to feel finished early.",
+      "suggestion": "Trim one middle restatement; keep short answer + close.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Suburban comparison — “McMansion standards”",
+      "problem": "Slightly snarky; optional soften.",
+      "suggestion": "Use “large suburban houses in North America.”",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "jō childhood reference",
+      "problem": "Overstates jō as primary modern mental unit vs listing m².",
+      "suggestion": "Hedge coexistence of jō talk and m² listings.",
+      "sources": ["japanese-perspective"]
+    }
+  ],
+  "priority_notes": [
+    "Sister article owns layout/habit (shoes, bath, tatami); this article owns size/land/footprint — protect that split.",
+    "Do not invent national average m² or exact zoning percentages.",
+    "Status remains review; no publish."
+  ]
+}

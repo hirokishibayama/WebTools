@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 68,
+  "status": "revise",
+  "strengths": [
+    "Delivery van in the only legal direction is how locals actually complain",
+    "Parking at the edge and walking as the sane option",
+    "Wrong-way as irritation, no ceremony"
+  ],
+  "issues": [
+    {
+      "severity": "critical",
+      "location": "Walking paragraph",
+      "problem": "‘Usually toward the right-hand edge, where cars keep left’ is not how Japanese people walk these grids. Everyday practice is left, with the cars.",
+      "suggestion": "Write the local habit (left / clearer edge). Do not replace it with a must-walk-right rule."
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "round": 1,
+  "revision_required": false,
+  "reason": "critical=0 and major=1 (<2). Staff ‘calls’ vs radio/PA is the merged factual slip; arrest wording and women-only aside are polish.",
+  "critical_count": 0,
+  "major_count": 1,
+  "minor_count": 6,
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 91,
+    "cultural_accuracy": 90,
+    "fact_source": 85,
+    "seo": 92,
+    "english": 89,
+    "originality": 88
+  },
+  "priority_notes": [
+    "No critical error: not a criminal ban; texting vs voice is correct.",
+    "One major (fact, echoed in Japanese perspective): crew ‘calls’ should be radio/PA.",
+    "Priority-seat sticker-reading already blocks outdated pacemaker-blog rules.",
+    "Fact 85 is the veto-aware pull; overall still ≥85. Revision not required (major < 2)."
+  ],
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "id": "train-staff-calls",
+      "location": "Texting Is Fine — drivers and conductors",
+      "problem": "Operations noise is radio and PA, not passenger-style phone calls.",
+      "suggestion": "Rewrite as radio/announcements. Do not invent a crew mobile-call exception.",
+      "sources": [
+        "fact-source",
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "train-arrest",
+      "location": "Announcements section — arrested",
+      "problem": "Theatrical legal ceiling.",
+      "suggestion": "Stay with not-typically-a-law and staff can ask you to stop.",
+      "sources": [
+        "cultural-accuracy",
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "train-women-only",
+      "location": "Sleep, Noise — women-only cars",
+      "problem": "Off-intent aside.",
+      "suggestion": "One sentence maximum.",
+      "sources": [
+        "reader-experience",
+        "seo-search-intent"
+      ]
+    }
+  ],
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "slug": "why-japanese-people-rarely-talk-on-the-phone-on-trains",
+  "title": "Why Japanese People Rarely Talk on the Phone on Trains",
+  "existing_articles_count": 46,
+  "pass": 2
+}

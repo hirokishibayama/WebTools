@@ -1,0 +1,72 @@
+{
+  "round": 1,
+  "slug": "what-should-you-do-when-a-japanese-person-bows-to-you",
+  "title": "What Should You Do When a Japanese Person Bows to You?",
+  "overall_score": 86,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 87,
+    "cultural_accuracy": 86,
+    "fact_source": 85,
+    "seo": 90,
+    "english": 84,
+    "originality": 84
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Why Matching Works — eye contact; FAQ ‘Do I need to look at the floor?’",
+      "problem": "Busting ‘never make eye contact’ is right for a travel nod. ‘Physics, not a ban’ and ‘a rule against eyes’ overcorrect etiquette-class teaching for deeper bows.",
+      "suggestion": "Face them for the small nod. Drop the physics/no-rule lines. Deeper folds are not this article’s job.",
+      "sources": ["cultural-accuracy", "fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Overlap with bow-instead-of-shaking-hands visitor tips; protocol recap; handshake beats",
+      "problem": "Companion already has match-roughly, don’t walk-bow, take a hand, small nod. Those bullets return here. Distinct remainder still holds (freeze, shop vs host, missed-bow, train staff, equal standard with Japanese customers).",
+      "suggestion": "Keep this slug as the protocol owner. Thin handshake/walking-bow to a sentence plus sister link. Do not grow meishi or ojigi history.",
+      "sources": ["editorial-originality", "reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Why Matching Works — ‘You need not to blast or go silent.’",
+      "problem": "Unidiomatic; volume then frequency mixes the metaphor.",
+      "suggestion": "‘Just don’t blast, and don’t go silent.’",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Apology scene — waiver / courtroom / contractual",
+      "problem": "True that a nod is not legal blame; three legal metaphors overweight a shop error.",
+      "suggestion": "One sentence in the body; keep the FAQ.",
+      "sources": ["cultural-accuracy", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Hook / matching — formality spiral; managers vs irasshaimase",
+      "problem": "Anecdotal typicality. More plausible at a desk/host than a busy register.",
+      "suggestion": "Keep existing ‘may’ hedges. Do not upgrade to always.",
+      "sources": ["japanese-perspective", "fact-source"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 5,
+  "needs_revision": false,
+  "revision_reason": "No critical issues; major count 0 (trigger is critical > 0 OR major ≥ 2).",
+  "priority_notes": [
+    "[minor/cultural+fact] Hedge eye-contact; do not deny deeper-bow gaze convention",
+    "[minor/originality+reader] Remainder is distinct HOW-TO; keep handshake thin vs sister slug",
+    "[minor/english] Fix ‘need not to blast’",
+    "Watch: do not expand into ojigi history"
+  ],
+  "remainder_judgment": "distinct-howto-holds",
+  "overlap_notes": {
+    "why-japanese-people-bow-instead-of-shaking-hands": "Visitor-tips card overlaps (match, don’t walk-bow, take a hand). This piece still owns freeze, shop vs host, skip consequences, train staff, don’t chase.",
+    "do-japanese-people-shake-hands-with-foreigners": "Hybrid owned there; this slug correctly defers.",
+    "why-japanese-people-bow-when-saying-thank-you": "Why the clerk dips owned there; this slug is receive-without-out-thanking.",
+    "why-japanese-people-bow-when-saying-sorry": "Why the fold exists owned there; this slug is response + not-blame."
+  },
+  "existing_articles_count": 54,
+  "scored_at": "2026-08-17T23:30:00+09:00"
+}

@@ -1,0 +1,25 @@
+{
+  "reviewer": "reader-experience",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Office-then-sidewalk hook answers the search in one contrast: client waist bow vs teammate chin dip plus otsukare.",
+    "Short answer arrives immediately: usually not a waist bow; nod is not ojigi; exceptions named (parents, doorway).",
+    "Visitor tips are usable on a trip: match casualness, save the modest bow for role changes, do not return listening nods with ojigi.",
+    "Scenarios (club gate, genkan, parents, spare key) are easy to picture and worth finishing for."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Hook through closing — hinge / register / track",
+      "problem": "Bowing is nicknamed a “hinge” while the genkan is also “the hinge” between inside and outside. Layered on register, peer track, and calibration, a first-time visitor can lose the through-line in the middle third.",
+      "suggestion": "Keep hinge for the genkan threshold only. Call the greeting a waist bow or dip. Swap service/peer register for service mode / friend mode in the tips."
+    },
+    {
+      "severity": "minor",
+      "location": "Intro, Why the Waist Bow Drops, tips, FAQ, close",
+      "problem": "The same thesis (drop among peers; parents/genkan/favor; nod ≠ ojigi) is restated at full volume in five places. House structure needs the recap; the middle could trust the reader more.",
+      "suggestion": "Let section 3 carry the why; keep FAQ and close short rather than re-teaching the map."
+    }
+  ]
+}

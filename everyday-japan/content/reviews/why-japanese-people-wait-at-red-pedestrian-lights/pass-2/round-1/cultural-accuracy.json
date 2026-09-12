@@ -1,0 +1,25 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Rejects ‘Japanese people never jaywalk’ as a daytime-station composite.",
+    "Regional and night variation is stated as real; a single national moral is refused.",
+    "Obedience-as-compliment is named as a stereotype in the FAQ.",
+    "Left-turning conflicts on green are the right visitor correction, not mystique."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Learn to Stop / Empty Streets — cameras",
+      "problem": "A camera on the pole or ‘station cameras’ can be read as how pedestrians are ticketed. Everyday waiting is more about other walkers, school audience, and occasional officers. CCTV is common; automated pedestrian red-light enforcement is not the usual mechanism.",
+      "suggestion": "Hedge cameras as one private worry some people mention. Do not imply a camera network that fines walkers. Keep officers as the clear compliance jump."
+    },
+    {
+      "severity": "minor",
+      "location": "Rain paragraph",
+      "problem": "Umbrellas reducing eye contact is plausible but close to a neat cultural mechanism.",
+      "suggestion": "Keep as a small observation, not a second theory of waiting."
+    }
+  ]
+}

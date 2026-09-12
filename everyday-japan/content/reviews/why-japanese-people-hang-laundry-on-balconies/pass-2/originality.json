@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Not a “Japan has no dryers” clone: the spare square meters + futon + drips story is the local supplement.",
+    "Neighbor conflict (softener, falling hangers) is the “I didn’t know that” layer.",
+    "Exceptions section prevents a sunny-Sunday stereotype."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Anti-myth close",
+      "problem": "The last two paragraphs re-teach the intro.",
+      "suggestion": "End on building rules or the bathroom fan as the same job."
+    }
+  ]
+}

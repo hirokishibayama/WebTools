@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Fact/Interpretation labels gone; prose reads as one magazine line.",
+    "Academic stack (casualization, motor habit) removed.",
+    "Closing cadence no longer mirrors the sister Watch-the-season line."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Context predicts the scene better than slogans about national character",
+      "problem": "Slightly essayistic, but clearer than the prior slogan phrase.",
+      "suggestion": "Optional: ‘better than national-character slogans’ → ‘better than a national stereotype’ if polishing later."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "School packing list (handkerchief + tissues) is the real kit, not fashion.",
+    "Forgetting, damp cuffs, spouse borrow warning, sour commuting cloth—failure modes are local.",
+    "Younger people skipping the cloth where dryers exist blocks ‘all Japanese.’",
+    "Boxed gift hanky vs drugstore white square vs mourning pocket square are correctly split."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Teachers still check, in some elementary classes",
+      "problem": "Hedged with ‘some,’ still a strong image; not every school inspects daily.",
+      "suggestion": "Keep as some classes / packing lists, not inspection as the national engine."
+    }
+  ]
+}

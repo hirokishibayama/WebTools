@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Watch item (sorting varies by municipality) is the spine.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 1,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 90,
+    "fact_source": 86,
+    "seo": 92,
+    "english": 88,
+    "originality": 90
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "School-cleaning analogy / incineration share",
+      "problem": "Optional sister-article echo; unsourced large-share burn.",
+      "suggestion": "Leave hedges; do not add numbers or a national food-waste rule.",
+      "sources": [
+        "japanese-perspective",
+        "fact-source"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Keep municipal variation as the spine."
+  ]
+}

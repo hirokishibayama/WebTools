@@ -1,0 +1,53 @@
+{
+  "status": "HUMAN_REVIEW",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips",
+      "problem": "Tip list is useful but slightly dense.",
+      "suggestion": "Lead with the two highest-stakes tips.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Closing",
+      "problem": "Final paragraph slightly restates the short answer.",
+      "suggestion": "End on one fresh concrete image.",
+      "sources": [
+        "english-naturalness"
+      ]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 87,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 87,
+    "english": 89,
+    "originality": 81
+  },
+  "final_summary": "Why Do Japanese Restaurants Serve So Many Small Dishes? is ready for human review (status=review). Overall 86. No critical issues in packaging pass; optional minor polish only. Do not publish until editor approval. Human approved for publish on 2026-09-12.",
+  "slug": "why-japanese-restaurants-serve-so-many-small-dishes",
+  "title": "Why Do Japanese Restaurants Serve So Many Small Dishes?",
+  "scored_at": "2026-09-12T00:20:00+09:00",
+  "article_status": "review",
+  "published": false,
+  "publish_status": "published",
+  "human_approved_at": "2026-09-12"
+}

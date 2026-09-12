@@ -1,0 +1,31 @@
+{
+  "reviewer": "reader-experience",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Hotel-desk hybrid hook answers the feeling before the title question: two greetings arriving at once.",
+    "Short answer lands in the third paragraph: often yes, as hospitality, not a retired bow — then says what this article uniquely covers (who starts, hybrid, settings).",
+    "Scenes teach: clerk’s second bow with the key cards; izakaya reach over a low table; homestay handshake then breakfast nods; students who will not shake a foreign classmate.",
+    "Visitor tips are usable on the day: do not force a hanging palm, do not crush, do not reach over a shop counter."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Introduction, paragraph 3",
+      "problem": "One block already delivers the thesis, four settings, two sister links, and a prohibition. A reader can feel they have finished the article before the article starts.",
+      "suggestion": "Keep the short answer and the switch claim. Move the settings list and the second cross-link into the body or a later sentence."
+    },
+    {
+      "severity": "minor",
+      "location": "Intro → Japanese-side → Hybrid → Tips → FAQ → close",
+      "problem": "Follow the lead / do not force / hybrid is overlap is restated so often that the middle can feel like a reprise after the Japanese-side section.",
+      "suggestion": "Let the Japanese-side section and the four scenes carry the new information. Keep one compact tips list and a short FAQ."
+    },
+    {
+      "severity": "minor",
+      "location": "Why a Handshake Appears Without Replacing Ojigi — queue-marks comparison",
+      "problem": "The platform-queue analogy is a slight detour from the greeting puzzle and is more abstract than the hotel and izakaya scenes.",
+      "suggestion": "Keep the matching-reduces-talk point; drop or shorten the queue cross-link unless it earns a concrete greeting beat."
+    }
+  ]
+}

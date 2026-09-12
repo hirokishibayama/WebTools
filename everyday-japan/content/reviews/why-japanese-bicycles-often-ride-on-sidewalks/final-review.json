@@ -1,34 +1,35 @@
 {
   "status": "PASS",
-  "overall_score": 89,
+  "overall_score": 88,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
     {
       "severity": "minor",
       "location": "Helmets paragraph",
-      "problem": "Off-spine legal aside.",
-      "suggestion": "Optional shorten."
+      "problem": "Off-spine legal aside; possible over-read as a hard helmet law.",
+      "suggestion": "Optional shorten; keep expectation/campaign hedge."
     },
     {
       "severity": "minor",
-      "location": "Grandparent / keep-side / eat-walking link",
-      "problem": "Small over-maps and series glue.",
+      "location": "Walking keep-side / sibling glue",
+      "problem": "Small over-maps.",
       "suggestion": "Optional polish."
     }
   ],
   "revision_rounds": 0,
   "skill_scores": {
-    "reader": 89,
-    "japanese_perspective": 91,
-    "cultural_accuracy": 90,
-    "fact_source": 88,
-    "seo": 92,
-    "english": 88,
-    "originality": 88
+    "reader": 88,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 87,
+    "originality": 87
   },
-  "final_summary": "PASS without revision. Road is the legal default; sidewalk use is framed as signs, age/disability, and unavoidable safety—not a bike lane. Top leftover issue is the helmet aside. Publishable.",
+  "final_summary": "PASS without revision. Road is the legal default; sidewalk use is signs, age/disability, and unavoidable safety—not a bike lane. Top leftover issue is the helmet aside. Publishable.",
   "slug": "why-japanese-bicycles-often-ride-on-sidewalks",
   "title": "Why Japanese Bicycles Often Ride on Sidewalks",
-  "scored_at": "2026-08-15T22:00:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

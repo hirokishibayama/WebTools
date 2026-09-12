@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Explains the job without ‘this unique aspect of Japanese culture’",
+    "Closer refuses worship"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Lede",
+      "problem": "‘Offers it back’ is slightly slogan-y.",
+      "suggestion": "Request, not two-way offering."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "reviewer": "fact-source",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Refuses a national census of daily bowers. No invented survey percentage.",
+    "Fact vs interpretation is labeled on the two claims that most often fake-number: daily rate, and pandemic destruction.",
+    "School ceremonies, service training, and public-facing dips are stated as current practice, not as law."
+  ],
+  "verified": [
+    "No national statistic of people who bow every day is cited — correctly, because none is being used.",
+    "Platform/staff bows on railways and hotel-lobby staff bows are ordinary public observations, not unique to tourists.",
+    "Keigo as a living speech register in public Japan is not a 2020s invention.",
+    "COVID distancing reduced in-person greeting opportunities; that is not evidence ojigi was abolished."
+  ],
+  "questionable": [
+    "“A department-store employee who forgets to bow may get a quiet note from a supervisor” — plausible typicality, not a documented policy.",
+    "“Apparel retailers and cafes have spent years teaching a friendlier voice” — real casual-service trend, unsourced as a training program.",
+    "“Many office workers” + zero-versus-dozen — typicality presented as the default office (see cultural/JP)."
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Department-store supervisor note; apparel “years teaching” friendlier voice",
+      "problem": "Anecdotal typicality written as what happens.",
+      "suggestion": "Keep as may / tend / in many chains. Do not add a fake manual citation."
+    },
+    {
+      "severity": "minor",
+      "location": "At work — zero-versus-dozen",
+      "problem": "Causal-sounding typicality for “office workers” without a scope. Not a number, but it behaves like one.",
+      "suggestion": "Hedge to the rooms already named later: hotels, railways, clinics, traditional manufacturers versus internal/casual offices."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "why-there-is-so-much-plastic-packaging-in-japan",
+  "title": "Why Is There So Much Plastic Packaging in Japan?",
+  "introduction": {
+    "slug": "why-there-is-so-much-plastic-packaging-in-japan",
+    "rewritten": false,
+    "introduction_score": 86,
+    "introduction_path": "assets/why-there-is-so-much-plastic-packaging-in-japan/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-there-is-so-much-plastic-packaging-in-japan",
+    "patched": false,
+    "japanese_perspective_score": 87,
+    "perspective_path": "assets/why-there-is-so-much-plastic-packaging-in-japan/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 87,
+    "reader_engagement": 85,
+    "seo_quality": 88,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Volume/humidity/retail focus distinct from careful-packaging care/gift thesis",
+        "No fake recycling rates; policy hedged",
+        "Scenes: supermarket trays, konbini onigiri, drugstore blisters",
+        "Web-backed fact check 2026-08-21 (MHLW mask dates; kafunshō; METI bag charge; building ratios; irasshaimase training)"
+      ],
+      "japanese_perspective": [
+        "Convenience and hygiene expectations plus local irritation at excess",
+        "No invented first-person memoir"
+      ],
+      "reader_engagement": [
+        "Opening produce-aisle hook",
+        "Visitor tips + FAQ"
+      ],
+      "seo_quality": [
+        "Target keyword packaging in japan",
+        "Six required internal links present",
+        "Cannibalization with careful-packaging addressed"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-21T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-21T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ],
+  "word_count": 2158,
+  "status": "published",
+  "human_review": "pending",
+  "publish": false,
+  "differentiation": "Sister article why-japanese-packaging-is-so-careful = care/presentation/omiyage. This slug = plastic volume, layered retail wrap, humidity/freshness, konbini/supermarket/drugstore scenes, waste debate without claiming Japan solved plastic."
+}

@@ -1,0 +1,10 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Intent still one-way streets / getting lost / driving",
+    "Walk-side FAQ remains a related question"
+  ],
+  "issues": []
+}

@@ -1,0 +1,27 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Distinct HOW-TO remainder holds: freeze vs over-bow, shop (one-way script) vs host (two-way turn), what happens if you skip, train staff not addressing you, don’t chase a missed bow, Japanese customers often don’t bow back either.",
+    "Not a reprint of ojigi history. Handshake-default, thanks-bow, and sorry-bow are linked out instead of re-explained.",
+    "‘Receipt, not performance’ and equal standard with the person behind you in line are angles travel blogs usually skip.",
+    "Nod-while-talking (aizuchi) is correctly not this slug."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Overlap with why-japanese-people-bow-instead-of-shaking-hands Visitor Tips",
+      "problem": "The companion already teaches match-roughly, don’t bow while walking, take an offered hand, small nod, silence is fine, and FAQ ‘should I bow back / how deep.’ Those bullets reappear here. The expansion is justified — this slug owns protocol — but the shared card is still visible.",
+      "suggestion": "Keep freeze, shop vs host, missed-bow, train staff, and equal-to-Japanese-customers as the body. Handshake and walking-bow can stay one sentence plus the sister link. Do not grow meishi or shrine rules into this piece."
+    },
+    {
+      "severity": "minor",
+      "location": "Hybrid handshake + thanks/apology scenes",
+      "problem": "Shake-hands-with-foreigners already owns the hybrid. Thank-you and sorry articles already own why the clerk dips. This piece needs only the response: take the hand; receive thanks without out-thanking; a slightly longer nod at an apology is not blame.",
+      "suggestion": "Current length is acceptable. Do not add more hybrid choreography or apology-depth charts."
+    }
+  ],
+  "existing_articles_count": 54,
+  "remainder_judgment": "distinct-howto-holds"
+}

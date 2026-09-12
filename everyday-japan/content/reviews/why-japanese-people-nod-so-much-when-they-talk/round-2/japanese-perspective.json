@@ -1,0 +1,24 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Roll-call hai is no longer sold as the origin of adult unazuki. Home pause-un as the closer cousin is what locals would actually sign.",
+    "Silent listener as checked-out, and locals mocking machine-gun hai, still read as everyday Japan.",
+    "Junior not-interrupting hedge matches how 部下の相槌 feels without turning it into harmony class."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How a Silent Listener Feels — kikoeteru?",
+      "problem": "聞こえてる？ checks audibility (phone, noise). When aizuchi stops, people more often say 聞いてる？ or 大丈夫？ The gloss ‘whether the other person is listening’ wants kiiteru, not kikoeteru.",
+      "suggestion": "Swap to kiiteru? / ‘Are you listening?’ Do not add a memoir around it."
+    },
+    {
+      "severity": "minor",
+      "location": "‘Japanese people say the same thing about quiet coworkers…’",
+      "problem": "Slight ‘Japanese people think…’ sweep. The feeling is common; the phrasing is national.",
+      "suggestion": "‘The same complaint shows up about quiet coworkers…’"
+    }
+  ]
+}

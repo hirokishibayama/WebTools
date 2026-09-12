@@ -1,0 +1,25 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Locals would nod at: the fold is a size for the inconvenience, not a confession of character; a sibling saying gomen from the fridge; a full stop-and-fold on a packed train as a new blockage.",
+    "Managers correcting a bow that is too deep for a tiny error is workplace Japan, not tourism copy.",
+    "Meiwaku as the everyday frame, trained clerks who can look textbook while tired, and friends who find a ceremonial waist bend like treating a roommate as a customer—all pass the “yes, that’s true” test.",
+    "No invented first-person Japanese memoir."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Depth, Hold, and Why Manuals Draw Angles — eshaku / keirei / saikeirei",
+      "problem": "The taxonomy is visitor-facing ビジネスマナー. Everyday talk is closer to 頭を下げる / ちゃんと謝れ / 誠意が伝わる. The childhood scene already shows the head going down; the manuals section never names that vernacular.",
+      "suggestion": "If a later pass adds a term, attach 頭を下げる to the existing childhood/fridge scenes. Do not invent a new history. Not required for this remainder."
+    },
+    {
+      "severity": "minor",
+      "location": "Fact vs interpretation — “volume knob”; “social, not spiritual”",
+      "problem": "Locals would say the bow shows 誠意 or that the apology 届いた. “Volume knob” and “not spiritual” are editor metaphors. Accurate as teaching, slightly more cynical than the inner weather.",
+      "suggestion": "Keep the hedge that angle is not a moral score. One local frame (whether it landed) is already in “How the Body Completes the Apology”—lean on that instead of mixing-board language."
+    }
+  ]
+}

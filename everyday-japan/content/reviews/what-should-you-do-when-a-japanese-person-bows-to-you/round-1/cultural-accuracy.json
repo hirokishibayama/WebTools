@@ -1,0 +1,25 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No law, no tourist protractor, no ‘Japan is uniquely spiritual.’ Remainder stays on protocol, not ojigi history.",
+    "Service bows as scripts, personal greetings as turns, friends as almost-invisible nods — registers are split, not flattened into national costume.",
+    "Doing nothing in a shop is correctly not an insult; over-bowing is friction, not disaster.",
+    "Train staff bowing to a car: visitor is not the addressee. Press-conference and shrine bows parked as different jobs."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why Matching Works — eye contact; FAQ ‘Do I need to look at the floor?’",
+      "problem": "Killing the ‘never make eye contact’ tourist myth is right for the small nod this article teaches. ‘Physics, not a ban’ and FAQ ‘so is a rule against eyes’ overcorrect. Etiquette classes do tell people not to stare at a face during a deeper keirei/saikeirei. That is convention, not only gravity.",
+      "suggestion": "Keep: for the shop-and-hello nod, face them; looking at the person is ordinary. Drop ‘physics, not a ban’ and ‘a rule against eyes.’ One line is enough: a long stare is unnecessary; a deep held fold is not this article’s job."
+    },
+    {
+      "severity": "minor",
+      "location": "Apology scene — legal waiver / courtroom",
+      "problem": "A nod receiving a shop apology is not a legal admission. True. Three courtroom metaphors in one paragraph slightly imports an American insurance anxiety into a konbini mistake.",
+      "suggestion": "FAQ already answers blame. In the scene, one sentence: nodding means you received it so they can fix the thing."
+    }
+  ]
+}

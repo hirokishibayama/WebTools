@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Closing is native magazine English again — visitors keep asking, not Search Console.",
+    "McMansion snark removed; suburban comparison reads calmer.",
+    "Scene-led opening still strong."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closing — “trade, not a costume”",
+      "problem": "Rhetorical framing remains once; effective, slightly editorial.",
+      "suggestion": "Leave; one close is enough."
+    }
+  ]
+}

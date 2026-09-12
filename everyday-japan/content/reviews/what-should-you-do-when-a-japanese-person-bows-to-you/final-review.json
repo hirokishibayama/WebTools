@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Why Matching Works — eye contact; FAQ ‘Do I need to look at the floor?’",
+      "problem": "Busting ‘never make eye contact’ is right for a travel nod. ‘Physics, not a ban’ and ‘a rule against eyes’ overcorrect etiquette-class teaching for deeper bows.",
+      "suggestion": "Face them for the small nod. Drop the physics/no-rule lines. Deeper folds are not this article’s job.",
+      "sources": ["cultural-accuracy", "fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Overlap with bow-instead-of-shaking-hands visitor tips; protocol recap; handshake beats",
+      "problem": "Companion already has match-roughly, don’t walk-bow, take a hand, small nod. Those bullets return here. Distinct remainder still holds (freeze, shop vs host, missed-bow, train staff, equal standard with Japanese customers).",
+      "suggestion": "Keep this slug as the protocol owner. Thin handshake/walking-bow to a sentence plus sister link. Do not grow meishi or ojigi history.",
+      "sources": ["editorial-originality", "reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Why Matching Works — ‘You need not to blast or go silent.’",
+      "problem": "Unidiomatic; volume then frequency mixes the metaphor.",
+      "suggestion": "‘Just don’t blast, and don’t go silent.’",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Apology scene — waiver / courtroom / contractual",
+      "problem": "True that a nod is not legal blame; three legal metaphors overweight a shop error.",
+      "suggestion": "One sentence in the body; keep the FAQ.",
+      "sources": ["cultural-accuracy", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Hook / matching — formality spiral; managers vs irasshaimase",
+      "problem": "Anecdotal typicality. More plausible at a desk/host than a busy register.",
+      "suggestion": "Keep existing ‘may’ hedges. Do not upgrade to always.",
+      "sources": ["japanese-perspective", "fact-source"]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 87,
+    "cultural_accuracy": 86,
+    "fact_source": 85,
+    "seo": 90,
+    "english": 84,
+    "originality": 84
+  },
+  "final_summary": "PASS without a revision round. The how-to remainder is distinct from ojigi history and from the handshake/thanks/sorry cluster: freeze vs over-bow, shop script vs host turn, skip consequences, train staff not addressing you. Leftover notes are eye-contact overcorrection, unidiomatic ‘need not to blast,’ and visitor-tip overlap with the handshake-default article. Article status stays review; do not publish.",
+  "slug": "what-should-you-do-when-a-japanese-person-bows-to-you",
+  "title": "What Should You Do When a Japanese Person Bows to You?",
+  "scored_at": "2026-08-17T23:30:00+09:00",
+  "remainder_judgment": "distinct-howto-holds",
+  "publish": false,
+  "article_status": "review"
+}

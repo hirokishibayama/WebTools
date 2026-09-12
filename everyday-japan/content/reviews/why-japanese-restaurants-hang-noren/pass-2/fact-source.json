@@ -1,0 +1,37 @@
+{
+  "reviewer": "fact-source",
+  "score": 76,
+  "status": "revise",
+  "strengths": [
+    "Noren-wake is real vocabulary.",
+    "Open/closed-by-cloth is custom, not statute.",
+    "Door curtains exist outside Japan—article says so."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "When There Is No Noren — fire codes / HVAC",
+      "problem": "Causal claim without a source; fire code as primary reason is a stretch.",
+      "suggestion": "Hedge: design, sightlines, housekeeping; do not lead with fire law."
+    },
+    {
+      "severity": "minor",
+      "location": "Kitchen smell control in the lede",
+      "problem": "Unmeasured; later denied as a real system.",
+      "suggestion": "Remove from the job list."
+    }
+  ],
+  "verified": [
+    "A noren is a split shop curtain used at many restaurants and some sentō.",
+    "Hanging/taking in often signals open/closed for small shops, as custom.",
+    "Many malls, chains, and cafes have none."
+  ],
+  "questionable": [
+    "Fire codes as a primary reason malls omit noren.",
+    "Kitchen smell control as a practical job of the curtain."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "A specific century if a later edit adds a date."
+  ]
+}

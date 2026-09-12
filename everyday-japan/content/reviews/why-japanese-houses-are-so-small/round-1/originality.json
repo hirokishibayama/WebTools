@@ -1,0 +1,24 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Thesis stays on size, floor area, and footprint — land price, narrow lots, BCR/FAR, setbacks — not a redo of shoes/tatami/bath from the sister piece.",
+    "Anti-minimalism / location trade is an Everyday Japan angle tourism “tiny house romance” pages usually miss.",
+    "Explicit cross-link + unique remainder statement protects the cluster without cloning the sister."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "FAQ H2 “Feel Small” + balcony/quiet digressions",
+      "problem": "“Feel” language and habit cousins (laundry etiquette, quiet nights) risk blurring into why-japanese-homes-feel-different-from-western-homes; this URL must remain the SIZE article.",
+      "suggestion": "Rename FAQ to size wording; keep habit links to one sentence each; do not expand layout culture."
+    },
+    {
+      "severity": "minor",
+      "location": "Real-Life Scenarios — balcony laundry",
+      "problem": "Scene is useful under m² pressure but overlaps the laundry article’s territory.",
+      "suggestion": "Keep the square-meters-under-pressure line; etiquette stays offloaded (already linked)."
+    }
+  ]
+}

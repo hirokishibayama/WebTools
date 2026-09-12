@@ -1,0 +1,19 @@
+{
+  "reviewer": "reader-experience",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Missing paper-towel hook is the visitor problem; packing a cloth is the benefit.",
+    "Hankachi vs tenugui vs oshibori prevents a common mix-up early.",
+    "Do-not-borrow is memorable and useful.",
+    "Konbini replacement and summer second towel are practical closers."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer — train pole barrier",
+      "problem": "The pole arrives before restrooms and school bags, so readers may think the article is about germ theater.",
+      "suggestion": "Lead with dryer/paper gap and humidity; move pole to a later ‘sometimes’ use."
+    }
+  ]
+}

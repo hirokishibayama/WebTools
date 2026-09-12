@@ -1,0 +1,73 @@
+{
+  "round": 1,
+  "slug": "why-japanese-streets-have-so-many-utility-poles",
+  "title": "Why Do Japanese Streets Have So Many Utility Poles?",
+  "overall_score": 87,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 92,
+    "english": 82,
+    "originality": 91
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips",
+      "problem": "Tip list is useful but slightly dense.",
+      "suggestion": "Lead with the two highest-stakes tips.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "History/context",
+      "problem": "Background is qualitative; fine, but human should spot-check any named reforms.",
+      "suggestion": "Keep hedges; no new numbers without sources.",
+      "sources": [
+        "fact-source"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 7,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major < 2; optional polish only",
+  "priority_notes": [
+    "Keep status=review until human editorial approval.",
+    "Do not invent statistics.",
+    "Preserve hedges and sister-article distinctions."
+  ],
+  "scored_at": "2026-09-12T00:20:00+09:00"
+}

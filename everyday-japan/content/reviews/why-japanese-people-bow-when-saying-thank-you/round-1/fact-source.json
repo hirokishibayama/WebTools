@@ -1,0 +1,39 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Correctly rejects a legal requirement and treats angle figures as training talk, not statute.",
+    "Shop/hospitality pairing of closing phrase and bow is presented as common drill, not a census. “Do shop staff always?” in FAQ stays hedged.",
+    "Fact vs interpretation is labeled where causation is offered (learned posture + retail script + handoff). No invented percentages, yen, or named 2026 manuals.",
+    "Sumimasen’s thanks/sorry overlap and yoroshiku as a future-treatment closer are standard, not folklore."
+  ],
+  "verified": [
+    "Arigatō / arigatō gozaimasu is often paired with a dip or waist bow in face-to-face service, gift, and neighborly handoffs; not universal.",
+    "There is no law requiring a bow with thank you.",
+    "Greeting, gratitude, and apology bows are distinguished in manners teaching as different social jobs.",
+    "Retail and hospitality training commonly pairs set closings with a bow.",
+    "Eshaku (~15°) and keirei (~30°) appear as categories in manners and customer-service materials; they are not street measurements.",
+    "Children are often prompted at home and school to say thanks with a head dip (aisatsu pattern).",
+    "People often skip the body when texting arigatou, among close friends, or when rushed.",
+    "Sumimasen can carry thanks (e.g. for waiting) as well as excuse or apology.",
+    "Yoroshiku onegaishimasu is a request for future treatment, not a thank-you for a receipt."
+  ],
+  "questionable": [
+    "Managers “correct a muttered hai and a slouch more often than they measure degrees” (plausible shop-floor composite, not a measured frequency).",
+    "“The model in the training video is usually inclining as the bag changes hands” (typicality of an unnamed video).",
+    "A teenager thanking a classmate is “more likely to flick a hand than to fold at the waist” (register variation is real; the gesture is anecdotal)."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Exact degree figures quoted from a named chain’s current manual (do not add; keep as common training talk)."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Thanks Gets a Body — managers / training video",
+      "problem": "Two typicality claims (what managers correct more often; what the training video usually shows) read as observed fact.",
+      "suggestion": "Hedge as what training often models, without ranking how often managers correct slouch versus angle. Do not invent a chain name."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Opening commute scene is concrete and native-sounding.",
+    "Avoids stock lines like ‘Japan is a country where…’ and ‘It may seem strange, but…’",
+    "Closing thesis ‘still visible is not the same as still mandatory’ is crisp."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Fact: / Interpretation: labels (two sections)",
+      "problem": "Editorial worksheet voice breaks magazine feature tone. Readers feel graded, not guided.",
+      "suggestion": "Remove labels; write the date claim and the street reading as continuous paragraphs."
+    },
+    {
+      "severity": "major",
+      "location": "casualized / Casualization; motor habit; national character slogans",
+      "problem": "Academic and psych-textbook diction stacks into AI-essay texture.",
+      "suggestion": "Use plain verbs: habits loosened, people kept putting masks on without thinking, avoid national-character slogans."
+    },
+    {
+      "severity": "minor",
+      "location": "Neither group represents ‘all of Japan.’",
+      "problem": "Didactic tag after an already clear hedge.",
+      "suggestion": "Cut or fold into the prior sentence."
+    }
+  ]
+}

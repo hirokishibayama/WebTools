@@ -1,0 +1,9 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Intent still fully answered after the patch."
+  ],
+  "issues": []
+}

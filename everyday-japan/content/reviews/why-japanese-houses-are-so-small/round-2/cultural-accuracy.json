@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Indoor vs balcony exclusive-area nuance fixes the listing-math risk.",
+    "Urban/suburban/rural variation and housing-type distinctions hold.",
+    "Seismic and poverty single-cause myths still refused."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Rural / regional larger houses",
+      "problem": "“Can mean” larger older houses remains directional.",
+      "suggestion": "No invented regional survey; leave hedge."
+    }
+  ]
+}

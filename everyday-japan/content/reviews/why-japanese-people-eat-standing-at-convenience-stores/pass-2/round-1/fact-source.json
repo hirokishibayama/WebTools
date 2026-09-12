@@ -1,0 +1,29 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Microwaves, utensils, bins, optional counters/seats labeled fact.",
+    "Not every store has eat-in; policies changed—labeled fact.",
+    "Standing as space-and-schedule compromise labeled interpretation."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "COVID years banned on-site eating",
+      "problem": "True as a widespread franchise/public-health pattern, not a single national statute named.",
+      "suggestion": "Keep 'some stores'; do not upgrade to a nationwide legal ban."
+    }
+  ],
+  "verified": [
+    "Many konbini provide microwaves, disposable chopsticks, and customer bins",
+    "Eat-in space is uneven and changed during COVID-era rules",
+    "Street eating-while-walking is a separate manners pattern",
+    "Public street bins are often scarce, so store bins complete the loop"
+  ],
+  "questionable": [],
+  "unsupported": [],
+  "needs_source": [
+    "Any claim that eat-in tax rules caused standing counters"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Qualified staff for classified OTC vs open candy is legally the right split.",
+    "Tax-free on medicines flagged as ask-don't-assume.",
+    "Food-as-strategy labeled interpretation; assortment as fact."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "in stores with a pharmacist, prescription dispensing",
+      "problem": "Correctly hedged, but readers may still think every Matsukiyo dispenses prescriptions.",
+      "suggestion": "Keep the hedge; independent-pharmacy scenario already shows the other pole."
+    }
+  ],
+  "verified": [
+    "Major chains sell foods, cosmetics, household goods, and OTC in one shop",
+    "Classified medicines require registered seller or pharmacist",
+    "Multiple national/regional chains besides Matsukiyo",
+    "Urban stores often run tax-free processes for eligible visitors"
+  ],
+  "questionable": [
+    "Vest color as the reliable staff-role cue"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any claim that every chain store dispenses prescriptions"
+  ]
+}

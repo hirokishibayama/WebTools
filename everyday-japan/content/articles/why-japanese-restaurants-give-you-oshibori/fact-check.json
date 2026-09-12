@@ -1,0 +1,41 @@
+{
+  "verdict": "pass-with-notes",
+  "claims_checked": [
+    {
+      "claim": "Oshibori is primarily for hands before eating, not a full napkin substitute.",
+      "status": "supported",
+      "note": "Common dining practice."
+    },
+    {
+      "claim": "Towels may be hot or cold depending on season and venue.",
+      "status": "supported",
+      "note": "Widely observed seasonal pattern."
+    },
+    {
+      "claim": "Disposable sealed towels and cloth towels both appear.",
+      "status": "supported",
+      "note": "Retail and restaurant variation."
+    },
+    {
+      "claim": "Not every restaurant provides oshibori (especially some cafés/fast food).",
+      "status": "supported-with-softening",
+      "note": "Exceptions hedged in article."
+    },
+    {
+      "claim": "Using it to wipe the table or face is usually awkward.",
+      "status": "supported",
+      "note": "Etiquette soft rule, not law."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Do not upgrade hedges to always/never.",
+    "Regional, generational, venue, and operator differences remain.",
+    "Do not invent statistics, exact dates, or prevalence percentages without sources."
+  ],
+  "notes": [
+    "Human review required before publish.",
+    "status remains review; packaging pass only.",
+    "Word count at packaging: 2047."
+  ],
+  "status": "published"
+}

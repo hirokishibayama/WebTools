@@ -1,0 +1,84 @@
+{
+  "round": 1,
+  "revision_required": true,
+  "trigger": "major ≥ 2 (no critical)",
+  "critical_count": 0,
+  "major_count": 3,
+  "minor_count": 8,
+  "skill_scores": {
+    "reader": 76,
+    "japanese_perspective": 86,
+    "cultural_accuracy": 88,
+    "fact_source": 85,
+    "seo": 90,
+    "english": 78,
+    "originality": 86
+  },
+  "priority_note": "No critical factual errors. Revision driven by reader experience + English (meta scaffolding, duplicate scenes paragraph, unglossed terms). Cultural accuracy and Japanese perspective already strong on remainder.",
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "id": "M1-meta-scaffolding",
+      "location": "Intro short-answer + early welcome section sister routing",
+      "problem": "“Keep the remainder narrow / Persistence belongs to…” reads as editorial brief, not feature prose; delays the local why.",
+      "suggestion": "One clean scope sentence + soft sister links.",
+      "sources": ["reader-experience", "english-naturalness", "seo-search-intent"]
+    },
+    {
+      "severity": "major",
+      "id": "M2-duplicate-both-real",
+      "location": "Welcome section close vs “When Shops Skip” close",
+      "problem": "Near-duplicate flagship-vs-indie “both are real / both are Japan” paragraphs.",
+      "suggestion": "Keep one instance in Skip section; cut earlier copy and abrupt “Both are Japan.”",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "major",
+      "id": "M3-unglossed-terms",
+      "location": "aisatsu; noren",
+      "problem": "First uses lack PHILOSOPHY-required brief gloss for visitors.",
+      "suggestion": "Gloss aisatsu (挨拶) and noren (暖簾) on first appearance.",
+      "sources": ["reader-experience", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "id": "m1-training-video-hedge",
+      "location": "How Staff Learn — training video",
+      "problem": "Slightly over-specific universal training-video model.",
+      "suggestion": "Hedge with often / many shops.",
+      "sources": ["fact-source", "cultural-accuracy", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "id": "m2-cheap-wording",
+      "location": "Dip section close; closing insight",
+      "problem": "“Cheap” can misread as low-quality.",
+      "suggestion": "Prefer simple / quick / low-cost.",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "id": "m3-worksheet-labels",
+      "location": "Fact vs interpretation / Interpretation headers",
+      "problem": "Worksheet tone.",
+      "suggestion": "Optional thin; keep at most one if house style requires.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "id": "m4-casualization-echo",
+      "location": "Casualization paragraph",
+      "problem": "Near-echo of still-bow sister.",
+      "suggestion": "Keep short + link only.",
+      "sources": ["editorial-originality"]
+    }
+  ],
+  "revision_plan": [
+    "Rewrite intro scope / sister routing without “remainder narrow” editor diction",
+    "Remove duplicate both-scenes paragraph from welcome section; clean Skip section closer",
+    "Gloss aisatsu and noren",
+    "Hedge training-video line; replace cheap with simple/quick where needed",
+    "Sync draft.md after article patch",
+    "Do not invent facts; do not expand ojigi history"
+  ]
+}

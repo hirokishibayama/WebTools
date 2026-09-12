@@ -1,0 +1,29 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Not a clone of why-japanese-people-wear-masks-even-when-not-sick: sister keeps pollen as one brief layer; this piece is kafunshō-deep (forecasts, eyes, laundry, drugstore walls, hanami overlap, rainy low-count days).",
+    "Local-side details readers rarely get from tourism listicles: kafun jōhō as rain-probability peer, office tissue infrastructure, imperfect-mask lived practice.",
+    "Clear product differentiation via early sister links and “this article stays with pollen.”",
+    "Avoids Wikipedia summary tone; scenes carry the argument."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closing Insight vs sister mask article",
+      "problem": "Anti-stereotype closing pattern overlaps sister’s “not uniquely hygienic/fearful” framing.",
+      "suggestion": "Retarget the closer to pollen calendar + drugstore seasonality rather than repeating the mask-stack moral."
+    },
+    {
+      "severity": "minor",
+      "location": "Overall vs generic hay-fever explainers",
+      "problem": "Core tree/season facts are widely known; originality lives in everyday logistics — protect that emphasis.",
+      "suggestion": "Do not pad with medical encyclopedia material or fake stats; keep street/retail/forecast texture."
+    }
+  ],
+  "existing_articles_checked": [
+    "why-japanese-people-wear-masks-even-when-not-sick",
+    "why-japanese-people-still-wear-masks-after-covid"
+  ]
+}

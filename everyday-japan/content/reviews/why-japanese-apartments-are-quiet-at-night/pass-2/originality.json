@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Not a curfew explainer; stack of thin walls + posted rules + timing",
+    "Moving-in letter and balcony-as-shared-air are visitor-useful and local",
+    "Sister links (homes, sumimasen, trash) stay adjacent, not cloned"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Sister-site echoes",
+      "problem": "Avoid-saying-no and gift articles appear at the edges.",
+      "suggestion": "Already one clause each."
+    }
+  ]
+}

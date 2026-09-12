@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Missing it in a first meeting vs fine at a konbini counter",
+    "Oily overuse in a sales pitch; blunt underuse in a first team meeting",
+    "Junior ‘be patient with me’ vs senior weight — same words"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Packaging of the self",
+      "problem": "Verbal wrap is a comparison locals would not make.",
+      "suggestion": "Do not grow."
+    }
+  ]
+}

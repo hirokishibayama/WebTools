@@ -1,0 +1,19 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Explicitly rejects “all Japanese people have kafunshō” and “every spring mask = pollen.”",
+    "Regional, yearly, rainy-day, rural/urban, and age variation are built in — not an afterthought.",
+    "Postwar sugi planting is framed as public-discussion background, multifactorial, without mystique or nationalism.",
+    "Closes by refusing uniquely cautious / polite / hygienic stereotypes."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Kafunshō Feels — “Offices and schools rarely treat March sneezing as mysterious”",
+      "problem": "Slightly broad institutional tone; some workplaces still fuss about symptoms or presentation.",
+      "suggestion": "Soften to “often” or “in many workplaces and schools.”"
+    }
+  ]
+}

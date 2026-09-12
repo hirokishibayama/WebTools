@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Magazine scenes (bored cluster, shopping bags, uniform) instead of ‘Japan is a country where’.",
+    "Short paragraphs; Japanese terms (ōdan-hodō, meiwaku, Dōro Kōtsū-hō) introduced once.",
+    "Closing refuses a morality play without a stock ‘unique culture’ bow."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Interpretation, not statute, does a lot of the waiting’",
+      "problem": "Editor-memo cadence; slightly clever at the cost of clarity.",
+      "suggestion": "Rewrite as a plain sentence about being watched versus the legal duty."
+    },
+    {
+      "severity": "minor",
+      "location": "‘the same group logic that makes people stand on one side of an escalator’",
+      "problem": "The analogy works but the sentence is long and series-aware.",
+      "suggestion": "Optional split; keep the cluster-wait observation without the escalator clause."
+    }
+  ]
+}

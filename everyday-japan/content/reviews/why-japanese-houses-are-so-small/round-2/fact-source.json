@@ -1,0 +1,31 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Exclusive-area indoor vs balcony clarification reduces unsupported listing teaching.",
+    "Still no fake national m² average or magic national BCR/FAR percentage.",
+    "Land-price and seismic claims remain labeled or hedged."
+  ],
+  "verified": [
+    "Kenpei-ritsu and yōseki-ritsu constrain footprint and total floor (zoning-local).",
+    "Setbacks can shrink buildable land on narrow roads.",
+    "Household size decline is a long-term directional demographic pattern."
+  ],
+  "questionable": [
+    {
+      "claim": "Central land values frequently high by international residential standards.",
+      "note": "Still qualitative; acceptable with Fact/Interpretation framing."
+    }
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Land price “international” comparison",
+      "problem": "Unanchored comparative phrasing remains.",
+      "suggestion": "Do not add invented ¥/m²; leave hedged."
+    }
+  ]
+}

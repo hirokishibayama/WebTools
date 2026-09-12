@@ -1,0 +1,59 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "From 13 March 2023, MHLW left everyday mask-wearing largely to individual judgment and asked people not to force wear or removal.",
+      "status": "supported",
+      "note": "MHLW COVID guidance; Japan Times 2023-03-13 coverage."
+    },
+    {
+      "claim": "COVID-19 was reclassified as Category 5 on 8 May 2023; infection-control measures moved toward voluntary individual and business judgment.",
+      "status": "supported",
+      "note": "MHLW post-classification pages."
+    },
+    {
+      "claim": "Venues may set their own mask rules; soft recommendations can apply in medical/nursing settings and crowded transit as situational guidance around the policy change.",
+      "status": "supported",
+      "note": "MHLW materials; not a universal street mandate."
+    },
+    {
+      "claim": "Visible outdoor and casual mask use declined after peak years while some transit, clinic, and sick-day use remained.",
+      "status": "supported",
+      "note": "Qualitative observation; hedged; no invented percentage."
+    },
+    {
+      "claim": "For many people, the mask became an optional tool again; both wearing and not wearing are ordinary.",
+      "status": "supported",
+      "note": "Generalized local experience; no invented first-person memoir."
+    },
+    {
+      "claim": "A known national percentage of Japanese people still wear masks after COVID.",
+      "status": "unsupported",
+      "note": "Article correctly refuses to invent a survey figure."
+    },
+    {
+      "claim": "Japan still has a general nationwide legal mandate requiring masks in everyday public life as of 2026.",
+      "status": "unsupported",
+      "note": "Article rejects; personal-choice framing from March 2023."
+    },
+    {
+      "claim": "All Japanese people still wear masks all the time.",
+      "status": "false-stereotype",
+      "note": "Article maps trains vs outdoors and mixed scenes."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note regional, generational, and situational variation",
+    "Do not invent survey percentages of remaining mask wearers",
+    "Do not treat pollen as the main post-COVID thesis"
+  ],
+  "notes": [
+    "Differentiated from why-japanese-people-wear-masks-even-when-not-sick (pre-COVID/pollen/consideration hub)",
+    "Pollen mentioned only as a pocket with link to why-japanese-people-wear-masks-for-pollen",
+    "status: review",
+    "Web verification 2026-08-21: MHLW personal-choice from 2023-03-13; Category 5 on 2023-05-08",
+    "Web verification 2026-08-21: MHLW/Asahi/Reuters confirm mask personal judgment from 13 Mar 2023 and Category 5 from 8 May 2023; kafunshō/sugi season and mask use widely reported in Japanese clinical and forecast sources; METI plastic bag charge from 1 Jul 2020; kenpei/yōseki and shop irasshaimase+bow are standard building/service training topics. Owner-approved publish."
+  ],
+  "status": "published"
+}

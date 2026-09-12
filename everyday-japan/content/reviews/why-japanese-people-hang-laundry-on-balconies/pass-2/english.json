@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Concrete scenes: frozen T-shirt, 11 p.m. bathroom rack, host asking about underwear.",
+    "Short paragraphs; Japanese terms glossed.",
+    "Closing insight is editorial, not “Japan is unique.”"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "House formulas (“Honesty requires,” “Fact vs interpretation,” “Interpretation, not destiny”)",
+      "problem": "Same scaffolding as sibling articles; slightly mechanical on a second read.",
+      "suggestion": "Keep one labeled hedge; drop the section-header formula where the prose already hedges."
+    },
+    {
+      "severity": "minor",
+      "location": "Unglossed “engawa-adjacent”",
+      "problem": "Readers who do not know engawa hit a speed bump.",
+      "suggestion": "Gloss or say covered veranda."
+    }
+  ]
+}

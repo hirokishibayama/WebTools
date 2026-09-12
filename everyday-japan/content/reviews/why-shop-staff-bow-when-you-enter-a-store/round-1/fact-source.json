@@ -1,0 +1,36 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No fake national percentages; legal claim correctly rejected.",
+    "Observational claims match fact-check.json and research remainder (entry + irasshaimase).",
+    "Causal claims about volume and asymmetry are framed as interpretation / room design."
+  ],
+  "verified": [
+    "Many retail/hospitality settings use irasshaimase often with a head dip or small bow (not universal).",
+    "No law requires irasshaimase or a bow at entry.",
+    "Japanese customers often do not bow back at shop entry.",
+    "Casual shops, busy moments, and some brand voices shrink or skip the greeting."
+  ],
+  "questionable": [
+    "Managers correct muttered shelf-facing greetings more often than they measure degrees (plausible training pattern; not surveyed).",
+    "“The model in the video usually faces the door” (common in chain training materials; over-specific if read as universal)."
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Staff Learn — training video sentence",
+      "problem": "Slight over-specificity without hedge.",
+      "suggestion": "Add “often / in many shops” or “training clip” hedge; do not invent a named manual."
+    },
+    {
+      "severity": "minor",
+      "location": "Call-center smile analogy",
+      "problem": "Comparative analogy is interpretive, not a Japan fact claim.",
+      "suggestion": "Fine as interpretation; keep short."
+    }
+  ]
+}

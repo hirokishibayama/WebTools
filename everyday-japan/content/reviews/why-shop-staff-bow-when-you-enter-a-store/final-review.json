@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "overall_score": 89,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Early sister-link density in welcome section",
+      "problem": "Three sister links in one paragraph remain slightly dense.",
+      "suggestion": "Optional thin later; not blocking.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Manager correction / training-clip sentences",
+      "problem": "Anecdotal typicality, already hedged with often / many shops.",
+      "suggestion": "Keep may-observation; never invent a named manual quote.",
+      "sources": ["fact-source", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Deep-bow tip funeral comparison; casualization sister echo",
+      "problem": "Slight dramatic wording; short intentional echo of still-bow.",
+      "suggestion": "Optional polish only; do not expand casualization thesis here.",
+      "sources": ["english-naturalness", "editorial-originality"]
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 90,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 88,
+    "originality": 88
+  },
+  "final_summary": "PASS after one revision. Shop-entry irasshaimase + dip reads as a workplace script and room-design habit, not a personal welcome — with clear one-way asymmetry and skip/shrink variation. Round 1 fixed editor meta scaffolding, a duplicate sampling paragraph, unglossed aisatsu/noren, and over-specific training-video wording. No critical or major issues remain. Article status stays review; do not publish in this pass.",
+  "slug": "why-shop-staff-bow-when-you-enter-a-store",
+  "title": "Why Do Shop Staff Bow When You Enter a Store?",
+  "scored_at": "2026-08-21T17:05:00+09:00"
+}

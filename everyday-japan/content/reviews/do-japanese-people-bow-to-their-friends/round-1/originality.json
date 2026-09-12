@@ -1,0 +1,19 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Not a how-to-bow tourism page and not a rewrite of still-bow-every-day. The dedicated claim is that the waist bow dropping among equals is the friendship signal.",
+    "Japanese-side supplements readers cannot get from a depth chart: genkan bow belongs to the house; a foreign friend does not restore the clerk bow; listening nods are not ojigi.",
+    "Sibling overlap is assigned, not cloned: public persistence, handshake-vs-bow system, aizuchi, and shoe-boundary each get a handoff."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Section architecture vs still-bow-every-day",
+      "problem": "Shared house frames (What Visitors Are Actually Seeing, Fact vs interpretation, A visitor overdoing it, otsukare sidewalk) make the pair feel like twins until the remainder lands.",
+      "suggestion": "Keep the remainder. No need to invent a new skeleton; the hinge/jargon pass should already make this piece sound less like a memo to the other bow articles."
+    }
+  ],
+  "existing_articles_count": 53
+}

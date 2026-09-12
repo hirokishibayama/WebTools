@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title and hook match “why shop staff bow / irasshaimase” intent.",
+    "FAQ covers bow-back, volume, social vs service, all-shops, say-something-back, thanks-vs-entry.",
+    "Sister links route off-intent digressions (history, persistence, protocol) instead of stuffing them."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Early sister-link block",
+      "problem": "Heavy routing can distract from the answer before H2 substance.",
+      "suggestion": "Thin the intro routing; keep FAQ and mid-body links for related intent."
+    }
+  ]
+}

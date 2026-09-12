@@ -1,0 +1,24 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Not a sacred veil; not every restaurant; Edo paintings ≠ 2019 ramen ritual.",
+    "Sento vs restaurant jobs are distinguished.",
+    "Tourist-street fake-old indigo is called decoration."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Short answer: kitchen smell control",
+      "problem": "Overstates a minor physical effect and collides with the later anti-magic exhaust paragraph.",
+      "suggestion": "Treat air as a small side effect, not a listed job."
+    },
+    {
+      "severity": "minor",
+      "location": "Weather soaking cheap dye",
+      "problem": "Happens; not unique.",
+      "suggestion": "Fine as one weather beat."
+    }
+  ]
+}

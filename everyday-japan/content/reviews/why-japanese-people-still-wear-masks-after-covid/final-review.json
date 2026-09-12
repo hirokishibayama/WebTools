@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "overall_score": 90,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Optional Tool / visitor tips / ‘slogans about national character’",
+      "problem": "Light residual motivation overlap with Linger scenes; tip checklist shape still echoes the not-sick sister; one slightly essayistic line remains.",
+      "suggestion": "Optional polish only. Do not expand pollen/pre-COVID stack.",
+      "sources": ["reader-experience", "editorial-originality", "english-naturalness"]
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 90,
+    "fact_source": 91,
+    "seo": 91,
+    "english": 89,
+    "originality": 89
+  },
+  "final_summary": "PASS after one revision. Post-COVID ‘still’ remainder is distinct from the not-sick hub: 2023 personal-choice / Category 5 dates once, casualization scenes, situational pockets, no fake survey %. Round 1 fixed policy replay, worksheet English, and the folded-transit-map local miss. Article status stays review; do not publish in this pass.",
+  "slug": "why-japanese-people-still-wear-masks-after-covid",
+  "title": "Why Do Japanese People Still Wear Masks After COVID?",
+  "article_status": "review",
+  "scored_at": "2026-08-21T17:22:00+09:00"
+}

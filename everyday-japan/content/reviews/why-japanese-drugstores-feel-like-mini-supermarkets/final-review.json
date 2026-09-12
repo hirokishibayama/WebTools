@@ -6,9 +6,15 @@
   "minor_issues": [
     {
       "severity": "minor",
-      "location": "Donki-type / Create",
-      "problem": "Insider shorthand for Don Quijote; Create SD shortened.",
-      "suggestion": "Leave; body already names multiple chains."
+      "location": "vest color",
+      "problem": "Over-specific staff cue.",
+      "suggestion": "Window/registered counter is the local signal."
+    },
+    {
+      "severity": "minor",
+      "location": "originality",
+      "problem": "Mini-mart drugstore is a familiar expat observation.",
+      "suggestion": "Flyer + qualified corner + two footprints remain the distinctive layer."
     }
   ],
   "revision_rounds": 0,
@@ -19,10 +25,11 @@
     "fact_source": 86,
     "seo": 90,
     "english": 87,
-    "originality": 86
+    "originality": 85
   },
-  "final_summary": "PASS without revision. Chains compete as discounters with a real pharmacist/registered-seller corner; tax-free tourist baskets and Tuesday tissue runs share a floor without turning Japan into Matsukiyo-only.",
+  "final_summary": "PASS without revision on this independent pass. Chains compete as discounters with a real medicines corner; tourist tax-free and Tuesday tissue runs share a floor. Not Matsukiyo-only.",
   "slug": "why-japanese-drugstores-feel-like-mini-supermarkets",
   "title": "Why Japanese Drugstores Feel Like Mini-Supermarkets",
-  "scored_at": "2026-08-15T23:20:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

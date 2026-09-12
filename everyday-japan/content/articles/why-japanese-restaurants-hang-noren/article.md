@@ -138,6 +138,8 @@ If you only photograph a backstreet at dusk, Japan is a nation of split curtains
 
 **Takeout windows may have a short *noren* or none.** The open/closed logic still tracks lights and staff more than fabric.
 
+The fabric is only one door signal. Many shops also announce entry with [irasshaimase](/why-japanese-restaurants-say-irasshaimase) once you are past the curtain.
+
 ---
 
 ## Noren in Japan FAQ

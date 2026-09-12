@@ -1,0 +1,30 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Concrete scenes (tissue pack as second wallet, endcap rebuild, balcony drying cancel) sound magazine-feature, not guidebook.",
+    "Most hedges are natural (“for many,” “often,” “treat as a sketch”).",
+    "Closing avoids wonder-tone and clickbait."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Fact vs interpretation” / “Interpretation, not destiny”",
+      "problem": "Meta labels sound like editorial QA left in the copy.",
+      "suggestion": "Same ideas in plain sentences without rubric headers."
+    },
+    {
+      "severity": "minor",
+      "location": "Real-Life Scenes — “slightly armored”",
+      "problem": "Metaphor is a touch theatrical for an otherwise calm register.",
+      "suggestion": "Prefer masked, tissues ready, occasional outdoor glasses."
+    },
+    {
+      "severity": "minor",
+      "location": "Closing — uniquely cautious / polite",
+      "problem": "Closing vocabulary closely echoes the sister mask article’s anti-stereotype line.",
+      "suggestion": "Keep the point; vary the wording so this piece does not sound cloned at the exit."
+    }
+  ]
+}

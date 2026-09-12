@@ -1,0 +1,28 @@
+{
+  "reviewer": "fact-source",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "No survey percentages. Youth casualization is a trend in casual speech, not a census.",
+    "Invented expensive-request / shop-counter interiors are gone. Large ask and did something happen? are social readings, not quoted as attested speech.",
+    "Uchi/soto still flagged. Homeroom, genkan phrases, and parent greetings stay in the ordinary/often band."
+  ],
+  "verified": [
+    "No law requires or forbids friends to bow.",
+    "Aizuchi / unazuki are listening, not greeting ojigi.",
+    "Hajimemashite, yoroshiku, ojama shimasu/shimashita, otsukare are ordinary in the scenes named."
+  ],
+  "questionable": [
+    "Desu/masu often bringing the neck with it remains a useful observation, not a measured rule."
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why the Waist Bow Drops — speech and posture",
+      "problem": "Speech-posture coupling is still stated a little tightly for an unmeasured habit.",
+      "suggestion": "Already has often. Leave unless a later pass wants “can bring the neck.”"
+    }
+  ]
+}

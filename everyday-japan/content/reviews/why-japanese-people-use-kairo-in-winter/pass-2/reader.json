@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Konbini basket plus platform stick-on is the scene visitors actually meet.",
+    "Uneven heat (room, hallway, wait, train) is the why, not a quirk list.",
+    "Tips on adhesive vs pocket, trains too warm, and not sleeping on a pack are practical."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Dryers of a different kind—the stick-on pack” in the lede",
+      "problem": "Laundry-dryer echo can confuse for a beat.",
+      "suggestion": "Say adhesive packs keep hands free, without “dryers.”"
+    }
+  ]
+}

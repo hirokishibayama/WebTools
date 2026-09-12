@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "1 mm forecast vs vinyl forest is the right surprise",
+    "Konbini umbrella, train drips, and ‘you may skip one’ are usable",
+    "Higasa vs rain umbrella prevents a common mix-up"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Packaging of the body",
+      "problem": "Abstract compared with the commute reasons.",
+      "suggestion": "Already caveated; do not expand."
+    }
+  ]
+}

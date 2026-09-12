@@ -1,7 +1,7 @@
 ---
 title: "Why Do Japanese Restaurants Often Give Free Water or Tea?"
-seo_title: "Why Japanese Restaurants Give Free Water or Tea"
-description: "Free water and tea at Japanese restaurants reflect everyday service norms, not a tourist bonus. Learn omotenashi, costs, and what to expect as a visitor."
+seo_title: "Why Do Japanese Restaurants Give Free Water or Tea?"
+description: "Sit down at a Japanese restaurant and water or tea often arrives before you order—usually free. Learn why that happens, when it doesn’t, and what visitors should do."
 slug: "why-japanese-restaurants-often-give-free-water-or-tea"
 category: "Food"
 tags:
@@ -11,7 +11,7 @@ tags:
   - dining etiquette
   - everyday Japan
 published_at: "2026-08-06"
-updated_at: "2026-08-06"
+updated_at: "2026-09-12"
 status: "published"
 hero_prompt: "Documentary editorial photograph inside a modest Japanese restaurant: a ceramic cup of hot barley tea on a wooden table beside a small water glass, steam visible, warm interior lighting, other diners softly blurred in background, candid and realistic, natural wood and neutral tones, no staged food styling, no stereotypes, no visible brand logos, no text, 16:9."
 og_image: "/why-japanese-restaurants-often-give-free-water-or-tea/opengraph-image"
@@ -194,6 +194,8 @@ A brief *arigatō gozaimasu* when served is polite. Extended speeches about Japa
 ### 7. Carry your own bottle for walking around
 
 Complimentary restaurant drinks do not mean free water everywhere in public life. Many travelers carry a bottle for sightseeing and accept restaurant tea as part of seated meals.
+
+Related table rituals often arrive in the same first minutes: a shouted [irasshaimase](/why-japanese-restaurants-say-irasshaimase) at the door, and sometimes a [wet towel (oshibori)](/why-japanese-restaurants-give-you-oshibori) before the menu settles.
 
 ---
 

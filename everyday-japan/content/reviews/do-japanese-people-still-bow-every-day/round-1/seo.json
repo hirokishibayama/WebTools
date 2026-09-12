@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title is the query. The first screen answers yes/no by room, which is what “still bow every day” is actually asking.",
+    "FAQ covers decline among young people, disappearing headlines, pandemic, and whether the visitor must perform — related searches without stuffing.",
+    "Cluster links send history, friends, phone-bow, handshake-switch, and how-to-respond off this URL. Remainder stays still / who / where.",
+    "H2s are readable questions and scene labels, not keyword stacks."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 “Ordinary as Thank You, Not a Home Performance”",
+      "problem": "Accurate locally; a scanner searching “still bow” may not map it to work-versus-home until they read.",
+      "suggestion": "Optional: a plainer H2 that still names work vs home. Not worth a rewrite for SEO alone."
+    }
+  ]
+}

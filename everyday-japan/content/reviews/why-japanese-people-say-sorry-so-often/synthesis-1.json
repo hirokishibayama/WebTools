@@ -1,0 +1,89 @@
+{
+  "overall_score": 76,
+  "skill_scores": {
+    "reader": 77,
+    "japanese_perspective": 80,
+    "cultural_accuracy": 78,
+    "fact_source": 84,
+    "seo": 86,
+    "english": 81,
+    "originality": 72
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Automatic Grease + What Visitors Hear + train bump + visitor sumimasen advice vs. why-japanese-people-say-sumimasen-so-often",
+      "problem": "The first half still retells the published sumimasen article: childhood absorption, shops/offices, locals are not guilty, the shrug line, train-shoulder sumimasen, serious harm needs more than a word, and “don’t apologize every sentence.” The ecology remainder (ladder, meiwaku, English sorry, non-apology) is declared but diluted.",
+      "suggestion": "Rewrite the local section so it is not the sister’s experience beat. Point to the dictionary article; teach meiwaku, register, hotel English, and when people do not apologize. Let the train scene be leftover micro-collision after a queue, not a second sumimasen lesson.",
+      "sources": ["editorial-originality", "japanese-perspective", "seo-search-intent"]
+    },
+    {
+      "severity": "major",
+      "location": "Intro short answer + first two body sections",
+      "problem": "Grease-versus-guilt is fully stated in the intro, then restated twice before meiwaku and the ladder arrive. Mid-article dropout: the unique payload is late.",
+      "suggestion": "Short intro payoff. Section 1 = visitor English-collapse only. Section 2 = local texture that is not another not-self-hatred paragraph. Bring meiwaku/ladder forward.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "major",
+      "location": "What Visitors Hear (English sorry = blame) vs. Automatic Grease (door “sorry”)",
+      "problem": "The central contrast contradicts itself. If English already has cheap friction-sorry, visitors-hear-guilt-because-English-means-blame does not explain the puzzle. Density, ladder, and short-wait scripts do.",
+      "suggestion": "English has both blame-sorry and cheap sorry; visitors overweight blame. Japan adds more collisions, a wider ladder, and scripts after waits that do not feel like waits.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Opening metaphors; “the ladder moved”; closing soundtrack",
+      "problem": "Dramatic or elliptical phrasing oversells the visitor straw man and slightly mystifies the scenes.",
+      "suggestion": "Keep one sharp misread. Cut “choir.” Say the register got fuller. One closing image.",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku section — handshake/greeting-bow link; televised deep bow",
+      "problem": "Off-remainder cluster glue. Handshake is a different article; TV bows belong to bow-when-sorry.",
+      "suggestion": "Keep one pointer to the apology-bow piece. Drop handshake. Keep press-conference language to a clause.",
+      "sources": ["editorial-originality", "seo-search-intent", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "“Fact vs interpretation” labels; unnamed business-manner guides; academic papers without sources list",
+      "problem": "Worksheet labels slow the feature. Citations are real but visitor-unfriendly; “guides warn” is unsourced.",
+      "suggestion": "Hedge in prose. One background sentence for Maddux/Wagatsuma. Optional sources list from research.md—no new facts.",
+      "sources": ["reader-experience", "english-naturalness", "fact-source"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 3,
+  "minor_count": 3,
+  "needs_revision": true,
+  "revision_reason": "Trigger is critical > 0 OR major ≥ 2; three merged majors (sumimasen cannibalization, early thesis restatement, English-sorry contradiction)",
+  "priority_notes": [
+    "[major/originality+JP+SEO] First half cannibalizes the sumimasen dictionary → protect ecology remainder",
+    "[major/reader] Grease-vs-guilt restated before meiwaku/ladder → cut early duplication",
+    "[major/cultural] English sorry as blame vs door-sorry → resolve in one contrast",
+    "[minor/english] Dramatic choir / elliptical ladder / soundtrack",
+    "[minor/originality+SEO] Handshake link and TV bow off-remainder",
+    "[minor/fact] Unnamed guides; academic names without follow-up"
+  ],
+  "angle_vs_companion": {
+    "companion_slug": "why-japanese-people-say-sumimasen-so-often",
+    "this_angle": "Apology ecology: register ladder, meiwaku, English “sorry” as translation bucket, when people do not apologize",
+    "companion_angle": "One-word dictionary: sumimasen as sorry / excuse me / thanks",
+    "verdict": "Angles are complementary on paper; execution still retells too much of the companion. Revision must keep the ecology and stop rewriting the dictionary.",
+    "cluster_skim": [
+      "why-japanese-people-bow-when-saying-sorry (body remainder; light meiwaku echo)",
+      "why-japanese-people-nod-so-much-when-they-talk (distinct)",
+      "why-japanese-people-bow-when-saying-thank-you (distinct; sumimasen overlap lives there)",
+      "do-japanese-people-bow-to-their-friends (distinct)",
+      "do-japanese-people-still-bow-every-day (distinct)",
+      "do-japanese-people-shake-hands-with-foreigners (off-intent link in this draft)",
+      "what-should-you-do-when-a-japanese-person-bows-to-you (distinct)"
+    ]
+  },
+  "round": 1,
+  "slug": "why-japanese-people-say-sorry-so-often",
+  "title": "Why Do Japanese People Say “Sorry” So Often?",
+  "existing_articles_count": 1,
+  "scored_at": "2026-08-17T14:30:00.000Z"
+}

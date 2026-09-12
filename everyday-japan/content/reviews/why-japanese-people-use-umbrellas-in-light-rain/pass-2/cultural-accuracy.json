@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Not everyone; office/school/hair overrepresented",
+    "Not uniquely Japanese; cheap replacement + walk–train–walk + humidity",
+    "Not a ritual of respect toward rain"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Packaging comparison",
+      "problem": "Hedged resemblance, not a cause.",
+      "suggestion": "Do not turn into a grand theory."
+    }
+  ]
+}

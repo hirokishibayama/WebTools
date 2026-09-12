@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "overall_score": 89,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Locals — pull a tab",
+      "problem": "Residual pull-tab mention in childhood paragraph.",
+      "suggestion": "Optional trim on human pass."
+    },
+    {
+      "severity": "minor",
+      "location": "Younger shoppers / urban chains",
+      "problem": "Slightly neat demographic hedge.",
+      "suggestion": "Leave or soften wording."
+    },
+    {
+      "severity": "minor",
+      "location": "Policy — recycling frameworks",
+      "problem": "Frameworks unnamed beyond 2022 act.",
+      "suggestion": "Optional Containers and Packaging Recycling Law; no rates."
+    },
+    {
+      "severity": "minor",
+      "location": "Closing Insight",
+      "problem": "Retail-norms / climate-destiny line echoes the humidity fix.",
+      "suggestion": "Optional soft trim."
+    },
+    {
+      "severity": "minor",
+      "location": "Overall structure",
+      "problem": "Series skeleton still parallels careful-packaging sister.",
+      "suggestion": "Acceptable while volume remainder holds."
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 88,
+    "seo": 92,
+    "english": 90,
+    "originality": 88
+  },
+  "final_summary": "PASS after one revision. Article stays on plastic VOLUME (humidity + retail norms + transit/portion pressures), not gift presentation; sister careful-packaging remainder is clear. No invented recycling rates. status remains review.",
+  "slug": "why-there-is-so-much-plastic-packaging-in-japan",
+  "title": "Why Is There So Much Plastic Packaging in Japan?",
+  "scored_at": "2026-08-21T17:05:00+09:00",
+  "article_status": "review",
+  "publish": false
+}

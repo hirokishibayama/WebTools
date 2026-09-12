@@ -1,37 +1,54 @@
 {
   "status": "PASS",
-  "overall_score": 88,
+  "overall_score": 87,
   "critical_issues": [],
   "major_issues": [
     {
       "severity": "major",
-      "location": "Repeated dryer/folklore thesis",
-      "problem": "Anti-myth is correct but restated through intro, middle, FAQ, and close.",
-      "suggestion": "Optional trim; not required by revision threshold.",
-      "sources": ["reader-experience"]
+      "location": "Intro through FAQ/close — dryer/folklore thesis",
+      "problem": "Anti-myth is correct but restated until logistics compete with the same sentence.",
+      "suggestion": "Keep hedge in short answer, FAQ, close; let the middle be placement, drips, futons, rules.",
+      "sources": [
+        "reader-experience",
+        "editorial-originality"
+      ]
     }
   ],
   "minor_issues": [
     {
       "severity": "minor",
-      "location": "School still teaches airing",
-      "problem": "Curriculum-flavored claim without a source.",
-      "suggestion": "Attribute to humidity and closets.",
-      "sources": ["japanese-perspective", "fact-source"]
+      "location": "Households — school still teaches airing",
+      "problem": "Curriculum-flavored claim without a source; locals cite mold and closets.",
+      "suggestion": "Drop school; keep humidity.",
+      "sources": [
+        "japanese-perspective",
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "engawa / house formulas / postcard motif",
+      "problem": "Unglossed term and repeated editorial scaffolding.",
+      "suggestion": "Gloss or drop engawa; keep two postcard uses.",
+      "sources": [
+        "english-naturalness",
+        "seo-search-intent"
+      ]
     }
   ],
   "revision_rounds": 0,
   "skill_scores": {
-    "reader": 87,
-    "japanese_perspective": 90,
-    "cultural_accuracy": 91,
-    "fact_source": 84,
+    "reader": 85,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 90,
+    "fact_source": 83,
     "seo": 90,
-    "english": 86,
-    "originality": 88
+    "english": 85,
+    "originality": 87
   },
-  "final_summary": "PASS without a revision round: critical=0 and only one aggregated major. Dryers, bathroom kansōki, combo machines, and coin laundry are already on the page; balcony hanging is framed as space, cost, futons, and rules—not a missing-appliance nation. Human editors may trim the repeated postcard/anti-myth lines before publish.",
+  "final_summary": "PASS without a revision round this pass: critical=0 and one aggregated major (repeated dryer/folklore thesis). Dryers, bathroom kansōki, combo machines, and coin laundry remain on the page; hanging is space, cost, futons, and rules. Optional trim before publish; school-teaches-airing is still a minor hedge.",
   "slug": "why-japanese-people-hang-laundry-on-balconies",
   "title": "Why Japanese People Hang Laundry on Balconies",
-  "scored_at": "2026-08-15T23:05:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

@@ -1,0 +1,25 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Title and slug match the query: why Japanese people nod when they talk.",
+    "Short answer and FAQ hit the real intents: is it agreement, is it a bow, should visitors nod, can hai mean yes in a meeting.",
+    "Keywords (aizuchi, unazuki, hai) appear in natural sentences, not stuffed.",
+    "Meta description states the unique claim: listening receipts, not a greeting bow."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "First H2 title; internal links",
+      "problem": "‘The Nod Is Not a Bow’ and links to handshake-bow, friends-bow, sumimasen, yoroshiku pull the page toward the ojigi cluster. Searchers for nodding/aizuchi may bounce into greeting-bow answers.",
+      "suggestion": "Keep one fence sentence and the FAQ ‘Is this the same as bowing?’ Retitle the first body H2 toward listening vs agreement. Prefer conversation-cluster links (soft no, daijoubu) in the body."
+    },
+    {
+      "severity": "minor",
+      "location": "H2 Why the Head Keeps Time",
+      "problem": "Magazine heading does not echo the query language (‘does nodding mean yes,’ ‘what is aizuchi’).",
+      "suggestion": "Optional: a plainer H2 or H3 such as ‘Does the nod mean yes?’ The FAQ already covers this; do not keyword-stuff the prose."
+    }
+  ]
+}

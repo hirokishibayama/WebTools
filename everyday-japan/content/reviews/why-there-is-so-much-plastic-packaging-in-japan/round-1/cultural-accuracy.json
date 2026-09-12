@@ -1,0 +1,24 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Rejects gift-ceremony and recycling-victory stereotypes without exoticizing Japan",
+    "Loose bins, patchwork reduction, and local irritation keep the picture non-monolithic",
+    "Gift culture correctly demoted to a side current for grocery volume"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Why Volume Built Up — Humidity and freshness",
+      "problem": "Humidity is framed as a near-primary engine of plastic volume; other humid markets package differently. Risks a soft 'Japan climate unique' story.",
+      "suggestion": "Keep humidity as one pressure, then stress that retail hygiene norms, dating, and complaint aversion amplify it — not climate destiny alone."
+    },
+    {
+      "severity": "minor",
+      "location": "Retail standards — 'proper' food looks sealed",
+      "problem": "Slight consumer-psychology overclaim; not all shoppers treat unwrapped as riskier.",
+      "suggestion": "Already uses 'can feel'; keep that hedge and avoid 'once customers learn' as a completed national lesson."
+    }
+  ]
+}

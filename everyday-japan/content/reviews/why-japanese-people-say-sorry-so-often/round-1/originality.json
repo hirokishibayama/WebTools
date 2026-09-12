@@ -1,0 +1,31 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 72,
+  "status": "revise",
+  "strengths": [
+    "Declared remainder vs. the published sumimasen dictionary is the right editorial move",
+    "Hotel English “sorry” as a translation bucket is information readers will not get from the sister word-piece",
+    "Meiwaku as organizing concept, the gomen-to-mōshiwake ladder, and a full “when they do not apologize” section are the ecology this slug should own",
+    "Cluster links to bow-when-sorry are justified; nod / thank-you bow / friends / still-bow / handshake are mostly left alone"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Automatic Grease + What Visitors Hear + train-bump scene + visitor tip “calm sumimasen” vs. why-japanese-people-say-sumimasen-so-often",
+      "problem": "Too much of the published sister is replayed: childhood absorption, shops and offices, locals do not feel guilty, Japanese readers shrug, train-shoulder sumimasen, serious harm needs more than a word, “don’t insert an apology into every sentence,” and the uniquely-humble rebuttal. A reader of both pieces gets a second “frequency is not confession” essay with a ladder bolted on. The ecology remainder is real; the first half still cannibalizes the dictionary article.",
+      "suggestion": "Protect meiwaku, register, English sorry, and non-apology. Rewrite the local section so it is not the sister’s “How Japanese People Experience Sumimasen.” Let the train scene illustrate leftover micro-collision after a queue, not “people say sumimasen when they bump you” again. Point to the sister for the word; do not reteach it."
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku explanation + service vs friends vs TV bow vs. why-japanese-people-bow-when-saying-sorry",
+      "problem": "Meiwaku-as-imposition and the service-script versus friends split are also the bow-when-sorry article’s frame. Light cluster echo, not a rewrite.",
+      "suggestion": "Keep meiwaku here as the verbal why. Leave depth/hold/saikeirei and the news-clip bow to that sibling."
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku section — greeting bows versus handshakes link",
+      "problem": "Handshake/greeting-bow is a different cluster remainder and does not add an “I didn’t know that” to the apology ecology.",
+      "suggestion": "Delete that cross-link. One pointer to the apology-bow article is the body remainder."
+    }
+  ]
+}

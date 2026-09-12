@@ -1,0 +1,30 @@
+{
+  "reviewer": "reader-experience",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Opening train-vs-plaza scene answers the visitor surprise immediately.",
+    "Early short answer plus clear sister-article handoff keeps the ‘still’ remainder readable.",
+    "Visitor tips and FAQ map real post-COVID search questions without padding."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "What “Still” Actually Means + How Guidance Softened",
+      "problem": "March 2023 personal-choice and Category 5 facts are explained fully, then largely re-explained. Mid-article readers feel they are replaying the same policy beat.",
+      "suggestion": "Keep dates once in the first section; let Guidance Softened focus on casualization behaviors (chin mask, pocket carry, summer removal) without re-dating the reform."
+    },
+    {
+      "severity": "major",
+      "location": "An Optional Tool Again + Where Masks Linger",
+      "problem": "Trains / mild colds / habit / privacy / clinics appear as a list twice. The second section should add scene detail, not restack the same pockets.",
+      "suggestion": "In Optional Tool, keep the household/choice frame; put concrete where-scenes only under Where Masks Linger."
+    },
+    {
+      "severity": "minor",
+      "location": "Fact: / Interpretation: labels",
+      "problem": "Worksheet headers interrupt magazine immersion for a first-time visitor.",
+      "suggestion": "Fold into prose: date claims first, then what the street looked like after."
+    }
+  ]
+}

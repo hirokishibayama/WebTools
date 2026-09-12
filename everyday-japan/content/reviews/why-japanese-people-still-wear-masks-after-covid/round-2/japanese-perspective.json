@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Bag item now reads local (tissues, hand cream, allergy tablets).",
+    "Commute/job/health/comfort lead before any school-era note.",
+    "Same-household both-patterns and no over-reading of faces still land as ‘yes, that’s true.’"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Courtesy sister links",
+      "problem": "Still a brief pull toward general manners cluster.",
+      "suggestion": "Leave as is; one courtesy beat is enough and already short."
+    }
+  ]
+}

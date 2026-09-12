@@ -1,0 +1,30 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 77,
+  "status": "revise",
+  "strengths": [
+    "Opening scene is concrete and spoken, not ‘Japan is a country where.’",
+    "Short punch lines (‘They have not.’) work as magazine cadence.",
+    "Japanese terms are introduced with glosses without turning the page into a glossary dump."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Whole piece — receipt, vote, contract, signature, traffic control, radio channel, load-bearing pause, metronome, ballet, footage, purchase order, stamp",
+      "problem": "Too many vehicles for one idea. ‘Missing load-bearing pause’ mixes architecture and conversation. ‘Missing ballet’ and ‘Honesty requires the other footage’ read as writerly AI. Native feature writing would pick one frame (receipt) and drop the rest.",
+      "suggestion": "Keep receipt vs decision. Cut ballet, load-bearing, footage, and extra radio. One metronome in the close is enough."
+    },
+    {
+      "severity": "minor",
+      "location": "When People Do Not Nod — ‘A still photo of a nodding colleague is one job, not a portrait of the country.’",
+      "problem": "Stock line from the same-day bow cluster (sorry-bow, thank-you-bow, etc.). Reads as template, not this article’s voice.",
+      "suggestion": "Say quiet and metronome listeners both exist. Do not reuse the portrait-of-the-country sentence."
+    },
+    {
+      "severity": "minor",
+      "location": "Opening — ‘The nodding is the sound of the listener staying in the room.’",
+      "problem": "Nodding is visible; aizuchi is the sound. The line is pretty and slightly false.",
+      "suggestion": "Let hai/un be the sound, the chin tick the visible receipt — or simply ‘the listener staying in the room.’"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Hours-sign grammar fixed.",
+    "New mall sentence is plain and specific."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Honesty requires the other facades”",
+      "problem": "House formula remains.",
+      "suggestion": "Optional."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Remainder is now listening aizuchi/unazuki: landings, silent-listener duty, hai as follow, junior not-interrupting — not another ojigi explainer.",
+    "Friends thanks-dip, three-picture bow series, and yoroshiku body beat are gone.",
+    "Machine-gun hai mocked locally and receipt-vs-decision still are not Wikipedia stubs."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Ojigi fence in short answer, first H2, tip, FAQ, close",
+      "problem": "The fence is correctly short, but ojigi still appears five times. Necessary for the mix-up; slightly more than a single see-also.",
+      "suggestion": "Acceptable. Do not grow it. Keep the unique camera on aizuchi."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "status": "PASS",
+  "overall_score": 87,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer → hinge section → tips → FAQ → close",
+      "problem": "Thesis and visitor takeaway (three jobs; small nod; not a ceremony for a receipt) are restated until the close recaps the recap.",
+      "suggestion": "Keep the thesis in the short answer and Interpretation; let scenes enact it.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Greeting vs thanks at the counter",
+      "problem": "The clerk’s closing bow often does thanks and farewell at once; the three-job split is slightly neater than life.",
+      "suggestion": "Keep hello and sorry distinct; note the receipt bow is often also the close of the encounter.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Receiving a souvenir — refuse three times",
+      "problem": "The unless-formal clause keeps a manners-page myth on the books.",
+      "suggestion": "Drop it. No theatrical refusal.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Scaffold vs apology-bow sibling; “hinge”; “flick a hand”; training-video typicality",
+      "problem": "Shared cadences, a metaphor tic, a slightly foreign youth gesture, and unsourced shop typicality. None break the remainder.",
+      "suggestion": "Optional polish only. Do not invent facts or expand into saikeirei.",
+      "sources": ["editorial-originality", "english-naturalness", "japanese-perspective", "fact-source"]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 86,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 86,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 86,
+    "originality": 85
+  },
+  "final_summary": "PASS without a revision round (critical=0, major=0). The article holds its remainder: thanks has a physical size; arigatō and the bow are a trained pair; greeting and apology are different jobs. Handshake history is not retold; gifts and wrap stay as a handoff, not mysticism. Article status stays review; do not publish from this gate. Optional polish: cut recap, drop the triple-refuse unless-clause, unclone a few sorry-bow cadences.",
+  "slug": "why-japanese-people-bow-when-saying-thank-you",
+  "title": "Why Do Japanese People Bow When Saying Thank You?",
+  "scored_at": "2026-08-17T23:30:00+09:00",
+  "revision_note": "Flow threshold not met (critical=0, major=0). article.md unchanged; draft not synced. Frontmatter status remains review. No publish."
+}

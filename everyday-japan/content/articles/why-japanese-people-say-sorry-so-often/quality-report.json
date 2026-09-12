@@ -1,0 +1,65 @@
+{
+  "slug": "why-japanese-people-say-sorry-so-often",
+  "title": "Why Do Japanese People Say “Sorry” So Often?",
+  "introduction": {
+    "slug": "why-japanese-people-say-sorry-so-often",
+    "rewritten": false,
+    "introduction_score": 86,
+    "introduction_path": "assets/why-japanese-people-say-sorry-so-often/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-people-say-sorry-so-often",
+    "patched": false,
+    "japanese_perspective_score": 86,
+    "perspective_path": "assets/why-japanese-people-say-sorry-so-often/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 86,
+    "reader_engagement": 85,
+    "seo_quality": 88,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Shows nuance / limits",
+        "Fact vs interpretation separated",
+        "Differentiated from sumimasen dictionary article",
+        "Web-backed fact check 2026-08-17 (Kita & Ide; manner manuals; handshake/apology literature)"
+      ],
+      "japanese_perspective": [
+        "Everyday local experience without invented first-person memoir",
+        "Automatic social grease, not self-hatred"
+      ],
+      "reader_engagement": [
+        "Opening has a hook",
+        "Visitor tips + FAQ"
+      ],
+      "seo_quality": [
+        "Title matches intent",
+        "Internal links present",
+        "Cannibalization vs sumimasen flagged and remainder held"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-17T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-17T00:00:00.000Z",
+  "status": "published",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ]
+}

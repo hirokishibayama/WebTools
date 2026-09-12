@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Kyoto-to-Tokyo hotel bag is the visitor door; empty-home missed doors is the local why.",
+    "Tips on cutoff times, size limits, ID, cool chain, and okihai rules are practical.",
+    "FAQ separates Yamato-the-word from Japan Post and other carriers."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Cash on delivery paragraph",
+      "problem": "A reader following hotel-to-locker logic hits a brief COD detour that mainly fences off the cash article.",
+      "suggestion": "Keep as leftover scene; it already refuses to explain lockers."
+    }
+  ]
+}

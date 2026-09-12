@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Sentences are specific (handwritten sign, thousand-yen note, tray).",
+    "Avoids 'Japan is a country where' and cashless-wonder tone.",
+    "Closing ('two wallets, one street') is earned, not a slogan dump."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why Cash Stayed Rational / Fact versus interpretation",
+      "problem": "The labeled Fact/Interpretation block is editorially honest but slightly like leftover workshop scaffolding in a magazine piece.",
+      "suggestion": "Fine to keep for accuracy; do not add more meta labels."
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips: a novel’s worth",
+      "problem": "Slightly cute metaphor for an amount of yen.",
+      "suggestion": "Optional: 'not a trip’s entire budget in notes'."
+    }
+  ]
+}

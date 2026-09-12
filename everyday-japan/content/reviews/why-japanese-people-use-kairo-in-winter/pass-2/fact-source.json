@@ -1,0 +1,38 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Iron-powder oxidation list matches ordinary disposable kairo.",
+    "Haru / haranai split is correct.",
+    "No frozen market-size number; airline advice is hedged."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Teachers forbidding sloppy placement",
+      "problem": "Anecdote.",
+      "suggestion": "Keep some."
+    },
+    {
+      "severity": "minor",
+      "location": "A few sealed packs are usually fine on planes",
+      "problem": "Carrier rules vary; already says follow the airline.",
+      "suggestion": "Do not add a fake IATA citation."
+    }
+  ],
+  "verified": [
+    "Disposable kairo are widely sold in cold months (adhesive and pocket types).",
+    "Many Japanese homes heat room-by-room; hallways and waits can stay cold.",
+    "Misuse can burn; packages warn against sleeping on adhesive types.",
+    "Kotatsu, kerosene stoves, and AC heat mode are common heating tools."
+  ],
+  "questionable": [
+    "School rules about how packs may be stuck.",
+    "Typical duration implied by “six hours of heat in a coat.”"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any sales ranking vs rechargeable packs."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese People Use IC Cards Everywhere without drifting into stereotypes.",
+    "Real-life scenarios add specific scenes beyond generic listicles.",
+    "Closing insight stays modest and non-moralizing."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Sister-article mentions",
+      "problem": "Cluster links are good; watch for repeated moral closers across Food/Transit pieces.",
+      "suggestion": "Keep this article’s specific object in the last line."
+    },
+    {
+      "severity": "minor",
+      "location": "Sister-article mentions",
+      "problem": "Cluster links are good; watch for repeated moral closers across Food/Transit pieces.",
+      "suggestion": "Keep this article’s specific object in the last line."
+    }
+  ]
+}

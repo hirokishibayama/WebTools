@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Still matches post-COVID ‘still’ intent; sister handoff keeps cluster clean.",
+    "FAQ covers requirement, drop, trains vs parks, pollen, tourists, rudeness.",
+    "Revision did not harm keyword naturalness."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 An Optional Tool Again",
+      "problem": "Literary H2 remains slightly soft for scanners.",
+      "suggestion": "Optional only; FAQ already answers requirement."
+    }
+  ]
+}

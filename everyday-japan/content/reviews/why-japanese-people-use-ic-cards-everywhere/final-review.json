@@ -1,0 +1,71 @@
+{
+  "status": "HUMAN_REVIEW",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "History/context",
+      "problem": "Background is qualitative; fine, but human should spot-check any named reforms.",
+      "suggestion": "Keep hedges; no new numbers without sources.",
+      "sources": [
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "History/context",
+      "problem": "Background is qualitative; fine, but human should spot-check any named reforms.",
+      "suggestion": "Keep hedges; no new numbers without sources.",
+      "sources": [
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "seo_title / H2",
+      "problem": "SERP title is strong; confirm primary keyword appears once in first screen.",
+      "suggestion": "Human gate for final SERP copy.",
+      "sources": [
+        "seo-intent"
+      ]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 91,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 80,
+    "english": 92,
+    "originality": 82
+  },
+  "final_summary": "Why Do Japanese People Use IC Cards Everywhere? is ready for human review (status=review). Overall 86. No critical issues in packaging pass; optional minor polish only. Do not publish until editor approval. Human approved for publish on 2026-09-12.",
+  "slug": "why-japanese-people-use-ic-cards-everywhere",
+  "title": "Why Do Japanese People Use IC Cards Everywhere?",
+  "scored_at": "2026-09-12T00:20:00+09:00",
+  "article_status": "review",
+  "published": false,
+  "publish_status": "published",
+  "human_approved_at": "2026-09-12"
+}

@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "overall_score": 88,
+  "overall_score": 89,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
@@ -11,18 +11,19 @@
       "suggestion": "Optional trim later; do not invent a percentage."
     }
   ],
-  "revision_rounds": 1,
+  "revision_rounds": 0,
   "skill_scores": {
-    "reader": 89,
-    "japanese_perspective": 88,
-    "cultural_accuracy": 88,
+    "reader": 90,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 90,
     "fact_source": 86,
-    "seo": 91,
+    "seo": 92,
     "english": 88,
     "originality": 90
   },
-  "final_summary": "PASS after one revision. Sorting stays municipal, not a national personality. Removed a national ‘meat trays go in burnable’ instruction and scoped bag fees/designated bags to some cities. Street bins remain a different story.",
+  "final_summary": "PASS without a revision round on this pass. Sorting stays municipal, not a national personality. Street bins remain a different story. Top leftover issue is a stretched school-cleaning analogy and an unsourced ‘large share’ of incineration.",
   "slug": "why-japanese-household-trash-sorting-is-so-detailed",
   "title": "Why Japanese Household Trash Sorting Is So Detailed",
-  "scored_at": "2026-08-15T23:10:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

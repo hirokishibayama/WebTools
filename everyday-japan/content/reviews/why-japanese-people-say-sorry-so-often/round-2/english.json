@@ -1,0 +1,19 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Choir, soundtrack, “the ladder moved,” and Fact-vs-interpretation labels are gone",
+    "Opening still scene-first; no stock “Japan is a country where…” lines",
+    "Omatase and training-video sentences are concrete",
+    "Closing is quieter without the film metaphor"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Intro “national personality of self-hatred”; Automatic Grease “people who think they are worthless”",
+      "problem": "The visitor straw man is still slightly oversold. The rest of the essay has already earned “not courtroom guilt” without these two phrases.",
+      "suggestion": "Optional: “not a national mood of shame” / “not a culture of self-blame.” Not revision-blocking."
+    }
+  ]
+}

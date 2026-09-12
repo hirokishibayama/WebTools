@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "overall_score": 90,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Land price international comparison / mid zoning density",
+      "problem": "Qualitative land comparison and dense BCR/FAR block remain; not false, just heavy.",
+      "suggestion": "Leave; do not invent ¥/m² or national magic ratios."
+    },
+    {
+      "severity": "minor",
+      "location": "Quiet nights / balcony habit cousins",
+      "problem": "Brief cross-links still touch sister territories.",
+      "suggestion": "Keep one sentence each; size thesis already protected by FAQ rename and unique-remainder lines."
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 91,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 90,
+    "originality": 90
+  },
+  "final_summary": "PASS after one revision. Round-1 majors were the Search Console closing (broke magazine voice) and the “Feel Small” FAQ heading (bled into the sister “feel different” article). Both fixed; exclusive-area vs balcony listing math clarified; jō/m² and McMansion wording tightened. Article stays SIZE/land/footprint-focused. Status remains review — no publish.",
+  "slug": "why-japanese-houses-are-so-small",
+  "title": "Why Are Japanese Houses So Small?",
+  "scored_at": "2026-08-21T17:05:00+09:00"
+}

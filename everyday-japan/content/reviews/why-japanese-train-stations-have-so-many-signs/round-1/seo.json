@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-intent",
+  "score": 83,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese Train Stations Have So Many Signs without drifting into stereotypes.",
+    "H2 structure supports skim + FAQ rich results potential.",
+    "Description states the phenomenon and visitor payoff without clickbait."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "seo_title / H2",
+      "problem": "SERP title is strong; confirm primary keyword appears once in first screen.",
+      "suggestion": "Human gate for final SERP copy."
+    }
+  ]
+}

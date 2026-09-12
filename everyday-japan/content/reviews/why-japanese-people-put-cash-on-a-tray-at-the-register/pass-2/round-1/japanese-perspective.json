@@ -1,0 +1,19 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Register workers’ unromantic ‘coins on a palm roll’ is the local why.",
+    "Line impatience, not pride in the dish, is what people actually feel.",
+    "You can live here for years without the word karuton until a visitor asks—true.",
+    "Matching the shop in front of you beats performing a blog ritual."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Count change aloud or in a visible sequence’",
+      "problem": "Many konbini counts are quiet and visible, not narrated. ‘Aloud’ slightly over-maps a supermarket/old-counter style onto all shops.",
+      "suggestion": "Hedge: visible count; some clerks also say the amount."
+    }
+  ]
+}

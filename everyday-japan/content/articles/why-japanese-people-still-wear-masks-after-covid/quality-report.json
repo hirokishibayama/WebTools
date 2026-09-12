@@ -1,0 +1,69 @@
+{
+  "slug": "why-japanese-people-still-wear-masks-after-covid",
+  "title": "Why Do Japanese People Still Wear Masks After COVID?",
+  "introduction": {
+    "slug": "why-japanese-people-still-wear-masks-after-covid",
+    "rewritten": false,
+    "introduction_score": 86,
+    "introduction_path": "assets/why-japanese-people-still-wear-masks-after-covid/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-people-still-wear-masks-after-covid",
+    "patched": false,
+    "japanese_perspective_score": 88,
+    "perspective_path": "assets/why-japanese-people-still-wear-masks-after-covid/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 88,
+    "reader_engagement": 86,
+    "seo_quality": 88,
+    "overall": 87,
+    "notes": {
+      "cultural_accuracy": [
+        "Shows nuance / limits",
+        "Fact vs interpretation separated",
+        "No fake survey percentages",
+        "No invented current nationwide mandate",
+        "Differentiated from sister mask hub and pollen pipeline article",
+        "Web-backed fact check 2026-08-21 (MHLW 2023-03-13 personal choice; Category 5 2023-05-08)",
+        "Web-backed fact check 2026-08-21 (MHLW mask dates; kafunshō; METI bag charge; building ratios; irasshaimase training)"
+      ],
+      "japanese_perspective": [
+        "Optional tool again; both wearing and not wearing ordinary",
+        "Everyday local experience without invented first-person memoir"
+      ],
+      "reader_engagement": [
+        "Opening has a hook",
+        "Visitor tips + FAQ"
+      ],
+      "seo_quality": [
+        "Title matches still/after-COVID intent",
+        "Internal links present",
+        "Cannibalization vs not-sick and pollen articles held"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-21T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-21T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ],
+  "word_count": 2185,
+  "status": "published"
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Width-substitute thesis unchanged",
+    "Walking-side fix is local observation, not a tourism ‘did you know the law’"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Sister sidewalk article",
+      "problem": "Still correctly split.",
+      "suggestion": "Keep."
+    }
+  ]
+}

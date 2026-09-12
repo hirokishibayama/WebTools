@@ -1,0 +1,30 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Bag-as-bag-item and same-household-both-patterns match everyday local sense.",
+    "Rejects over-reading masked/unmasked faces as ideology — Japanese readers will nod.",
+    "Age and place as slopes, not cliffs; no invented first-person memoir."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "An Optional Tool Again — ‘folded transit map’",
+      "problem": "A folded paper transit map is not a typical 2020s bag staple in Japan. Locals read that comparison as foreign projection, which weakens the otherwise solid bag-item frame.",
+      "suggestion": "Swap for handkerchief, portable battery, allergy medicine, or tissues already named nearby."
+    },
+    {
+      "severity": "minor",
+      "location": "Age and place paragraph",
+      "problem": "Youth-vs-elder mask defaults are hedged with ‘or the reverse,’ but the first clause still leans on a school-pandemic script that locals know is uneven by job and region.",
+      "suggestion": "Lead with job, commute density, and comfort; treat school-era norms as one possible factor, not the opening slope."
+    },
+    {
+      "severity": "minor",
+      "location": "Courtesy logic via sister-site links",
+      "problem": "Queuing and phone-on-train links are accurate but briefly pull the post-COVID remainder toward general manners encyclopedia.",
+      "suggestion": "Keep one courtesy sentence; do not expand the etiquette cluster."
+    }
+  ]
+}

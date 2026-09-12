@@ -1,0 +1,25 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Treats kafunshō as ordinary weather talk — kafun jōhō, laundry indoors, eye-drop brand chatter, fogged glasses — not tourist exoticism.",
+    "Makes the taken-for-granted kit visible: forecasts, drugstore rebuilds, tissues as shared office infrastructure.",
+    "Avoids invented first-person memoir; uses hedged third-person local habits.",
+    "kairo comparison correctly frames pollen gear as seasonal logistics, not national personality."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Kafunshō Feels / Cultural Background",
+      "problem": "Lived countermeasures stop at laundry, meds, eyes, and masks; entry habits (brushing coats, indoor drying logic) could be one beat deeper.",
+      "suggestion": "Optional one concrete line on shaking pollen off outerwear at the door or indoor drying as shared household talk — still hedged, no memoir."
+    },
+    {
+      "severity": "minor",
+      "location": "Opening short answer — “a large share of the country”",
+      "problem": "Soft prevalence claim sits close to survey-speak without numbers (correctly omitted).",
+      "suggestion": "Prefer “many people across Japan” or “common enough to reshape spring retail and news.”"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "round": 1,
+  "slug": "do-japanese-people-bow-to-their-friends",
+  "source_path": "content/articles/do-japanese-people-bow-to-their-friends/article.md",
+  "synced_path": "content/drafts/do-japanese-people-bow-to-their-friends/draft.md",
+  "changes": [
+    {
+      "severity": "major",
+      "location": "Hook through closing — hinge / register",
+      "before": "hinge as waist bow (clerk’s hinge, homeroom hinge, hotel hinge, visible hinge, shared hinge) plus service/peer register",
+      "after": "hinge kept only for the genkan threshold; greetings called waist bow / dip / fold; service mode / friend mode / customer mode",
+      "reason": "Stop two metaphors colliding; first-time visitors can follow the through-line"
+    },
+    {
+      "severity": "major",
+      "location": "Meeting the parents",
+      "before": "would scramble sorting the family already understands",
+      "after": "would scramble the roles the family already understands",
+      "reason": "Ungrammatical sentence"
+    },
+    {
+      "severity": "minor",
+      "location": "Fact vs interpretation — counter / expensive",
+      "before": "request that is about to get expensive; why are you putting a counter between us?",
+      "after": "a large ask; did something happen? Sudden formality means distance, not extra kindness",
+      "reason": "Stop quoting invented local interiors"
+    },
+    {
+      "severity": "minor",
+      "location": "Entering and leaving a home",
+      "before": "dirt side of the step; hotel-depth hinge / ryokan",
+      "after": "lower, outdoor side of the step; a deep held bow treats the apartment like a hotel",
+      "reason": "Modern genkan is not dirt; over-bowing is stiff, not a ryokan joke"
+    },
+    {
+      "severity": "minor",
+      "location": "Formality Tracks the Role — foreign classmate",
+      "before": "They would find the deep bow slightly comic",
+      "after": "Many would find it slightly comic or distancing, then often smile and go casual",
+      "reason": "Hedge typicality"
+    }
+  ],
+  "not_changed": [
+    "No new facts invented",
+    "Remainder kept: waist bow drops among peers; exceptions parents / genkan / real favors; nod ≠ ojigi",
+    "status remains review; no publish",
+    "Uchi/soto still flagged as interpretation",
+    "Sister-slug handoffs unchanged"
+  ],
+  "revised_at": "2026-08-17T23:40:00+09:00"
+}

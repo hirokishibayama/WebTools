@@ -1,0 +1,66 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-still-wear-masks-after-covid",
+  "title": "Why Do Japanese People Still Wear Masks After COVID?",
+  "overall_score": 83,
+  "skill_scores": {
+    "reader": 82,
+    "japanese_perspective": 84,
+    "cultural_accuracy": 88,
+    "fact_source": 90,
+    "seo": 91,
+    "english": 78,
+    "originality": 86
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "What “Still” Actually Means + How Guidance Softened",
+      "problem": "March 2023 / Category 5 policy beat is fully told twice. Mid-article readers stall on a replay instead of new casualization detail.",
+      "suggestion": "Date the reform once up front; second section = chin masks, pocket carry, summer removal, winter nudge — no full re-date.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "major",
+      "location": "Fact: / Interpretation: labels; casualized / motor habit / national character slogans",
+      "problem": "Worksheet labels plus academic diction break magazine English and immersion.",
+      "suggestion": "Remove labels; rewrite in plain feature prose.",
+      "sources": ["english-naturalness", "reader-experience"]
+    },
+    {
+      "severity": "major",
+      "location": "An Optional Tool Again — ‘folded transit map’; pocket list vs Where Masks Linger",
+      "problem": "Transit-map bag comparison fails local smell-test; trains/colds/habit/privacy/clinics are inventoried twice.",
+      "suggestion": "Swap bag item for a real staple; keep choice frame in Optional Tool and scenes-only under Where Masks Linger.",
+      "sources": ["japanese-perspective", "reader-experience", "editorial-originality"]
+    },
+    {
+      "severity": "minor",
+      "location": "Age / school-pandemic defaults; soft recommendations tense",
+      "problem": "Soft generational stereotype risk; soft guidance may sound like standing 2026 orders.",
+      "suggestion": "Lead with job and commute; keep ‘around the change’ past tense clear.",
+      "sources": ["cultural-accuracy", "japanese-perspective", "fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor tips / closing cadence vs not-sick sister",
+      "problem": "Expected cluster overlap; closing rhythm echoes sister Watch-the-season line.",
+      "suggestion": "Preserve lecture tip as delta; light closing cadence change if touching that paragraph.",
+      "sources": ["editorial-originality", "seo-search-intent"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 3,
+  "minor_count": 2,
+  "needs_revision": true,
+  "revision_reason": "major ≥ 2 (policy replay; worksheet/academic English; transit-map + pocket double inventory)",
+  "priority_notes": [
+    "[major/reader] Date reform once; second section = casualization scenes",
+    "[major/english] Drop Fact/Interpretation; plain verbs",
+    "[major/jp+reader] Fix bag-item; one pocket inventory",
+    "Watch: not a clone of not-sick hub; no fake survey %; status stays review"
+  ],
+  "existing_articles_count": 1,
+  "overlap_checked": "why-japanese-people-wear-masks-even-when-not-sick",
+  "scored_at": "2026-08-21T17:05:00+09:00"
+}

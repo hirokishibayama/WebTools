@@ -1,0 +1,37 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Bicycle as kei-sharyō / light vehicle and roadway default matches the Road Traffic Act frame.",
+    "Three-part sidewalk cluster (sign, age/disability, unavoidable safety) is the commonly taught set; no fake fine yen.",
+    "Sidewalk duties (slow, roadway side, yield) are correctly pedestrian-first.",
+    "Helmets hedged as tighter expectations vs uncovered heads, without inventing a hard national mandate."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Helmets — ‘rules and campaigns have tightened’",
+      "problem": "Accurate as a mood (effort obligation, child-focused campaigns) but unnamed, so readers may upgrade it to a ticketable helmet law.",
+      "suggestion": "Keep ‘expectation/campaign’ language. Do not add a date or penalty unless sourced. Sidewalk thesis does not need more helmet law."
+    },
+    {
+      "severity": "minor",
+      "location": "‘Unavoidable’ as daily mood",
+      "problem": "Correctly labeled interpretation. Good. Watch that examples (child seat, bus spray) are not silently promoted to legal categories.",
+      "suggestion": "Keep the statute/interpretation split as written."
+    }
+  ],
+  "verified": [
+    "Bicycles are light vehicles; default is the roadway.",
+    "Sidewalk riding is allowed with signs, listed rider categories, or unavoidable safety conditions.",
+    "On a sidewalk, riders should go slowly and yield to pedestrians."
+  ],
+  "questionable": [
+    "Helmet rules ‘tightened in recent years’: directionally right as effort-obligation/campaigns; not specified as 努力義務 vs criminal penalty."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any named article number, prefectural ordinance, or helmet penalty would need a citation—do not invent."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Rejects uniquely humble / national self-hatred without swinging into “Japan is just like everywhere”",
+    "Meiwaku is defined as inconvenience/imposition, with an explicit warning that some apologies are moral",
+    "Register ladder (warui / gomen / sumimasen / mōshiwake) matches everyday usage and business-manner common sense",
+    "Non-apology (boundaries, friends, stubborn disputes, serious harm) prevents the over-polite national myth"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "What Visitors Hear as Constant Guilt vs. Automatic Grease door comparison",
+      "problem": "The argument first says English “sorry” still carries a whiff of blame, then uses holding a door and muttering “sorry” as the closest English comparison. If English already has cheap friction-sorry, “visitors hear guilt because English sorry means blame” does not explain the puzzle. Density, the ladder, and service scripts that fire after a forty-second wait do. The article has those later, but the central contrast is internally at odds.",
+      "suggestion": "State both facts in one place: English has blame-sorry and cheap sorry; visitors overweight the blame reading. What Japan adds is more collisions per hour, a wider register ladder, and scripts (including English “sorry”) after waits too short to feel like waits."
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku and the Register Ladder — televised deep bow / fukaku owabi",
+      "problem": "Press-conference bows and 深くお詫び申し上げます belong mainly to the bow-when-sorry sibling. Here they pull the verbal ecology toward TV ritual.",
+      "suggestion": "One clause that those belong to a different genre is enough; do not stage the news-clip bow in this article."
+    },
+    {
+      "severity": "minor",
+      "location": "Throughout",
+      "problem": "Regional and generational variation is thinner than the article’s own warning against a still photo of a bowing clerk. Only casual-shop youth are named.",
+      "suggestion": "Keep hedges already present (friends, service vs private). Add at most one more lived split already in the draft ecology—e.g. some locals find the service script excessive—without inventing regional statistics."
+    }
+  ]
+}

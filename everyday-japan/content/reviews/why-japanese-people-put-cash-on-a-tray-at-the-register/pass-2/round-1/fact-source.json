@@ -1,0 +1,38 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No fake survey of tray usage percentages.",
+    "IC cards (Suica/PASMO named as examples) skip the tray—true.",
+    "Tipping-on-tray as ‘forgotten money’ chase is a documented visitor pattern, not a law claim.",
+    "Karuton etymology is offered as shop slang and immediately dismissed as required knowledge."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Karuton ← carton",
+      "problem": "Common shop-lore etymology, not verified here. Harmless because the draft says you do not need it.",
+      "suggestion": "Keep ‘often traced’ or drop etymology entirely."
+    },
+    {
+      "severity": "minor",
+      "location": "Clerks commonly count aloud",
+      "problem": "Overgeneralizes a visible-count practice into speech.",
+      "suggestion": "Hedge to visible sequence; some shops narrate."
+    }
+  ],
+  "verified": [
+    "Small change trays are widely used at Japanese cash registers when cash is taken.",
+    "Cash remains in use alongside IC/tap even as cards spread.",
+    "Tipping is not the expected reading of extra coins on the tray."
+  ],
+  "questionable": [
+    "Karuton from ‘carton’: plausible shop slang, not a sourced etymology.",
+    "Counting aloud as the common method vs silent visible count."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Do not add a national percentage of cash vs cashless without a cited survey."
+  ]
+}

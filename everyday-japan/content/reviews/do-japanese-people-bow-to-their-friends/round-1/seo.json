@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title and H1 match the query. The short answer is in the opening, not buried.",
+    "Related questions are covered in FAQ: nod vs bow, parents, youth, language exchange, why a deep bow feels weird, classmates vs teachers.",
+    "Internal links hand off the right remainders (still bow every day; handshake/ojigi system; nodding; shoes; yoroshiku; thanks-bow) without keyword stuffing.",
+    "Meta description states the drop, the exceptions, and nod ≠ ojigi."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 Don’t Bow to a New Friend Like a Hotel Clerk",
+      "problem": "Advisory heading is slightly more guidebook than question-form, but it matches “what should I do” intent and is not stuffed.",
+      "suggestion": "Keep. Do not rewrite the article for keywords."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "reviewer": "fact-source",
+  "score": 83,
+  "status": "pass",
+  "strengths": [
+    "No fake dryer-ownership percentage.",
+    "Bathroom dryer, combo washer-dryer, and coin laundry are named as real hardware.",
+    "Building rules are framed as bylaws/contracts, not law-of-Japan."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "School still teaches airing",
+      "problem": "Asserts school practice without a source.",
+      "suggestion": "Attribute to home humidity and mold."
+    },
+    {
+      "severity": "minor",
+      "location": "Heat-drying compared to a space heater for hours",
+      "problem": "Useful feel, not a measured kWh claim.",
+      "suggestion": "Keep as feel; do not add numbers."
+    }
+  ],
+  "verified": [
+    "Outdoor drying on urban apartment balconies is common where rules and weather allow.",
+    "Futons are often aired on rails or hangers; consumer dryers are an awkward fit for thick bedding.",
+    "Bathroom heater/dryer units (浴室乾燥機) are used as indoor clotheslines.",
+    "Some condominiums restrict laundry or futons on the outer rail."
+  ],
+  "questionable": [
+    "School currently teaching a preference for air-drying.",
+    "Heat-drying a load feeling like a space heater for hours (metaphor, not a bill)."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any future ownership share for dryers or combo machines."
+  ]
+}

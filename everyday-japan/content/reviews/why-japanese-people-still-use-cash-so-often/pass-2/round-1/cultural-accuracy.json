@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Japan is never framed as cash-only or as a romantic holdout against modernity.",
+    "PayPay-not-Visa, IC-not-foreign-card, and clinic/municipal leftovers show uneven rollout, not national personality.",
+    "Ritual cash (otoshidama, koden-style envelopes) is separated from retail ideology."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Low everyday crime, high everyday caution",
+      "problem": "Even hedged ('not a miracle of national character'), pairing cash with low street crime still brushes the safety-myth register.",
+      "suggestion": "Keep the phone-loss vs notes failure-mode contrast; do not thicken the crime line."
+    }
+  ]
+}

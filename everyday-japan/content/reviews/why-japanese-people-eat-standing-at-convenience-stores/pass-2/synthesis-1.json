@@ -1,0 +1,40 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Watch item held: standing eat-in ≠ walking eating.",
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 91,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 88,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "meiwaku without gloss",
+      "problem": "One unexplained Japanese term in an otherwise glossed piece.",
+      "suggestion": "Optional gloss as nuisance; not a revision trigger.",
+      "sources": [
+        "japanese-perspective",
+        "english-naturalness"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Eat-in vs takeout register prompt",
+      "problem": "Local tax-rate question is omitted; it is not the cause of standing.",
+      "suggestion": "Optional visitor one-liner only.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Do not blur standing in-store eating with walking-eating.",
+    "Keep microwave, overtime, scarce seats, and in-store trash as the why."
+  ]
+}

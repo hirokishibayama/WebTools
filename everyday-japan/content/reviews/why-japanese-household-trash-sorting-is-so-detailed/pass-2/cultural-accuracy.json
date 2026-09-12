@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Municipal, not mystical; Tokyo 23 wards are not one rule",
+    "Some people stuff the wrong bag; enforcement is local stickers and landlords",
+    "Does not treat sorting as a national personality"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Food waste / burnable",
+      "problem": "‘Many cities’ hedge is right; some places have separate food-waste streams.",
+      "suggestion": "Do not add a national compost rule."
+    }
+  ]
+}

@@ -161,6 +161,8 @@ Most travelers will not participate in o-soji directly, but context helps when v
 
 **Avoid exoticizing footage** of students cleaning as proof of unique discipline. It is a daily chore, often performed quickly before rushing to club activities or cram school.
 
+School life clusters with other everyday systems visitors notice: [shoe lockers and indoor shoes](/why-japanese-schools-have-shoe-lockers), [kyushoku school lunch](/why-japanese-schools-serve-kyushoku), and [uniforms](/why-japanese-students-wear-uniforms).
+
 These tips support respectful observation without turning school life into a spectacle.
 
 ---

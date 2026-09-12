@@ -1,0 +1,29 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Still no invented survey percentage. Census refusal is in the body without a worksheet header.",
+    "Pandemic: both effects existed; we do not have a number. Correct refusal.",
+    "Office typicality is now scoped to rooms, not to “many office workers” as a nation."
+  ],
+  "verified": [
+    "No national daily-bower statistic is used.",
+    "Public-facing staff bows and school-ceremony bows as current practice.",
+    "COVID changed in-person greeting frequency; that is not abolition of ojigi."
+  ],
+  "questionable": [
+    "Department-store supervisor note — anecdotal typicality, hedged with may.",
+    "Apparel/cafe friendlier-voice training — industry observation, not a cited program."
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Supervisor note; apparel “years teaching”",
+      "problem": "Typicality, not documents.",
+      "suggestion": "Keep may / have spent years. No fake citation."
+    }
+  ]
+}

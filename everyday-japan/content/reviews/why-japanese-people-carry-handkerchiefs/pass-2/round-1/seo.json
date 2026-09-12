@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Query is handkerchiefs in Japan; missing towels + school + humidity is the intent stack.",
+    "FAQ covers paper towels, tenugui, universality, toilet paper, borrowing, cleanliness myth.",
+    "Toilet-tech sibling is a useful ‘high-tech stall, analog sink’ contrast, not a detour essay."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Shoes-off / trash-cans BYO chain",
+      "problem": "On-theme self-sufficiency, slightly extra links.",
+      "suggestion": "One bring-your-own analogy is enough."
+    }
+  ]
+}

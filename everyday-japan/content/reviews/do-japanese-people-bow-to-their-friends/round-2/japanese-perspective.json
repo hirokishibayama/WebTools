@@ -1,0 +1,19 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "A Japanese reader would say yes: friends do not waist-bow; homeroom vs next seat; otsukare after club; genkan thanks aimed at the house; a sudden bow among friends means 改まってどうした.",
+    "Did something happen? is closer to local interior speech than the old shop-counter line.",
+    "Foreign classmate is still a classmate, hedged with many would find it comic then downshift — matches how people actually handle over-formal visitors.",
+    "No invented first-person teen memoir."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closing Insight — system working as designed",
+      "problem": "Friendship dropping the waist bow is habit and role, not a designed national system. Slightly over-neat.",
+      "suggestion": "Optional: the drop is the signal, not rudeness. Skip “as designed” if a later polish pass happens."
+    }
+  ]
+}

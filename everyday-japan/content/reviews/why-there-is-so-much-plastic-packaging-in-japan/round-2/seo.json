@@ -1,0 +1,11 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 92,
+  "status": "pass",
+  "strengths": [
+    "Volume intent clear in title, intro, FAQ difference-from-careful question",
+    "Scenes H2 now says Konbini Wrappers — matches search language",
+    "No keyword stuffing"
+  ],
+  "issues": []
+}

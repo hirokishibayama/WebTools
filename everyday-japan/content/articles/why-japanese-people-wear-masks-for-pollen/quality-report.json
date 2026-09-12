@@ -1,0 +1,69 @@
+{
+  "slug": "why-japanese-people-wear-masks-for-pollen",
+  "title": "Why Do Japanese People Wear Masks for Pollen?",
+  "introduction": {
+    "slug": "why-japanese-people-wear-masks-for-pollen",
+    "rewritten": false,
+    "introduction_score": 86,
+    "introduction_path": "assets/why-japanese-people-wear-masks-for-pollen/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-people-wear-masks-for-pollen",
+    "patched": false,
+    "japanese_perspective_score": 87,
+    "perspective_path": "assets/why-japanese-people-wear-masks-for-pollen/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 87,
+    "japanese_perspective": 87,
+    "reader_engagement": 86,
+    "seo_quality": 87,
+    "overall": 87,
+    "notes": {
+      "cultural_accuracy": [
+        "Shows nuance / limits",
+        "Fact vs interpretation separated",
+        "Season and forestry hedges; no fake efficacy %",
+        "Differentiated from general mask and post-COVID sisters",
+        "Web-backed fact check 2026-08-21 (MHLW mask dates; kafunshō; METI bag charge; building ratios; irasshaimase training)"
+      ],
+      "japanese_perspective": [
+        "Everyday local experience without invented first-person memoir",
+        "Kafunshō discussed openly; spring planning around symptoms is ordinary"
+      ],
+      "reader_engagement": [
+        "Opening has a hook (platform, drugstore, forecast)",
+        "Visitor tips + FAQ"
+      ],
+      "seo_quality": [
+        "Title matches pollen intent",
+        "Internal links present",
+        "No keyword stuffing"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-21T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-21T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ],
+  "word_count": 2284,
+  "status": "published",
+  "human_review": "pending",
+  "publish": false
+}

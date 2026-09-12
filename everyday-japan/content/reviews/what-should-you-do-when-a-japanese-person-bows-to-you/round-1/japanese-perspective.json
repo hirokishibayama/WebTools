@@ -1,0 +1,25 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Shop bows as one-way workplace language vs host bows as two-way turns is what locals would recognize: clerks finish the script; a doorway greeting needs to land.",
+    "Managers correcting a mumbled irasshaimase more than a missing customer return-bow is the right workplace hierarchy.",
+    "Japanese customers often answering with a murmur and a chin dip — or nothing — kills the ‘tourists are held to a special test’ myth.",
+    "Awkwardness sitting with the host, not a score against the visitor, is how people actually talk about a hanging hello."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Your Response Looks From the Other Side — childhood physical size",
+      "problem": "The childhood-aisatsu paragraph is true but cluster-familiar (thanks bow, sorry bow). It is not wrong; it is not this piece’s local supplement.",
+      "suggestion": "Keep one sentence of childhood. The distinctive local material is already here: hanging pause at the door, staff not quizzing tourists, Japanese customers not bowing back."
+    },
+    {
+      "severity": "minor",
+      "location": "Hook + matching section — formality spiral at check-in / cash register",
+      "problem": "A clerk matching a tourist’s over-bow is possible at a hotel desk; at a busy register it is less of ‘a new problem’ and more of a beat of confusion before the next customer.",
+      "suggestion": "The later shop-vs-host split already corrects this. Keep ‘may’ on the hook; do not treat the spiral as the shop-floor default."
+    }
+  ]
+}

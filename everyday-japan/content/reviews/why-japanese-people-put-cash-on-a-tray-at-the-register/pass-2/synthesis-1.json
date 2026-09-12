@@ -1,0 +1,64 @@
+{
+  "round": 1,
+  "revision_required": false,
+  "reason": "critical=0 and major=0. Leftovers are count-aloud overgeneralization, optional two-handed tip, and light series glue.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 7,
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 91,
+    "fact_source": 85,
+    "seo": 91,
+    "english": 88,
+    "originality": 87
+  },
+  "priority_notes": [
+    "No critical error: tray is a counting surface; not distrust or tipping.",
+    "Cultural accuracy is the strongest skill; fact 85 is etymology/count-aloud caution, not a false law.",
+    "Revision not required."
+  ],
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "id": "tray-count-aloud",
+      "location": "A Counting Surface — count aloud",
+      "problem": "Visible count is the core; narration is not universal.",
+      "suggestion": "Hedge to visible sequence; some clerks also say the amount.",
+      "sources": [
+        "japanese-perspective",
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "tray-two-hands",
+      "location": "Visitor Tips",
+      "problem": "Two-handed presentation reintroduces performance the article otherwise rejects.",
+      "suggestion": "Polite handoff is enough at a snack shop.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "tray-etymology-glue",
+      "location": "Karuton carton / gifts / shoe shelf",
+      "problem": "Optional lore and series metaphors.",
+      "suggestion": "Keep hedges; no new facts.",
+      "sources": [
+        "fact-source",
+        "editorial-originality",
+        "cultural-accuracy",
+        "seo-search-intent"
+      ]
+    }
+  ],
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "slug": "why-japanese-people-put-cash-on-a-tray-at-the-register",
+  "title": "Why Japanese People Put Cash on a Tray at the Register",
+  "existing_articles_count": 46,
+  "pass": 2
+}

@@ -1,0 +1,40 @@
+{
+  "reviewer": "fact-source",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Fact vs interpretation is labeled: no rule that Japanese people must or must not shake hands with foreigners.",
+    "COVID is a hedge (‘early 2020s,’ ‘some people still hesitate,’ FAQ: not a survey result). No invented rates.",
+    "Japanese terms (aisatsu, kūki o yomu, yoroshiku onegaishimasu, ojigi, izakaya) are real and glossed.",
+    "Does not recap a false origin story for ojigi or a handshake-adoption date."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why a Handshake Appears — ‘School English and hotel manuals have long presented’",
+      "problem": "Textbook handshake-plus-‘Nice to meet you’ is a fair generalization. ‘Hotel manuals’ is a specific document class without a source.",
+      "suggestion": "Say English class and hotel/guest training. Do not imply a cited manual corpus."
+    },
+    {
+      "severity": "minor",
+      "location": "Who initiates — ‘checked in hundreds of overseas guests’; colleagues’ quiet comment",
+      "problem": "Illustrative typicality, not counted observation.",
+      "suggestion": "Keep as scene/hedge (‘may,’ ‘sometimes’). Do not harden into ‘staff always’ or ‘colleagues always remark.’"
+    }
+  ],
+  "verified": [
+    "No law or etiquette code requiring Japanese people to shake hands with foreigners, or forbidding it",
+    "aisatsu (挨拶) as greeting/acknowledgment; touch not required",
+    "kūki o yomu (空気を読む) as reading the room",
+    "yoroshiku onegaishimasu (よろしくお願いします) as an introduction closer",
+    "ojigi remaining the ordinary domestic greeting in shops, stations, schools, offices (companion claim, not a census)",
+    "Early-2020s contact-greeting caution in Japan, stated without a percentage"
+  ],
+  "questionable": [
+    "Hotel manuals as a national training document class",
+    "‘The more international person in the room frequently sets the protocol’ as a rule rather than a tendency",
+    "Quiet post-introduction comment as a typical office line"
+  ],
+  "unsupported": [],
+  "needs_source": []
+}

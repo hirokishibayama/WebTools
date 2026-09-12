@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title/intro still match “why Japanese people say sorry so often”",
+    "Remainder vs. the sumimasen dictionary is declared and now taught (meiwaku, ladder, English bucket, non-apology) instead of a second word-piece",
+    "Handshake off-intent link is gone",
+    "FAQ still covers register, legal fault, hotel English, visitor frequency, and when people do not apologize"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Query overlap with why-japanese-people-say-sumimasen-so-often",
+      "problem": "Some “sorry in Japan” searches will still hit both URLs. That is inherent to the pair, not a leftover rewrite.",
+      "suggestion": "Keep the explicit pointer. No further SEO rewrite."
+    }
+  ]
+}

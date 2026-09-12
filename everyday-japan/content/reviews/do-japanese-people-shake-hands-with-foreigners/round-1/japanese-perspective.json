@@ -1,0 +1,32 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "The handshake as a guest setting — then the same person bows to a colleague or a delivery driver — is how locals actually file the moment.",
+    "Hospitality is practical, not patriotic: do not scold the guest for not knowing ojigi, and do not force a Japan lesson on someone who did not ask.",
+    "English-class ‘Nice to meet you’ firing against a body that still wants to dip is a recognizable school-to-lobby transfer.",
+    "The quiet logistical comment after an introduction (‘they were from overseas, so we shook hands’) sounds like office talk, not a national-identity crisis.",
+    "Homestay first-evening handshake, then household nods by breakfast; students who do not shake a foreign classmate they like — both are everyday, not tourist-brochure Japan."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Why a Handshake Appears — ‘The guest is classified as international’",
+      "problem": "The listed triggers are language, a passport, and an overseas check-in line. From the Japanese side, 外国人扱い is often a face-first guess: you look like a visitor. The hook already has ‘passport, then at your face,’ but the explanation sanitizes the mechanism. That is why returning Japanese citizens and fluent residents still get a hand, and why an Asian visitor may get a bow while a white guest in the same line gets a shake.",
+      "suggestion": "Name appearance as a common trigger, with the same mismatches you already have. One or two hedged sentences. Do not turn the piece into a race essay, and do not invent survey rates."
+    },
+    {
+      "severity": "minor",
+      "location": "How Switching Feels From the Japanese Side — kūki o yomu / assembly posture",
+      "problem": "Children do learn to adjust to the room. They do not learn the foreigner-handshake as a childhood skill. The switch is later: English class, hotel training, tourism work. Gluing them as one classroom is a milder version of the phone-bow error.",
+      "suggestion": "Keep reading-the-room as the general habit. Make English class and guest-facing work the handshake classroom."
+    },
+    {
+      "severity": "minor",
+      "location": "How Switching Feels — ‘The ojigi file is still open’",
+      "problem": "Locals would not narrate an ‘ojigi file.’ The guest-setting point is true; the metaphor is editorial.",
+      "suggestion": "Keep ‘guest setting’ / workplace default returning. Drop or tone down ‘file.’"
+    }
+  ]
+}

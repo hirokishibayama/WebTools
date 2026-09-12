@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Concrete taxi/T-junction/delivery scenes",
+    "No ‘Japan is a country where…’ maze mystique in the closer"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Thin-wall rhyme",
+      "problem": "‘Density expressed twice’ is metaphor-heavy.",
+      "suggestion": "Leave one clause."
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-still-wear-masks-after-covid",
+  "article_path": "content/articles/why-japanese-people-still-wear-masks-after-covid/article.md",
+  "draft_synced": "content/drafts/why-japanese-people-still-wear-masks-after-covid/draft.md",
+  "changes": [
+    {
+      "issue": "Policy date replay across Still Means + Guidance Softened",
+      "action": "Kept 13 March / 8 May 2023 dates only in the first section; Guidance Softened now opens from loosened habits without re-stating the full reform calendar."
+    },
+    {
+      "issue": "Fact:/Interpretation: labels and academic diction",
+      "action": "Removed worksheet labels. Replaced casualized/Casualization, motor habit, and national character slogans with plain feature prose (habits loosened; kept putting a mask on without much thought; slogans about national character)."
+    },
+    {
+      "issue": "folded transit map + pocket double inventory",
+      "action": "Bag comparison now uses allergy tablets. Optional Tool keeps choice/household frame; cut ‘Neither group represents all of Japan’ didactic tag; scenes stay under Where Masks Linger."
+    },
+    {
+      "issue": "Age/school-pandemic lead",
+      "action": "Lead with commute density, job, health, and comfort; school-era norms as optional color."
+    },
+    {
+      "issue": "Closing cadence vs sister",
+      "action": "Rewrote closing beat to Notice how dense the carriage is… instead of Watch the carriage density…"
+    }
+  ],
+  "did_not_add": [
+    "No new survey percentages",
+    "No new legal claims",
+    "No invented Japanese first-person anecdotes",
+    "No expansion of pollen/pre-COVID stack (remainder stays post-COVID still)"
+  ],
+  "status_unchanged": "review"
+}

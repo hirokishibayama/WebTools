@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Unique remainder holds: workplace entry script, chorus-as-coordination, volume-as-room-design, one-way asymmetry.",
+    "Sister cluster used as boundaries, not a clone of handshake / still-bow / protocol articles.",
+    "Visitor aha moments survive revision."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Casualization sentence + still-bow link",
+      "problem": "Short echo of sister wording remains by design.",
+      "suggestion": "Do not expand; leave the one-sentence handoff."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title and H1 match the query: why bow when saying sorry. Short answer arrives before the first H2.",
+    "Remainder is searchable: depth/hold vs greeting, TV corporate bows are not everyday, saikeirei almost never for visitors.",
+    "H2s are natural (what you are seeing, how the body completes it, manuals/angles, when there is no bow, scenarios, tips, FAQ).",
+    "FAQ covers sincerity-vs-depth, saikeirei, TV bows, bumping someone, always?, does the bow repair, how to respond.",
+    "Internal links to sorry-so-often, thank-you bow, handshake/ojigi, phone bow, sumimasen, and bow-back stay on remainder instead of keyword stuffing."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Meta description",
+      "problem": "Telegram style (“Everyday bumps vs shop errors vs TV”) is accurate but clipped. Fine for SERP; slightly less inviting than a spoken sentence.",
+      "suggestion": "Optional later polish into one spoken line. Do not stuff. SEO alone must not force a rewrite."
+    }
+  ]
+}

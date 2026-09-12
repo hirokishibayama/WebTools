@@ -1,29 +1,43 @@
 {
   "status": "PASS",
-  "overall_score": 89,
+  "overall_score": 88,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
     {
       "severity": "minor",
+      "location": "Short answer — “dryers of a different kind”",
+      "problem": "Laundry-dryer echo muddies kairo for a beat.",
+      "suggestion": "Say adhesive packs leave hands free.",
+      "sources": [
+        "reader-experience",
+        "english-naturalness"
+      ]
+    },
+    {
+      "severity": "minor",
       "location": "Teachers forbidding sloppy packs",
       "problem": "Anecdotal school/work rule.",
       "suggestion": "Keep “some.”",
-      "sources": ["fact-source"]
+      "sources": [
+        "fact-source",
+        "japanese-perspective"
+      ]
     }
   ],
-  "revision_rounds": 1,
+  "revision_rounds": 0,
   "skill_scores": {
-    "reader": 90,
+    "reader": 89,
     "japanese_perspective": 90,
     "cultural_accuracy": 88,
-    "fact_source": 88,
+    "fact_source": 86,
     "seo": 90,
-    "english": 88,
+    "english": 86,
     "originality": 88
   },
-  "final_summary": "PASS after one revision. Critical Japanese error sokubi/足先 is now tesaki and ashisaki (手先・足先). Not-everyone (region, job, preference) was already in the draft. Copied to content/drafts/why-japanese-people-use-kairo-in-winter/draft.md.",
+  "final_summary": "PASS without a revision round this pass. Kairo stays a patch on uneven heat and commute gaps, not a national personality. Japanese 手先・足先 is correct. Optional copy-edit: drop the lede “dryers” joke; keep “some” on school fussiness.",
   "slug": "why-japanese-people-use-kairo-in-winter",
   "title": "Why Japanese People Use Kairo in Winter",
-  "scored_at": "2026-08-15T23:22:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

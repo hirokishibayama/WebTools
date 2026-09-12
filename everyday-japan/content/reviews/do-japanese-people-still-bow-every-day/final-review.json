@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "overall_score": 88,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Department-store supervisor note; apparel friendlier-voice training",
+      "problem": "Anecdotal typicality, already hedged.",
+      "suggestion": "Keep may / observation. No fake citation.",
+      "sources": ["fact-source", "cultural-accuracy", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "“Interpretation:” label; close “register likes a physical size”",
+      "problem": "One worksheet header leftover; slight anthropomorphism.",
+      "suggestion": "Optional polish only.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "School/home/friends recap; literary H2",
+      "problem": "Short cluster overlap is required for “every day.”",
+      "suggestion": "Do not expand the friends recap.",
+      "sources": ["editorial-originality", "seo-search-intent"]
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 90,
+    "english": 88,
+    "originality": 87
+  },
+  "final_summary": "PASS after one revision. Everyday ojigi is still daily in staffed and client-facing rooms, thinner at home and among friends, and changed in costume by casual brands and remote work — not a dying ritual and not frozen. Round 1 fixed an unscoped “many office workers” claim and unglossed Japanese. No fake survey percentage. Status stays review; do not publish in this pass.",
+  "slug": "do-japanese-people-still-bow-every-day",
+  "title": "Do Japanese People Still Bow Every Day?",
+  "scored_at": "2026-08-17T23:48:00+09:00"
+}

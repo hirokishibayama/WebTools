@@ -1,0 +1,36 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 83,
+  "status": "pass",
+  "strengths": [
+    "No “Japan is a country where,” no “unique aspect of Japanese culture,” no “it may seem strange, but.”",
+    "Short scenes, then a claim. Magazine cadence matches the cluster without travel-brochure wonder.",
+    "Close metaphor — dimmer, not a museum switch — is earned, not ornamental mysticism."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Lede — “Private youth and friend groups”",
+      "problem": "Translationese. English does not say “private youth” for young people off the clock.",
+      "suggestion": "Young people among friends."
+    },
+    {
+      "severity": "minor",
+      "location": "“skip the hinge all afternoon”",
+      "problem": "Hinge as a synonym for waist bow is cluster jargon. This article never teaches it.",
+      "suggestion": "Skip the waist bow. Or define hinge once if the cluster voice needs it."
+    },
+    {
+      "severity": "minor",
+      "location": "Pandemic paragraph — “Neither is a statistic we have.”",
+      "problem": "Stiff. Sounds like a fact-check note left in the prose.",
+      "suggestion": "We do not have a number for either effect."
+    },
+    {
+      "severity": "minor",
+      "location": "Lede — “The honest picture is persistence plus casualization”",
+      "problem": "Reads like the assignment remainder pasted into the magazine. Fine once; it is also the close and the FAQ.",
+      "suggestion": "Keep the idea. Soften the slogan diction in the lede so the close can land it."
+    }
+  ]
+}

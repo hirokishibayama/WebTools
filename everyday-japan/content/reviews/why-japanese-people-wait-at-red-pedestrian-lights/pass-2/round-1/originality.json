@@ -1,0 +1,24 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Law vs manners vs school audience is a sharper split than ‘Japanese people are obedient’ listicles.",
+    "Delivery bikes as a pedestrian complaint, not a tourist loophole, is a local supplement.",
+    "‘The waiter is not more Japanese’ on a residential corner is the series voice."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "School cleaning drills",
+      "problem": "Borrowed motif from the school-cleaning article rather than a light-specific insight.",
+      "suggestion": "Cut; keep school-zone flags and the child audience."
+    },
+    {
+      "severity": "minor",
+      "location": "Escalator sibling",
+      "problem": "Group logic is real; the escalator link is slightly template.",
+      "suggestion": "Prefer the restaurant-group scenario, which already does the work."
+    }
+  ]
+}

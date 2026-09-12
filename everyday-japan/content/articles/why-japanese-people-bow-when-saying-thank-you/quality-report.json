@@ -1,0 +1,66 @@
+{
+  "slug": "why-japanese-people-bow-when-saying-thank-you",
+  "title": "Why Do Japanese People Bow When Saying Thank You?",
+  "introduction": {
+    "slug": "why-japanese-people-bow-when-saying-thank-you",
+    "rewritten": false,
+    "introduction_score": 86,
+    "introduction_path": "assets/why-japanese-people-bow-when-saying-thank-you/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-people-bow-when-saying-thank-you",
+    "patched": false,
+    "japanese_perspective_score": 86,
+    "perspective_path": "assets/why-japanese-people-bow-when-saying-thank-you/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 86,
+    "reader_engagement": 85,
+    "seo_quality": 86,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Shows nuance / limits",
+        "Fact vs interpretation separated",
+        "Eshaku/keirei hedged as training, not law",
+        "Web-backed fact check 2026-08-17 (Kita & Ide; manner manuals; handshake/apology literature)"
+      ],
+      "japanese_perspective": [
+        "Everyday local experience without invented first-person memoir",
+        "Children learn thanks has a body; shop staff are drilled"
+      ],
+      "reader_engagement": [
+        "Opening has a hook",
+        "Visitor tips + FAQ",
+        "When people do not bow with thanks"
+      ],
+      "seo_quality": [
+        "Title matches intent",
+        "Internal links present",
+        "No keyword stuffing"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-17T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-17T00:00:00.000Z",
+  "status": "published",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ]
+}

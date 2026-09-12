@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Private youth, hinge, Slack, and “neither is a statistic we have” are gone.",
+    "Lede no longer pastes “persistence plus casualization.” Close still earns the dimmer.",
+    "Still no stock AI Japan lines. Scenes stay short."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Close — “polite register still likes a physical size”",
+      "problem": "Slightly anthropomorphic. Readable, not mystic.",
+      "suggestion": "Optional: polite speech still often brings a physical size. Not required."
+    }
+  ]
+}

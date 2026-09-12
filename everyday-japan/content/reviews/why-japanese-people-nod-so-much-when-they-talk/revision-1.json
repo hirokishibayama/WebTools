@@ -1,0 +1,43 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-nod-so-much-when-they-talk",
+  "paths": [
+    "content/articles/why-japanese-people-nod-so-much-when-they-talk/article.md",
+    "content/drafts/why-japanese-people-nod-so-much-when-they-talk/draft.md"
+  ],
+  "status_unchanged": "review",
+  "invented_facts": false,
+  "changes": [
+    {
+      "issue": "Ojigi-cluster acreage delayed aizuchi remainder",
+      "action": "Retitled first H2 to ‘The Nod Is Not a Vote.’ Cut ‘three pictures’ (handshake bow, phone bow, friends thanks-dip). One fence paragraph for ojigi; body leads on agreement vs listening."
+    },
+    {
+      "issue": "Ojigi defined as often from the neck",
+      "action": "Ojigi = greeting/thanks/apology bow you offer. Unazuki = smaller chin drop during the other person’s turn. No neck-ojigi taxonomy."
+    },
+    {
+      "issue": "School roll-call hai glued to adult unazuki; shop trains other rooms",
+      "action": "Separated called-on hai from mid-turn ticks. Home pause-un named as closer cousin. Shop hai = same syllable, not installer. Interpretation box no longer cites school drills as cause."
+    },
+    {
+      "issue": "Receipt-not-vote too clean for hierarchy",
+      "action": "Hedged: with a senior, the nod can also mean not interrupting; still not a signed plan. FAQ and tips repeat the confirm-who/when/what rule."
+    },
+    {
+      "issue": "Western-style paragraph break stereotype",
+      "action": "English has mm-hmm too; claimed difference is timing/density, not a West that waits for paragraph breaks."
+    },
+    {
+      "issue": "Metaphor stack and cluster stock lines",
+      "action": "Cut load-bearing pause, missing ballet, footage, extra radio, portrait-of-the-country, ‘sound of nodding.’ Kept receipt vs decision. Opening sō sō → hai/un/ē. tsūjitemasu ka → kikoeteru? Cut yoroshiku body beat and recap izakaya/meeting scene list."
+    }
+  ],
+  "not_done": [
+    "Did not add gender/regional aizuchi statistics (unsupported).",
+    "Did not invent first-person Japanese memoir.",
+    "Did not quote Kita & Ide page numbers or a frequency ratio.",
+    "Did not set status to published."
+  ],
+  "scored_at": "2026-08-17T23:36:00+09:00"
+}

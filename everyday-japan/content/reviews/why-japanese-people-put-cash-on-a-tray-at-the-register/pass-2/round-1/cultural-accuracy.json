@@ -1,0 +1,19 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Explicitly not distrust, not hand-purity, not tipping, not tea-ceremony.",
+    "Hygiene allowed as a side reading and then capped—avoids the over-clean national myth.",
+    "No-tray stalls, cramped konbini, IC, 2026 teenager at the till vs 1998 travel writing: variation is current.",
+    "Bowing/handshake correctly filed as a different social object."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Shoe-shelf analogy in closing of Cash, Cards",
+      "problem": "Fair series metaphor; slightly stretches the register into genkan logic.",
+      "suggestion": "Optional; the furniture/repeated-motion line already works."
+    }
+  ]
+}

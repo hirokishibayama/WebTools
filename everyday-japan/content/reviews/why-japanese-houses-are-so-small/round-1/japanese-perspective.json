@@ -1,0 +1,24 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Location-over-floor-area trade (station walk, line reliability, monthly cost) matches how many urban residents actually choose homes.",
+    "Storage framed as skill and seasonal logistics, not invented “Japanese minimalism.”",
+    "Middle-income compact living vs financial constraint both acknowledged — no single poverty story."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How People in Japan Live With Compact Floor Plans — jō paragraph",
+      "problem": "Growing up “measuring space in jō” is real for many older or washitsu contexts, but condo listings and younger renters often think in m² first; the contrast risks overstating one childhood metric.",
+      "suggestion": "Hedge: many people still hear room size in jō, while listings quote exclusive m² — both reference points coexist."
+    },
+    {
+      "severity": "minor",
+      "location": "Neighbors / quiet nights paragraph",
+      "problem": "Thin walls and quiet nights are true everyday pressure but pull toward the quiet-apartments article; locals talking about size usually stay on m², rent, and commute.",
+      "suggestion": "Keep the one-sentence cousin link; do not expand sound into a second thesis."
+    }
+  ]
+}

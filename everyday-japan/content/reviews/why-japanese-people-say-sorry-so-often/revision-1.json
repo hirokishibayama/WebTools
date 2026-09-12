@@ -1,0 +1,53 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-say-sorry-so-often",
+  "source_path": "content/articles/why-japanese-people-say-sorry-so-often/article.md",
+  "synced_path": "content/drafts/why-japanese-people-say-sorry-so-often/draft.md",
+  "changes": [
+    {
+      "severity": "major",
+      "location": "Automatic Grease, Not Self-Hatred",
+      "before": "Childhood parent/teacher montage; Japanese readers shrug and say “we just say that”; door-sorry comparison",
+      "after": "Office delay formula, omatase as job language not filed as apology, training-video scripts, hedged irritation at excess service apology, friends skip it",
+      "reason": "Stop cloning the published sumimasen local-experience section; keep ecology-owned texture"
+    },
+    {
+      "severity": "major",
+      "location": "What Visitors Hear as Constant Guilt",
+      "before": "English sorry carries a whiff of blame; choir of guilty people; soft-no and daijoubu links; Fact vs interpretation label",
+      "after": "English has blame-sorry and cheap sorry; visitors overweight blame; Japan adds density, ladder, and short-wait scripts. No companion-toolkit links.",
+      "reason": "Resolve English-sorry contradiction; cut early cluster sitemap; reduce self-repetition before meiwaku"
+    },
+    {
+      "severity": "major",
+      "location": "Intro short answer",
+      "before": "Meiwaku + bow link + English sorry + self-hatred in one payoff paragraph",
+      "after": "Meiwaku + English translation bucket + grease, without the apology-bow cross-link",
+      "reason": "Keep remainder promise; park body remainder until the meiwaku section"
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku and the Register Ladder",
+      "before": "Handshake/greeting-bow link; televised deep bow; “Business-manner guides warn”; Fact vs interpretation labels",
+      "after": "Apology-bow pointer only; press-conference register as a clause; “common business-manner teaching”; hedges in prose",
+      "reason": "Stay on verbal ecology; drop off-intent handshake; visitor-friendly hedging"
+    },
+    {
+      "severity": "minor",
+      "location": "Scenes / non-apology / closing",
+      "before": "Honesty requires the other footage; The ladder moved; soundtrack gets quieter; train scene led with backpack bump",
+      "after": "Other scenes belong in the same country; the register got heavier; words weigh less; train scene led with platform queue then leftover bump",
+      "reason": "Cut dramatic/elliptical tics; make the train beat the queue remainder, not a second sumimasen lesson"
+    }
+  ],
+  "not_changed": [
+    "No new facts invented",
+    "No first-person memoir",
+    "status remains review (article) / draft (synced draft)",
+    "Remainder kept: register ladder, meiwaku, English sorry, when people do not apologize",
+    "No publish",
+    "Wagatsuma/Maddux kept as meaning background only",
+    "FAQ not expanded with ungrounded questions"
+  ],
+  "revised_at": "2026-08-17T14:45:00.000Z"
+}

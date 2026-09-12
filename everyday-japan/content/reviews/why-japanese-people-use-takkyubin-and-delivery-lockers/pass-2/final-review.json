@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "overall_score": 89,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Okihai theft",
+      "problem": "Unquantified 'uncommon' hedge.",
+      "suggestion": "Do not turn into a crime statistic."
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 90,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 88,
+    "originality": 90
+  },
+  "final_summary": "PASS without revision on this independent pass. Several carriers, lockers, konbini, and hotels answer empty daytime doors. The black cat is a face, not the network.",
+  "slug": "why-japanese-people-use-takkyubin-and-delivery-lockers",
+  "title": "Why Japanese People Use Takkyubin and Delivery Lockers",
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
+}

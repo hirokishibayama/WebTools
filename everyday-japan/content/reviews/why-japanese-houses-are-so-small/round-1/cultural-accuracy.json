@@ -1,0 +1,24 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Urban / suburban / rural variation is explicit; “all Japanese homes are tiny” is rejected.",
+    "Manshon / apaato / ikkodate distinguished — no fake single “Japanese house.”",
+    "Seismic single-cause myth carefully hedged; poverty-as-national-rule rejected without denying real constraint."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "What “Small” Usually Means — washing-machine niche counts toward exclusive area",
+      "problem": "Indoor utility niches do count toward sen'yū menseki; balcony washing machines often sit on space that is not exclusive floor area. Absolute wording could slightly mis-teach listing math.",
+      "suggestion": "Say indoor corridors, baths, and fixtures eat usable living zone; note balconies are often separate from the exclusive-area number."
+    },
+    {
+      "severity": "minor",
+      "location": "When Japanese Homes Are Not Small — “Depopulation and cheaper land”",
+      "problem": "Directional and fair for many regional towns, but not every rural stock is oversized empty housing; some coastal/mountain towns still have tight older plots.",
+      "suggestion": "Keep “can mean”; avoid implying every regional house is large."
+    }
+  ]
+}

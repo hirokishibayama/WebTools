@@ -1,0 +1,24 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Local hinge is sharp: visitors ask how deep to return; locals ask whether anyone acknowledged the door.",
+    "Part-time-job training and one-way asymmetry match everyday retail sense without invented memoir.",
+    "Missing greeting feels colder than a loud kitchen shout with no waist — a local-true observation."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Staff Learn the Door Greeting",
+      "problem": "“Managers correct… more often than they measure degrees” is typical but slightly supervisor-anecdote shaped.",
+      "suggestion": "Keep as observation pattern; optional “often” / “in many shops” if revising nearby lines."
+    },
+    {
+      "severity": "minor",
+      "location": "service *aisatsu* (unglossed)",
+      "problem": "Locals know the word; visitors need the gloss for the local lens to land.",
+      "suggestion": "Introduce as aisatsu (挨拶) — set greetings — on first use."
+    }
+  ]
+}

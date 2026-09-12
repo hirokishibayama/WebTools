@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Opening scenes still land fast; short answer now scopes the door without editor jargon.",
+    "Duplicate both-scenes paragraph gone; Skip section closer is the single sampling warning.",
+    "aisatsu and noren glossed; tips/FAQ still solve freeze / deep-bow / shout-back anxiety."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Early sister-link sentence in welcome section",
+      "problem": "Three sister links in one paragraph still dense, though now reader-facing.",
+      "suggestion": "Optional thin to two mid-body links; not required for PASS."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 74,
+  "status": "revise",
+  "strengths": [
+    "Silent listener as slightly checked-out — not mystical, just 聞いてない — is what locals actually feel.",
+    "Locals mock empty machine-gun hai. That pushback against the harmony stereotype is locally true.",
+    "Home un at story pauses is closer to real childhood practice than a ‘harmony class’ origin story.",
+    "People do not narrate ‘I am performing harmony’; they notice whether the other person is following."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "How a Silent Listener Feels — school as early drill; Why the Head Keeps Time — Interpretation",
+      "problem": "Classroom hai when a name is called is attendance/response. Mid-turn unazuki in an izakaya is a different habit. The section glues them as one drill, then the Interpretation paragraph repeats ‘school response drills’ as a cause of adult nodding. Japanese readers would not say roll-call hai is why adults nod through a story.",
+      "suggestion": "Keep ‘Are you listening?’ as attention, not as the origin of aizuchi. Put adult unazuki on conversation timing and the home/un pause habit. Call any school link a later cousin, not one classroom."
+    },
+    {
+      "severity": "minor",
+      "location": "How a Silent Listener Feels — tsūjitemasu ka?",
+      "problem": "通じてますか is presenter/interpreter register (checking a mic or a lecture). In ordinary talk people say 聞いてる？ 聞こえてる？ 大丈夫？ Locals would not recognize the stiff phrase as the inner script of an izakaya story.",
+      "suggestion": "Use an everyday check: ‘Are you listening?’ / kikoeteru? Do not invent a first-person memoir around it."
+    },
+    {
+      "severity": "minor",
+      "location": "Why the Head Keeps Time — Service talk trains the pair",
+      "problem": "Clerk hai, kashikomarimashita is staff script. Customer hai while options are listed is closer to listening receipts. Treating shop hours as what installs izakaya nodding is another glue job locals would not sign.",
+      "suggestion": "Note that the same syllable shows up in service. Do not claim the shop floor trained the dinner-table nod."
+    }
+  ]
+}

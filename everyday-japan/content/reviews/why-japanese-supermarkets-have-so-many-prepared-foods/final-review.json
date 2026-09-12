@@ -1,0 +1,71 @@
+{
+  "status": "HUMAN_REVIEW",
+  "overall_score": 85,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity.",
+      "sources": [
+        "cultural-accuracy"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity.",
+      "sources": [
+        "cultural-accuracy"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "seo_title / H2",
+      "problem": "SERP title is strong; confirm primary keyword appears once in first screen.",
+      "suggestion": "Human gate for final SERP copy.",
+      "sources": [
+        "seo-intent"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Closing",
+      "problem": "Final paragraph slightly restates the short answer.",
+      "suggestion": "End on one fresh concrete image.",
+      "sources": [
+        "english-naturalness"
+      ]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 91,
+    "japanese_perspective": 82,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 85,
+    "english": 80,
+    "originality": 89
+  },
+  "final_summary": "Why Do Japanese Supermarkets Have So Many Prepared Foods? is ready for human review (status=review). Overall 85. No critical issues in packaging pass; optional minor polish only. Do not publish until editor approval. Human approved for publish on 2026-09-12.",
+  "slug": "why-japanese-supermarkets-have-so-many-prepared-foods",
+  "title": "Why Do Japanese Supermarkets Have So Many Prepared Foods?",
+  "scored_at": "2026-09-12T00:20:00+09:00",
+  "article_status": "review",
+  "published": false,
+  "publish_status": "published",
+  "human_approved_at": "2026-09-12"
+}

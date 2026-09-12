@@ -1,0 +1,47 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No invented national average dwelling m² presented as census fact.",
+    "Kenpei-ritsu / yōseki-ritsu / setback framed as zoning-local rules, not one magic national ratio.",
+    "Fact vs interpretation labels on land price and seismic claims reduce false certainty."
+  ],
+  "verified": [
+    "Building coverage ratio (kenpei-ritsu) and floor-area ratio (yōseki-ritsu) constrain footprint and total floor on a lot under Japan’s building framework.",
+    "Narrow-road setbacks can reduce buildable area on a deeded lot.",
+    "Average household size in Japan has declined over decades (directional).",
+    "Urban apartments/condos are often more modest in exclusive area than many Western suburban detached homes (directional comparison)."
+  ],
+  "questionable": [
+    {
+      "claim": "Land values in central areas are frequently high by international residential standards.",
+      "note": "Directionally plausible; “international residential standards” is unanchored. Already labeled Fact with Interpretation — keep hedge, do not invent ¥/m²."
+    },
+    {
+      "claim": "Corridors, toilet lobbies, washing-machine niches all count toward exclusive floor area.",
+      "note": "True for indoor exclusive space; balcony laundry zones often excluded. Clarify indoor vs balcony."
+    }
+  ],
+  "unsupported": [],
+  "needs_source": [
+    {
+      "claim": "Newer towers sometimes sell larger exclusive areas at prices that push buyers toward older smaller units.",
+      "note": "Market pattern, not cited. Acceptable as hedged interpretation; do not add fake survey numbers."
+    }
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Land, Lots — “international residential standards”",
+      "problem": "Comparative claim without a concrete anchor; safe only while hedged.",
+      "suggestion": "Keep qualitative (“often among the most expensive residential land people encounter”) or leave as-is with Fact/Interpretation label."
+    },
+    {
+      "severity": "minor",
+      "location": "What “Small” Usually Means — what counts in the m² number",
+      "problem": "Slight risk of teaching that balcony washer space is inside exclusive area.",
+      "suggestion": "Specify indoor service space; balcony often outside the exclusive-area figure."
+    }
+  ]
+}

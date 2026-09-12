@@ -1,0 +1,25 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Locals who mention this at all talk about not looking rude at work, not about preserving heritage. That is the right register.",
+    "Home is where the body may slouch; a living room is not a hotel lobby. Japanese readers will recognize the delivery-driver-at-the-door versus the child asking for a charger.",
+    "Industry outweighs age: a twenty-five-year-old at a ryokan versus a fifty-year-old in a hoodie standup is how people here actually sort the habit.",
+    "No invented first-person memoir."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Ordinary as Thank You — “Many office workers would be more surprised by a day with zero small bows than by a day with a dozen.”",
+      "problem": "That sentence is true of client-facing and traditional offices. It is not true of a large white-collar slice that lives in internal chat. A Japanese reader in a casual IT team would not think “Yes, that’s true” — they would think the editor only visited banks and hotels. The industry hedge arrives two paragraphs later, too late to save the claim.",
+      "suggestion": "Put the split in the same breath: client desk versus internal standup. Do not let “many office workers” stand as the national office."
+    },
+    {
+      "severity": "minor",
+      "location": "“Slack has no waist”",
+      "problem": "Slack is a foreign default. Many Japanese offices run Teams, Chatwork, or LINE WORKS. Locals will notice the brand as “written from outside.”",
+      "suggestion": "Workplace chat / a chat thread. No product name required."
+    }
+  ]
+}

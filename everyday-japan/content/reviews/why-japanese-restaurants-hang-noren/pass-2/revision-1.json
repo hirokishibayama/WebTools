@@ -1,0 +1,23 @@
+{
+  "round": 1,
+  "pass": 2,
+  "slug": "why-japanese-restaurants-hang-noren",
+  "source_path": "everyday-japan/content/articles/why-japanese-restaurants-hang-noren/article.md",
+  "draft_copy": "everyday-japan/content/drafts/why-japanese-restaurants-hang-noren/draft.md",
+  "changes": [
+    {
+      "issue": "Short-answer smell control vs later exhaust correction",
+      "action": "Replaced “shade and kitchen smell control” with shade on the first seats; clarified the curtain is not a serious odor-control system."
+    },
+    {
+      "issue": "Fire codes as mall lead reason",
+      "action": "Rewrote malls/stations/food halls around sightlines, corporate look, housekeeping, and some buildings disallowing extra fabric—design and operations, not a Japan-specific ban."
+    },
+    {
+      "issue": "“a hours sign”",
+      "action": "Corrected to “an hours sign.”"
+    }
+  ],
+  "invented_facts": false,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

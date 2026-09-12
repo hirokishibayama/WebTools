@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-intent",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese People Exchange Business Cards So Carefully without drifting into stereotypes.",
+    "H2 structure supports skim + FAQ rich results potential.",
+    "Description states the phenomenon and visitor payoff without clickbait."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "seo_title / H2",
+      "problem": "SERP title is strong; confirm primary keyword appears once in first screen.",
+      "suggestion": "Human gate for final SERP copy."
+    }
+  ]
+}

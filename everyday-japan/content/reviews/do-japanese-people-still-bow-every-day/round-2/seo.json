@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title still matches the query. First screen still answers still/who/where.",
+    "FAQ still covers decline, disappearing, pandemic, and visitor performance without stuffing.",
+    "Cluster links still park history, friends, phone-bow, and handshake-switch on their own URLs."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 “Ordinary as Thank You, Not a Home Performance”",
+      "problem": "Still a little literary for a scanner. Body now makes work vs home obvious anyway.",
+      "suggestion": "Leave it. SEO alone should not force a heading rewrite."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Short answer now matches the body: open/closed, split, shade, name mark.",
+    "Mall paragraph is readable without a fake legal scare.",
+    "Grammar in the hours-sign tip is fixed."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Anti-magic chorus still in lede + history + close",
+      "problem": "Slight repetition, no longer contradictory.",
+      "suggestion": "Fine for publish."
+    }
+  ]
+}

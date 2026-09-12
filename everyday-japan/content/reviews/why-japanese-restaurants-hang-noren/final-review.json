@@ -6,31 +6,37 @@
   "minor_issues": [
     {
       "severity": "minor",
-      "location": "Short answer smell control vs later fan correction",
-      "problem": "Slight job-list inconsistency.",
-      "suggestion": "Drop smell from the lede bundle.",
-      "sources": ["reader-experience", "cultural-accuracy"]
+      "location": "Some buildings disallow extra fabric",
+      "problem": "Still a hedge, not a cited lease clause.",
+      "suggestion": "Keep “some.”",
+      "sources": [
+        "fact-source"
+      ]
     },
     {
       "severity": "minor",
-      "location": "Malls — fire codes",
-      "problem": "Unsourced lead reason; design/hassle is safer.",
-      "suggestion": "Hedge if a later copy-edit touches that paragraph.",
-      "sources": ["fact-source", "japanese-perspective"]
+      "location": "Anti-magic / house formulas",
+      "problem": "Soul-veil deflation appears more than once.",
+      "suggestion": "Optional trim; not a contradiction anymore.",
+      "sources": [
+        "reader-experience",
+        "english-naturalness"
+      ]
     }
   ],
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "skill_scores": {
-    "reader": 89,
+    "reader": 88,
     "japanese_perspective": 90,
-    "cultural_accuracy": 90,
-    "fact_source": 84,
+    "cultural_accuracy": 89,
+    "fact_source": 86,
     "seo": 91,
     "english": 88,
     "originality": 87
   },
-  "final_summary": "PASS without a revision round. Noren is shop furniture and an open/closed cue, not a sacred veil; malls, chains, and cafes are named as places without one. Remaining notes are minor lede/cause trims.",
+  "final_summary": "PASS after one revision this pass. Short answer no longer lists kitchen smell control as a job; malls are design/operations rather than fire-code. Copied to content/drafts/why-japanese-restaurants-hang-noren/draft.md.",
   "slug": "why-japanese-restaurants-hang-noren",
   "title": "Why Japanese Restaurants Hang Noren",
-  "scored_at": "2026-08-15T23:05:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

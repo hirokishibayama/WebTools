@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "How a Silent Listener Feels — kikoeteru?",
+      "problem": "聞こえてる？ checks audibility; the slot wants 聞いてる？ (are you listening?).",
+      "suggestion": "Swap to kiiteru? / ‘Are you listening?’",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Short answer — waist bow at a doorway",
+      "problem": "Greeting bows are often small, not waist folds.",
+      "suggestion": "‘A greeting bow at a doorway.’",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "When People Do Not Nod — ‘The other camera matters’; ‘national soul’",
+      "problem": "Leftover film/anti-mystic diction.",
+      "suggestion": "Plain opener; cut ‘national soul.’",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Real-Life Scenes; ‘Japanese people say the same thing’",
+      "problem": "Scenes section is thin after recap cuts; one national sweep remains.",
+      "suggestion": "Optional one new-footage glance; hedge the coworker line.",
+      "sources": ["reader-experience", "japanese-perspective"]
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 84,
+    "cultural_accuracy": 86,
+    "fact_source": 87,
+    "seo": 88,
+    "english": 85,
+    "originality": 85
+  },
+  "final_summary": "PASS after one revision. The page is again about listening aizuchi and unazuki — receipts, landings, silent-listener duty, hai as ‘I follow,’ junior not-interrupting — not an ojigi explainer. Round-1 majors (bow-cluster acreage, neck-bow blur, school/shop causal glue, Western paragraph cartoon, metaphor stack) are closed without invented facts. Leftover polish: kikoeteru vs kiiteru, waist-bow fence wording, and a thin scenes list. Status stays review.",
+  "slug": "why-japanese-people-nod-so-much-when-they-talk",
+  "title": "Why Do Japanese People Nod So Much When They Talk?",
+  "scored_at": "2026-08-17T23:44:00+09:00"
+}

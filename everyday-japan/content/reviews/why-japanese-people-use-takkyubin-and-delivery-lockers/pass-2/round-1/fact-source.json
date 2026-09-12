@@ -1,0 +1,31 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Multiple carriers named; takkyubin as Yamato product used loosely in speech.",
+    "COD marked as shrinking leftover, not the engine of lockers or cash wallets.",
+    "Konbini pickup, hotel desks, PUDO-style lockers, okihai as competing patches."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Yamato launched in the 1970s",
+      "problem": "True as a decade (1976 service) without pinning the year.",
+      "suggestion": "Decade is enough; do not invent a launch-day narrative."
+    }
+  ],
+  "verified": [
+    "Yamato takkyubin popularized scheduled home delivery as a mass product from the 1970s",
+    "Japan Post, Sagawa, and others offer parallel parcel products",
+    "Konbini, hotels, and locker networks are ordinary receiving nodes",
+    "Cool/frozen takkyubin exists for food gifts"
+  ],
+  "questionable": [
+    "Relative uncommonness of okihai theft (hedged, unquantified)"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Locker fee rules (article already says do not assume)"
+  ]
+}

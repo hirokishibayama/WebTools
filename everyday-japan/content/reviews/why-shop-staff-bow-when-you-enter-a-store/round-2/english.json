@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Editor “remainder narrow” diction removed.",
+    "“Cheap” replaced; hotel “funeral angle” softened.",
+    "Concrete scenes and short paragraphs remain; less worksheet labeling."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor tip “It is not a funeral or a formal apology.”",
+      "problem": "Slightly dramatic comparison, but clear anti-overbow advice.",
+      "suggestion": "Optional polish only."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Annoyance is specific: ‘I do not want to know that your boss is angry,’ not ‘I hate phones.’",
+    "‘On the train, I’ll call back’ as an ordinary phrase is local, not tourist folklore.",
+    "Sleep vs call (who is asked to participate) is how commuters actually justify the double standard.",
+    "Last-train Friday vs weekday morning as ‘a different country’ matches lived gradient."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Drivers and conductors ‘calls’",
+      "problem": "Locals hear radios and PA, not passenger-style mobile calls from the cab. The uniform/work-noise point is right; the word ‘calls’ slightly mis-maps the object.",
+      "suggestion": "Say operational radio/PA, not calls."
+    }
+  ]
+}

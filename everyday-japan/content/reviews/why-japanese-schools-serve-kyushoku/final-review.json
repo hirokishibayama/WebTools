@@ -1,0 +1,71 @@
+{
+  "status": "HUMAN_REVIEW",
+  "overall_score": 87,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips",
+      "problem": "Tip list is useful but slightly dense.",
+      "suggestion": "Lead with the two highest-stakes tips.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity.",
+      "sources": [
+        "cultural-accuracy"
+      ]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 91,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 90,
+    "english": 83,
+    "originality": 88
+  },
+  "final_summary": "Why Do Japanese Schools Serve Kyushoku? is ready for human review (status=review). Overall 87. No critical issues in packaging pass; optional minor polish only. Do not publish until editor approval. Human approved for publish on 2026-09-12.",
+  "slug": "why-japanese-schools-serve-kyushoku",
+  "title": "Why Do Japanese Schools Serve Kyushoku?",
+  "scored_at": "2026-09-12T00:20:00+09:00",
+  "article_status": "review",
+  "published": false,
+  "publish_status": "published",
+  "human_approved_at": "2026-09-12"
+}

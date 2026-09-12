@@ -1,0 +1,10 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Intent: what noren is, open/closed, not only restaurants, not sacred, souvenir.",
+    "H2s match the question without stuffing."
+  ],
+  "issues": []
+}

@@ -1,28 +1,35 @@
 {
   "status": "PASS",
-  "overall_score": 88,
+  "overall_score": 87,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
     {
       "severity": "minor",
       "location": "Low everyday crime",
-      "problem": "Hedged safety explanation remains.",
+      "problem": "Hedged safety explanation remains the weakest cultural line.",
       "suggestion": "Do not expand into national-character safety."
+    },
+    {
+      "severity": "minor",
+      "location": "Stacked-methods thesis",
+      "problem": "Correct map is restated often.",
+      "suggestion": "Leave; do not add another slogan close."
     }
   ],
-  "revision_rounds": 1,
+  "revision_rounds": 0,
   "skill_scores": {
     "reader": 88,
-    "japanese_perspective": 89,
-    "cultural_accuracy": 87,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 85,
     "fact_source": 86,
-    "seo": 90,
-    "english": 88,
+    "seo": 91,
+    "english": 86,
     "originality": 88
   },
-  "final_summary": "PASS after one revision. Japan stays a stacked-payments country, not cash-only; cashless ratios stay method-hedged. Part-time pay is bank-then-withdraw, and clinic terminals are billing/rollout, not privacy rules.",
+  "final_summary": "PASS without revision on this independent pass. Payment is a stack (cash + IC + QR + cards), not cash-only Japan. Weakest leftover is the hedged low-crime line; no invented cashless-ratio number.",
   "slug": "why-japanese-people-still-use-cash-so-often",
   "title": "Why Japanese People Still Use Cash So Often",
-  "scored_at": "2026-08-15T23:25:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

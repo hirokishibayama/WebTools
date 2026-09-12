@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "‘Unofficial lane,’ ‘ribbon they believe they can survive,’ ‘manners asked to do urban-planning work’ are specific, not brochure English.",
+    "Japanese terms (futsū jitensha hodō tsūkō-ka, rosokutai, mamachari, shotengai) earned.",
+    "Closing two-rule split is calm, not ‘unique Japanese harmony.’"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘That is a grim sentence and a fair one’",
+      "problem": "Slightly self-regarding; the previous sentence already did the work.",
+      "suggestion": "Cut the meta comment; keep the third-lane line."
+    },
+    {
+      "severity": "minor",
+      "location": "Eating-while-walking parenthetical",
+      "problem": "Stacked clauses.",
+      "suggestion": "Split or drop the sibling aside."
+    }
+  ]
+}

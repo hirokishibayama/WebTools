@@ -36,7 +36,7 @@ Understanding shoes-off culture, bathing habits, tatami, and compact space use h
 
 The question usually surfaces within twenty-four hours of arrival.
 
-Why is the shower room separate from the bathtub? Why are there so many buttons on the toilet? Why does the whole house feel smaller yet somehow contain more storage? Why does the host insist on shoes off — is the floor really that clean?
+Why is the shower room separate from the bathtub? Why are there so many buttons on the toilet? Why does the whole house feel smaller yet somehow contain more storage? Why does the host insist on shoes off — is the floor really that clean? (The dedicated size question — land, floor-area rules, and why footprints stay compact — is [why Japanese houses are so small](/why-japanese-houses-are-so-small).)
 
 These are not aesthetic curiosities alone. They affect daily comfort: where to sit, how to bathe, whether to wear slippers into the kitchen, how to dry laundry, how to sleep on a futon without back pain.
 

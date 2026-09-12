@@ -1,0 +1,34 @@
+{
+  "reviewer": "fact-source",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Still no fake frequency ratio.",
+    "School and shop causal pipelines are now cousins/same-syllable, not training programs.",
+    "Kita and Ide (2007) remains an existence cite; Maynard is tied to the directional frequency claim rather than a nameless ‘neighborhood.’",
+    "Fact vs interpretation box still separates observation from speaker-need."
+  ],
+  "verified": [
+    "Unazuki often co-occurs with aizuchi.",
+    "Hai is multifunctional.",
+    "Listening nods are not the same speech-act as greeting ojigi.",
+    "Kita & Ide (2007) exists.",
+    "Maynard’s backchannel work is commonly cited for higher Japanese backchannel frequency vs English."
+  ],
+  "questionable": [
+    "Timing-and-density as the usual claimed difference vs English (hedged as ‘often claimed’; still not a census)."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Numeric frequency comparison (omit).",
+    "Page-level quotations if a bibliography is added."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why the Head Keeps Time — Maynard’s work… often cited",
+      "problem": "Still an existence nod without a year. Acceptable for this site; not checkable as written.",
+      "suggestion": "Leave as existence-only. Do not invent a year-page."
+    }
+  ]
+}

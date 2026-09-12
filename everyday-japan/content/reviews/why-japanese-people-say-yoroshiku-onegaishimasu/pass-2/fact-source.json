@@ -1,0 +1,30 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No fake etymology or invented survey of frequency",
+    "Register variants (yoroshiku / itashimasu) are real",
+    "Machine-translation ‘thank you in advance’ caveat is fair"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Formula is taught and expected’",
+      "problem": "True in many school/work introductions; not a measured rate.",
+      "suggestion": "Keep ‘many’."
+    }
+  ],
+  "verified": [
+    "よろしくお願いします is a standard closer in introductions and many work emails",
+    "お願いします alone is a common counter/request form",
+    "こちらこそよろしく is a common reciprocal reply"
+  ],
+  "questionable": [
+    "The opener itself ‘offers it back’ as built-in reciprocity"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "How often young chat drops the formula"
+  ]
+}

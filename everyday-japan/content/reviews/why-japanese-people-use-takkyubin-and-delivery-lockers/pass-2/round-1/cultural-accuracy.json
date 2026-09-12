@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Explicitly not one black-cat company; lockers branded PUDO, Amazon, Yamato, or the building.",
+    "Labor strain and redelivery cost, not 'Japan loves convenience,' as the locker push.",
+    "Hotel forwarding is travel-sized domestic receiving, not a tourist miracle."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Okihai theft is uncommon in many areas",
+      "problem": "Fair hedge, but 'uncommon' is still a vibe statistic.",
+      "suggestion": "Keep 'not imaginary' and building-rule friction; do not upgrade to a crime-rate claim."
+    }
+  ]
+}

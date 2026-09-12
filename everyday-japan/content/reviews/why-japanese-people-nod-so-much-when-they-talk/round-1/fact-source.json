@@ -1,0 +1,43 @@
+{
+  "reviewer": "fact-source",
+  "score": 83,
+  "status": "pass",
+  "strengths": [
+    "No invented aizuchi-per-minute ratio; correctly refuses a fake ‘three times English’ figure.",
+    "Kita and Ide (2007) exists (Journal of Pragmatics; nodding, aizuchi, final particles). Existence cite is fair.",
+    "Fact vs interpretation labels on speaker ‘need’ and on frequency comparison.",
+    "No law or official rule claimed."
+  ],
+  "verified": [
+    "Unazuki often co-occurs with aizuchi (hai, un, ē, sō desu ne) in Japanese conversation.",
+    "Hai is multifunctional: present/here, I heard you, or agreement, depending on slot and tone.",
+    "Listening nods are not the same speech-act as greeting/apology ojigi.",
+    "Kita, S., & Ide, S. (2007) discuss nodding, aizuchi, and final particles together.",
+    "Senko Maynard’s Japanese backchannel research exists and is commonly cited for higher backchannel frequency vs English."
+  ],
+  "questionable": [
+    "School name-call hai as a causal ‘drill’ for adult mid-turn unazuki (interpretation presented as supporting condition).",
+    "Service-talk hai/kashikomarimashita as what installs conversational nodding in ‘other rooms.’",
+    "‘Japanese turns are often built to be caught mid-stream’ — directionally consistent with particle/landing descriptions, not a measured census.",
+    "Opening sō sō as evidence of non-agreement (lexical affiliation)."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any numeric frequency comparison with English (omit; already omitted).",
+    "Page-level quotations from Kita & Ide or Maynard if a formal bibliography is added later."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why the Head Keeps Time — Service talk trains the pair; Interpretation — school drills",
+      "problem": "Two causal chains (shop hours → dinner nod; school hai → adult unazuki) are plausible stories without evidence. The Interpretation box hedges one; the shop bullet does not.",
+      "suggestion": "Keep as possible amplifiers, not training pipelines. Do not add new studies. Hedge or delete the shop-installs-the-habit line."
+    },
+    {
+      "severity": "minor",
+      "location": "Fact vs interpretation — Maynard’s backchannel work is often cited in the same neighborhood",
+      "problem": "True but nameless. Fine as an existence nod; it is not a source a reader could check.",
+      "suggestion": "Either ‘Maynard’s work on Japanese backchannels’ with no fake year-page, or drop the name if it stays ornamental."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No nationwide washing-machine curfew stated as law",
+    "House rules vs construction-noise municipal layer vs civil/police extreme cases",
+    "Printed hour varies; read your lobby"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Notices / 8 or 9 p.m.",
+      "problem": "Vacuuming windows are anecdotal building examples.",
+      "suggestion": "Keep ‘some buildings’; do not survey-invent."
+    }
+  ],
+  "verified": [
+    "No nationwide statute that all homes must stop machines after 10 p.m.",
+    "Many buildings post 管理規約/使用細則 or circulars",
+    "Wooden rentals often transmit more structure-borne sound than RC, with wide variation"
+  ],
+  "questionable": [
+    "8 or 9 p.m. as a familiar vacuuming cutoff"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Share of buildings that actually post a clock vs custom only"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Japanese people sometimes shake hands with visitors, especially in hotels, conferences, universities, and international business.",
+      "status": "supported",
+      "note": "Widely observed; not universal."
+    },
+    {
+      "claim": "Japanese people never shake hands.",
+      "status": "false-stereotype",
+      "note": "Article rejects this."
+    },
+    {
+      "claim": "Japanese people always shake hands with foreigners.",
+      "status": "false-stereotype",
+      "note": "Article lists bows-only, waiting, and hesitation."
+    },
+    {
+      "claim": "A handshake with a visitor often assumes the visitor’s custom rather than replacing ojigi.",
+      "status": "interpretation-flagged",
+      "note": "Presented as hospitality / reading the room; locals still bow to Japanese colleagues."
+    },
+    {
+      "claim": "Hybrid bow-plus-handshake is common and awkward.",
+      "status": "supported",
+      "note": "Observed overlap of two greeting scripts; not a named ritual."
+    },
+    {
+      "claim": "Who initiates varies by setting.",
+      "status": "supported",
+      "note": "Hotel staff often start; business often follows the more international person."
+    },
+    {
+      "claim": "COVID ended handshakes in Japan or a stated percentage still avoid them.",
+      "status": "unsupported",
+      "note": "Article uses a qualitative hedge only; no invented survey numbers."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note job, generational, and situational variation",
+    "COVID caution is leftover hesitation, not a statistic"
+  ],
+  "notes": [
+    "Do not duplicate ojigi history from why-japanese-people-bow-instead-of-shaking-hands",
+    "No meishi, temple, or phone-bow sections",
+    "Web verification 2026-08-17: Kita & Ide 2007 (Journal of Pragmatics) and Maynard aizuchi literature support directional backchannel frequency without treating sample ratios as a census; Japanese business-manner sources (会釈約15° / 敬礼約30° / 最敬礼約45°) confirm training categories, not law; Plaza Homes / Japanese business etiquette guides confirm some Japanese people offer a handshake to foreigners; Ide 1998 and Maddux et al. 2011 support apology-as-relationship/remorse rather than always blame. Human review approved for publish."
+  ],
+  "status": "published"
+}

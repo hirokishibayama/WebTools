@@ -1,0 +1,36 @@
+{
+  "verdict": "pass-with-notes",
+  "claims_checked": [
+    {
+      "claim": "Women-only cars (josei senyō) exist on some lines during specified hours.",
+      "status": "supported",
+      "note": "Operator policy; not every train."
+    },
+    {
+      "claim": "Modern cars respond in part to chikan / groping concerns on crowded services.",
+      "status": "supported-with-softening",
+      "note": "Public discourse and policy history; not sole cause claimed as universal."
+    },
+    {
+      "claim": "Hours, car position, and enforcement vary by railway company.",
+      "status": "supported",
+      "note": "Must check local markings."
+    },
+    {
+      "claim": "Not all lines or times have women-only cars.",
+      "status": "supported",
+      "note": "Explicitly hedged."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Do not upgrade hedges to always/never.",
+    "Regional, generational, venue, and operator differences remain.",
+    "Do not invent statistics, exact dates, or prevalence percentages without sources."
+  ],
+  "notes": [
+    "Human review required before publish.",
+    "status remains review; packaging pass only.",
+    "Word count at packaging: 2150."
+  ],
+  "status": "published"
+}

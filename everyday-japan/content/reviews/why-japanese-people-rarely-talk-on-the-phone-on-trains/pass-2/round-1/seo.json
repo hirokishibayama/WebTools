@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 92,
+  "status": "pass",
+  "strengths": [
+    "Search intent (phone calls on Japanese trains) is answered in the first screen.",
+    "H2s and FAQ match related queries: illegal, texting, priority seats, sleep.",
+    "Sibling links (sleep, lines, punctuality, escalators) stay supporting."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Women-only cars",
+      "problem": "Slight off-intent for a phone query.",
+      "suggestion": "Keep a brief ‘does not change the phone rule’ if needed; do not expand."
+    }
+  ]
+}

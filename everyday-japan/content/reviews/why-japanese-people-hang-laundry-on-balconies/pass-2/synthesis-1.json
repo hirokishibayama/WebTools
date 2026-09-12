@@ -1,0 +1,60 @@
+{
+  "round": 1,
+  "pass": 2,
+  "slug": "why-japanese-people-hang-laundry-on-balconies",
+  "title": "Why Japanese People Hang Laundry on Balconies",
+  "overall_score": 87,
+  "skill_scores": {
+    "reader": 85,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 90,
+    "fact_source": 83,
+    "seo": 90,
+    "english": 85,
+    "originality": 87
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Intro through FAQ/close — dryer/folklore thesis",
+      "problem": "Anti-myth is correct but restated until logistics compete with the same sentence.",
+      "suggestion": "Keep hedge in short answer, FAQ, close; let the middle be placement, drips, futons, rules.",
+      "sources": [
+        "reader-experience",
+        "editorial-originality"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Households — school still teaches airing",
+      "problem": "Curriculum-flavored claim without a source; locals cite mold and closets.",
+      "suggestion": "Drop school; keep humidity.",
+      "sources": [
+        "japanese-perspective",
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "engawa / house formulas / postcard motif",
+      "problem": "Unglossed term and repeated editorial scaffolding.",
+      "suggestion": "Gloss or drop engawa; keep two postcard uses.",
+      "sources": [
+        "english-naturalness",
+        "seo-search-intent"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 1,
+  "minor_count": 2,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major = 1 (threshold is critical > 0 OR major ≥ 2).",
+  "priority_notes": [
+    "[major/reader] Optional trim of repeated anti-myth — not patched this pass",
+    "[minor/jp+fact] School-teaching laundry preference",
+    "Watch: dryers exist — already explicit"
+  ],
+  "existing_articles_count": 45,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

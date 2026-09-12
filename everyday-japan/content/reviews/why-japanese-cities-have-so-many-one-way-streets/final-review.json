@@ -1,28 +1,29 @@
 {
   "status": "PASS",
-  "overall_score": 88,
+  "overall_score": 89,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
     {
       "severity": "minor",
-      "location": "Pedestrian edge vs clearer edge",
-      "problem": "FAQ and body slightly differ on where to walk on a squeeze one-way.",
-      "suggestion": "Right-hand default, eyes for bikes and backing trucks—already the FAQ."
+      "location": "FAQ heading / density metaphor",
+      "problem": "Heading is ‘walk against the traffic’ while the answer is keep left with cars; sister-article rhyme remains.",
+      "suggestion": "Optional later. Do not reintroduce must-walk-right as daily practice."
     }
   ],
-  "revision_rounds": 0,
+  "revision_rounds": 1,
   "skill_scores": {
-    "reader": 89,
-    "japanese_perspective": 88,
-    "cultural_accuracy": 90,
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 91,
     "fact_source": 86,
     "seo": 91,
     "english": 88,
     "originality": 87
   },
-  "final_summary": "PASS without a revision round on the current text. Thesis holds: arrows substitute for width, not a national maze. Pedestrian right-edge and bicycle plates are already treated as rules, not vibes.",
+  "final_summary": "PASS after one revision this pass. Thesis holds: arrows substitute for width. Critical fix: everyday walking is left with the cars, not a right-hand visitor rule. Did not add a pedestrian-side statute.",
   "slug": "why-japanese-cities-have-so-many-one-way-streets",
   "title": "Why Japanese Cities Have So Many One-Way Streets",
-  "scored_at": "2026-08-15T23:10:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

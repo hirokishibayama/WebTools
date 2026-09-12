@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "overall_score": 88,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Tune the Noise / Visitor Fatigue",
+      "problem": "Selective-hearing lesson repeats.",
+      "suggestion": "Do not add a third pass on ignoring manners spots."
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 90,
+    "english": 87,
+    "originality": 88
+  },
+  "final_summary": "PASS without revision on this independent pass. Dense audio is crowd-and-schedule technology; rural/live speech and uneven English already block the one-soundtrack myth.",
+  "slug": "why-japanese-trains-have-so-many-announcements",
+  "title": "Why Japanese Trains Have So Many Announcements",
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
+}

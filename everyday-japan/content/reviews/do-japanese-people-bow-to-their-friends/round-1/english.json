@@ -1,0 +1,36 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 76,
+  "status": "revise",
+  "strengths": [
+    "Not stock AI Japan copy. No “Japan is a country where” or “this unique aspect of Japanese culture.”",
+    "Magazine cadence and concrete nouns (ticket gate, kit bags, spare key, language café) carry most scenes.",
+    "Japanese terms are introduced with a gloss, then used naturally."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Meeting the parents — “scramble sorting the family already understands”",
+      "problem": "The sentence is not grammatical. “Scramble sorting” needs an object a reader can parse.",
+      "suggestion": "“A matching deep bow to the friend in the same minute would scramble the roles the family already understands.”"
+    },
+    {
+      "severity": "major",
+      "location": "Throughout — hinge as bow vs hinge as genkan",
+      "problem": "Hinge is a verb, a clerk’s waist bow, a hotel bow, and also the genkan threshold. Native, but overworked; the two jobs collide.",
+      "suggestion": "Reserve hinge for the doorway. Call the greeting a waist bow, dip, or fold."
+    },
+    {
+      "severity": "minor",
+      "location": "Opening — elevator doors agreed to wait",
+      "problem": "Personification is precious next to an otherwise documentary hook.",
+      "suggestion": "“Held the angle until the elevator doors closed.”"
+    },
+    {
+      "severity": "minor",
+      "location": "A visitor overdoing it — “drag the setting back to peer”",
+      "problem": "Peer as a register name is editor-speak.",
+      "suggestion": "“Pull the greeting back to friend-level.”"
+    }
+  ]
+}

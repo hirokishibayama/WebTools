@@ -1,0 +1,11 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title matches the query; intro immediately answers and corrects the cash-only myth.",
+    "H2s are natural ('Wrong Map', 'Carry Both', visitor tips, FAQ).",
+    "Related questions (PayPay, otoshidama, how much cash) sit in FAQ without stuffing."
+  ],
+  "issues": []
+}

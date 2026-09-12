@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title and hook match the search: waiting at red pedestrian lights on empty streets.",
+    "H2s are natural (visitor confusion, school, law, empty streets, tips, FAQ).",
+    "FAQ covers always/illegal/empty/fine/obedient/children—the real related queries.",
+    "Sibling links (no sidewalks, queues, trains, escalators) stay short enough."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "School cleaning drills",
+      "problem": "Off-intent wink toward another slug.",
+      "suggestion": "Cut; SEO does not need the series stitch here."
+    }
+  ]
+}

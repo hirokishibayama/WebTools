@@ -132,7 +132,7 @@ Nearby [vending machines](/why-japanese-vending-machines-are-everywhere) fill so
 
 **Eat-in space is limited and shared.** Finish quickly if people are waiting. Trash usually belongs in the store’s customer bins, not on the street—another reason [public trash cans can be scarce](/why-japanese-streets-often-have-no-trash-cans).
 
-**ATMs and services vary by chain and hour.** International cards and some counter services can be limited overnight. If you need cash or a parcel, have a backup.
+**ATMs and services vary by chain and hour.** International cards and some counter services can be limited overnight. If you need cash or a parcel, have a backup. Many travelers also rely on [transit IC cards](/why-japanese-people-use-ic-cards-everywhere) for both trains and late konbini purchases when the machine accepts them.
 
 **Staffing is thin.** Overnight clerks may be alone. Ordinary courtesy—ready payment, no large messy cooking at the microwave—matters more at 2 a.m. than at noon.
 

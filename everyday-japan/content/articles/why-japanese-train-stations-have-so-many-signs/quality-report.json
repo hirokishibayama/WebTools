@@ -1,0 +1,65 @@
+{
+  "slug": "why-japanese-train-stations-have-so-many-signs",
+  "title": "Why Do Japanese Train Stations Have So Many Signs?",
+  "introduction": {
+    "slug": "why-japanese-train-stations-have-so-many-signs",
+    "rewritten": false,
+    "introduction_score": 83
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-train-stations-have-so-many-signs",
+    "patched": false,
+    "japanese_perspective_score": 82
+  },
+  "editorial_score": {
+    "cultural_accuracy": 82,
+    "japanese_perspective": 82,
+    "reader_engagement": 83,
+    "seo_quality": 84,
+    "overall": 83,
+    "notes": {
+      "cultural_accuracy": [
+        "Nuance and exceptions present",
+        "Fact vs interpretation kept distinct"
+      ],
+      "japanese_perspective": [
+        "Everyday local framing without invented memoir"
+      ],
+      "reader_engagement": [
+        "Concrete opening",
+        "Visitor tips + FAQ present"
+      ],
+      "seo_quality": [
+        "Question-form title",
+        "Internal links present"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-09-12T00:00:00.000Z",
+    "prompt_version": "1.0.0"
+  },
+  "word_count": 2008,
+  "scored_at": "2026-09-12T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review",
+    "publish"
+  ],
+  "status": "review",
+  "human_review": {
+    "required": true,
+    "status": "approved",
+    "approved_at": "2026-09-12"
+  },
+  "publish": false
+}

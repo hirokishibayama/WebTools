@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor tips + serious-harm beat + uniquely-humble FAQ vs. sumimasen sister",
+      "problem": "Practical rhyme with the published dictionary article remains (calm sumimasen, don’t walk away on one word, not uniquely humble). The first half is no longer a rewrite.",
+      "suggestion": "Accept with existing sister pointers. Do not expand the word-tutorial.",
+      "sources": ["editorial-originality", "seo-search-intent"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro + Automatic Grease + Office 9:12 scene",
+      "problem": "Late-to-meeting formula is shown three times.",
+      "suggestion": "Keep one full staging. Optional polish.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro / Automatic Grease straw man; drunk-stranger yamete scene",
+      "problem": "“Self-hatred” / “worthless” still oversells the visitor misread. The yamete example is plausible but cinematic.",
+      "suggestion": "Softer shame-mood phrasing; boundaries can lean on the shop-rule beat already in the section.",
+      "sources": ["english-naturalness", "japanese-perspective", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Omatase gloss; Wagatsuma/Maddux in-text",
+      "problem": "“Not even filed as an apology” is lived-practice interpretation. Papers remain unnamed in a sources list.",
+      "suggestion": "Keep hedges. Optional sources list from research.md—no new facts.",
+      "sources": ["fact-source"]
+    }
+  ],
+  "revision_rounds": 1,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 87,
+    "fact_source": 87,
+    "seo": 90,
+    "english": 87,
+    "originality": 84
+  },
+  "final_summary": "PASS after 1 revision. Status remains review; do not publish from this pass. Round 1 found three majors: first-half cannibalization of the published sumimasen dictionary, grease-versus-guilt restated before the ecology payload, and an English-sorry contradiction (blame vs cheap door-sorry). Revision kept the remainder (register ladder, meiwaku, hotel English sorry, when people do not apologize), rewrote the local section around omatase/scripts, and resolved the English contrast. Remaining issues are minor (practical rhyme with the sister, triple office-delay beat, straw-man intensity, unsourced papers).",
+  "slug": "why-japanese-people-say-sorry-so-often",
+  "title": "Why Do Japanese People Say “Sorry” So Often?",
+  "scored_at": "2026-08-17T15:00:00.000Z",
+  "changes_made": [
+    "Rewrote local section: dropped childhood/shrug clone; added omatase as job language and hedged irritation at excess service script",
+    "Resolved English sorry: blame-reading vs cheap sorry; Japan adds density, ladder, short-wait scripts",
+    "Cut handshake link, choir/soundtrack tics, Fact-vs-interpretation labels",
+    "Train scene now leads with platform queue then leftover bump",
+    "Synced content/drafts/why-japanese-people-say-sorry-so-often/draft.md; article status remains review"
+  ],
+  "companion_originality_note": "Pairs with why-japanese-people-say-sumimasen-so-often: that article owns the word’s sorry/excuse-me/thanks range; this article owns the apology ecology."
+}

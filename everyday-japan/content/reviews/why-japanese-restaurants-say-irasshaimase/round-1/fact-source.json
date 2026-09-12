@@ -1,0 +1,18 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese Restaurants Say “Irasshaimase” without drifting into stereotypes.",
+    "Keeps historical background at interpretation level when needed.",
+    "Internal links to sister articles instead of duplicating claims."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "History/context",
+      "problem": "Background is qualitative; fine, but human should spot-check any named reforms.",
+      "suggestion": "Keep hedges; no new numbers without sources."
+    }
+  ]
+}

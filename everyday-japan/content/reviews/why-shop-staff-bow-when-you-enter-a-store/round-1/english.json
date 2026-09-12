@@ -1,0 +1,30 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Concrete scenes and short paragraphs; magazine feature voice more often than travel-guide list.",
+    "Strong verbs: chorus, nod-bow, kitchen shout, close the loop.",
+    "Avoids stock “Japan is a country where…” openers."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "“Keep the remainder narrow. Persistence belongs to…”",
+      "problem": "Editor-workspace diction; not native feature prose.",
+      "suggestion": "Rewrite as reader-facing scope: “The longer history / everyday persistence / general protocol live elsewhere; this piece stays at the door.”"
+    },
+    {
+      "severity": "minor",
+      "location": "“cheap, non-contact way” / “cheap, visible way”",
+      "problem": "“Cheap” can read as low-quality rather than low-cost / efficient.",
+      "suggestion": "Prefer “simple,” “quick,” or “low-cost” if revising closing/dip section."
+    },
+    {
+      "severity": "minor",
+      "location": "“Both are Japan.”",
+      "problem": "Abrupt slogan cadence after the skip section.",
+      "suggestion": "Fold into the preceding sentence or cut if the earlier duplicate is removed."
+    }
+  ]
+}

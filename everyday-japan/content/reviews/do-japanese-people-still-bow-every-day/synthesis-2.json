@@ -1,0 +1,49 @@
+{
+  "round": 2,
+  "slug": "do-japanese-people-still-bow-every-day",
+  "title": "Do Japanese People Still Bow Every Day?",
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 90,
+    "english": 88,
+    "originality": 87
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Department-store supervisor note; apparel friendlier-voice training",
+      "problem": "Anecdotal typicality, already hedged.",
+      "suggestion": "Keep may / observation. No fake citation.",
+      "sources": ["fact-source", "cultural-accuracy", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "“Interpretation:” label; close “register likes a physical size”",
+      "problem": "One worksheet header leftover; slight anthropomorphism. Neither mystifies ojigi.",
+      "suggestion": "Optional polish only.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "School/home/friends recap; literary H2",
+      "problem": "Short cluster overlap is required for “every day.” SEO heading is fine.",
+      "suggestion": "Do not expand the friends recap. Do not rewrite for SEO.",
+      "sources": ["editorial-originality", "seo-search-intent"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 3,
+  "needs_revision": false,
+  "revision_reason": "",
+  "priority_notes": [
+    "No critical or major remain after round 1 patches",
+    "Watch: no fake survey %; remainder stays 2020s persistence vs casualization"
+  ],
+  "existing_articles_count": 46,
+  "scored_at": "2026-08-17T23:48:00+09:00"
+}

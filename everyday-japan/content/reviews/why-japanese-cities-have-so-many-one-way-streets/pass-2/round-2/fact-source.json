@@ -1,0 +1,27 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No invented pedestrian-side statute number",
+    "Practice hedged as usually left; squeeze = clearer edge",
+    "One-way still engineering, not personality"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Walk side",
+      "problem": "‘Usually’ is observational, not a survey.",
+      "suggestion": "Keep hedge; do not add a law cite."
+    }
+  ],
+  "verified": [
+    "Dense grids use 一方通行; many arterials/new/rural roads are two-way",
+    "Supplementary plates can except two-wheelers"
+  ],
+  "questionable": [],
+  "unsupported": [],
+  "needs_source": [
+    "How often cyclists are excepted"
+  ]
+}

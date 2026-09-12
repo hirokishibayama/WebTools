@@ -1,0 +1,26 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Fire code no longer leads.",
+    "Building fabric restrictions hedged as “some buildings.”",
+    "Open/closed remains custom."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Some buildings simply do not allow extra fabric",
+      "problem": "Plausible operations hedge, still unsourced as a rule type.",
+      "suggestion": "Keep “some.”"
+    }
+  ],
+  "verified": [
+    "Noren as split shop curtain; open/closed custom; sentō use; many places have none."
+  ],
+  "questionable": [
+    "How often mall leases formally ban hanging fabric (hedged with some)."
+  ],
+  "unsupported": [],
+  "needs_source": []
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "SIZE/land/footprint thesis cleanly separated from sister layout/habit piece after FAQ rename.",
+    "Storage-as-skill and location trade still give Everyday Japan value beyond Wikipedia housing summaries.",
+    "Habit cousins stay linked, not re-explained."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Balcony scenario",
+      "problem": "Still overlaps laundry article lightly.",
+      "suggestion": "Keep m²-pressure angle only; already offloads etiquette."
+    }
+  ]
+}

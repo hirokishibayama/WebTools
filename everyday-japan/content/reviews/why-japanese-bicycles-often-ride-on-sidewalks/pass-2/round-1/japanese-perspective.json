@@ -1,0 +1,19 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Pedestrians and riders both describing the same 200 meters as frightening is the local argument, not ‘we love sharing.’",
+    "‘The third lane was never built’ is how people talk when they are not performing for tourists.",
+    "Station hinterlands, delivery at night, and shotengai walk-your-bike rules feel like neighborhood knowledge.",
+    "No invented Japanese first-person diary."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "A grandparent on a mamachari",
+      "problem": "Age exception is real; ‘grandparent’ slightly typecasts who uses a heavy shopping bike.",
+      "suggestion": "Keep mamachari and child seats; age can stay in the law cluster without the family-role snapshot."
+    }
+  ]
+}

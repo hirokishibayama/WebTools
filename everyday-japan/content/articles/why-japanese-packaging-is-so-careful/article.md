@@ -62,7 +62,7 @@ In daily shopping, packaging also answers practical concerns. Fresh **onigiri** 
 
 Department stores and high-end food halls compete partly on presentation. A pastry shop that hands over a dented box loses trust even if the pastry inside is perfect. Staff training often includes how to fold bags, orient logos outward, and add a cold pack or ice pack without crumpling the exterior.
 
-At the same time, many Japanese consumers are aware of packaging volume. Reusable bags became more common after checkout bag fees were introduced in 2020. Some brands now highlight reduced plastic or recyclable materials. Packaging is valued, but it is not uncritically celebrated. The tension between presentation and waste is part of everyday conversation, not a secret visitors must ignore.
+At the same time, many Japanese consumers are aware of packaging volume. Reusable bags became more common after checkout bag fees were introduced in 2020. Some brands now highlight reduced plastic or recyclable materials. Packaging is valued, but it is not uncritically celebrated. The tension between presentation and waste is part of everyday conversation, not a secret visitors must ignore. The dedicated volume question — trays, layers, and plastic — is [why there is so much plastic packaging in Japan](/why-there-is-so-much-plastic-packaging-in-japan).
 
 From inside the culture, careful packaging reads as **competence and respect** — for the product, for the buyer, and for whoever may ultimately receive it. When it feels excessive, people say so, and some shops adjust.
 

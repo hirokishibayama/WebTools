@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "No sacred-phone myth; no law; no “all Japanese people.”",
+    "Video calls, English calls, trains, and casual retail are named as skip cases.",
+    "Keigo-plus-body is compared to smiling into voicemail, not mystified."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Keigo “often” produces reduced height on a call",
+      "problem": "True for many service scripts; over-reads private keigo on a sofa.",
+      "suggestion": "The exceptions section already does the work—keep it adjacent in the keigo bullet."
+    }
+  ]
+}

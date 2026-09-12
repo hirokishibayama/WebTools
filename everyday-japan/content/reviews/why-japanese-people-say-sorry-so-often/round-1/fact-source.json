@@ -1,0 +1,42 @@
+{
+  "reviewer": "fact-source",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "No invented percentages; BBC/blog survey figures correctly avoided",
+    "Meiwaku and the apology register ladder match ordinary Japanese usage",
+    "Legal-fault claims are hedged as everyday meaning, not procedure",
+    "Wagatsuma and Rosett (1986) and Maddux et al. (2011) are real papers; the in-text gloss is compressed but not a fabrication"
+  ],
+  "verified": [
+    "Meiwaku (迷惑) means inconvenience, nuisance, or trouble caused to others; meiwaku o kakeru = to impose",
+    "Everyday apology forms sit on a register ladder: warui / gomen / gomennasai; sumimasen; mōshiwake arimasen / gozaimasen",
+    "Gomennasai is widely treated in Japanese business-manner teaching as too familiar for clients",
+    "Omatase itashimashita (お待たせいたしました) is a standard wait phrase in shops and hotels",
+    "Maddux, Kim, Okumura, and Brett (2011), International Negotiation: Japanese participants more likely to treat apology as remorse/relationship repair and less as assignment of personal blame than U.S. participants",
+    "Wagatsuma and Rosett (1986), Law & Society Review: comparative legal-culture essay on apology in Japan and the United States"
+  ],
+  "questionable": [
+    "“In many English-speaking settings, sorry still carries a whiff of blame” — true of some hearings of sorry, false as a blanket contrast with Japanese (English also uses cheap friction-sorry)",
+    "In-text summary that the papers “describe Japanese apologies as often doing relationship repair rather than assigning personal blame” — fair as background, but Maddux is a negotiation/trust-repair study, not an ethnography of hotel desks"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "“Business-manner guides warn that gomennasai is too familiar for clients” — standard and plausible, but unnamed",
+    "Academic papers are named in the body with no sources section (the published sumimasen sister article does list sources)"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Meiwaku and the Register Ladder — Wagatsuma / Maddux sentence",
+      "problem": "Named comparative work is real and hedged, but a visitor essay cites 1986/2011 papers without a way to follow them, and the gloss can be read as a field guide to daily talk rather than negotiation/legal-culture background.",
+      "suggestion": "Keep one background sentence. Stress “meaning background, not a visitor legal handbook” (already present) and do not let the citation do the work of the lived ladder. Optional: match the sister article with a short sources list from research.md—do not add new claims."
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku and the Register Ladder — “Business-manner guides warn…”",
+      "problem": "The claim is ordinary Japanese workplace teaching, presented as fact without naming a guide.",
+      "suggestion": "Hedge as common business-manner teaching rather than an unnamed corpus of guides, or leave as is if the sentence stays qualitative."
+    }
+  ]
+}

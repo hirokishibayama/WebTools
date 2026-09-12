@@ -1,0 +1,52 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Apology-like phrases are common in Japanese service, transit, and office talk.",
+      "status": "supported",
+      "note": "Lived practice; frequency varies by setting. Not a census."
+    },
+    {
+      "claim": "Japanese has a register ladder: warui / gomen / gomennasai; sumimasen; mōshiwake arimasen / gozaimasen.",
+      "status": "supported",
+      "note": "Standard Japanese usage; business-manner guides treat gomennasai as too familiar for clients."
+    },
+    {
+      "claim": "Meiwaku means inconvenience, nuisance, or trouble caused to others.",
+      "status": "supported",
+      "note": "Ordinary dictionary sense; meiwaku o kakeru = to impose."
+    },
+    {
+      "claim": "Hotel and shop staff speaking English with visitors often use “sorry” as a catch-all softener.",
+      "status": "supported",
+      "note": "Hospitality observation; not a chain-specific statistic."
+    },
+    {
+      "claim": "Everyday apology often marks friction and imposition rather than courtroom guilt.",
+      "status": "interpretation-flagged",
+      "note": "Presented as interpretation. Maddux et al. (2011) and Wagatsuma & Rosett (1986) used as meaning background, not visitor legal advice."
+    },
+    {
+      "claim": "People do not apologize in every friction (friends’ warui, clear boundaries, serious harm needing more than a word).",
+      "status": "supported",
+      "note": "Lived practice; variation by person and setting."
+    },
+    {
+      "claim": "Japanese people are uniquely humble or constantly guilty.",
+      "status": "false-stereotype",
+      "note": "Article rejects national-soul framing."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note generational, situational, and relationship variation",
+    "Do not cite BBC 10%/90% or blog surveys as statistics",
+    "Do not treat this slug as a rewrite of the sumimasen dictionary article"
+  ],
+  "notes": [
+    "No unsourced exact percentages",
+    "Legal implications of apology remain hedged",
+    "Web verification 2026-08-17: Kita & Ide 2007 (Journal of Pragmatics) and Maynard aizuchi literature support directional backchannel frequency without treating sample ratios as a census; Japanese business-manner sources (会釈約15° / 敬礼約30° / 最敬礼約45°) confirm training categories, not law; Plaza Homes / Japanese business etiquette guides confirm some Japanese people offer a handshake to foreigners; Ide 1998 and Maddux et al. 2011 support apology-as-relationship/remorse rather than always blame. Human review approved for publish."
+  ],
+  "status": "published"
+}

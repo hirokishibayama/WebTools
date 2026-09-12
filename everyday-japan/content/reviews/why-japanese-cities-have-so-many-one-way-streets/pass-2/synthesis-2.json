@@ -1,0 +1,33 @@
+{
+  "round": 2,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0 after walking-side revision to everyday left.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 1,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 91,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 88,
+    "originality": 87
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "FAQ heading / density metaphor",
+      "problem": "Heading still says ‘against the traffic’; thin-wall rhyme remains.",
+      "suggestion": "Optional later. Do not reintroduce must-walk-right.",
+      "sources": [
+        "reader-experience",
+        "english-naturalness"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Everyday walking remains LEFT. Do not ‘correct’ to right as daily practice."
+  ]
+}

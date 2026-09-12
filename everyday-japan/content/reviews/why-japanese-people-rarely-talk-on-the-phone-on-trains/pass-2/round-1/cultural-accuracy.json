@@ -1,0 +1,19 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Not shy, not banned; voices of school groups and night crowds are admitted.",
+    "Priority-seat phone-off as older medical-device wording vs current stickers is the right historical hedge.",
+    "Women-only cars correctly separated from phone etiquette.",
+    "Shinkansen vestibule/phone corner treated as a wrinkle, not a free-for-all."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Unlikely to be arrested’",
+      "problem": "True as a ceiling, but slightly theatrical for a manners article and can sound like Japan-as-police-state contrast.",
+      "suggestion": "Keep ‘not typically a law’ and staff can ask you to stop; drop arrest unless discussing a real offense."
+    }
+  ]
+}

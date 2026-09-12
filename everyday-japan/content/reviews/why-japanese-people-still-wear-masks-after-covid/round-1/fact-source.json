@@ -1,0 +1,34 @@
+{
+  "reviewer": "fact-source",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "MHLW personal-choice from 13 March 2023 and Category 5 on 8 May 2023 are correctly dated and hedged.",
+    "Refuses invented national mask percentages.",
+    "Scopes soft recommendations to medical/nursing and crowded transit around the policy change."
+  ],
+  "verified": [
+    "Everyday mask use left largely to individual judgment from 13 March 2023; do not force wear or removal.",
+    "COVID-19 reclassified as Category 5 on 8 May 2023; same broad class as seasonal influenza.",
+    "Facilities may set premises rules; soft situational recommendations for medical settings and crowded transit around the change."
+  ],
+  "questionable": [],
+  "unsupported": [
+    "Any precise national percentage of people who still wear masks (article correctly declines)."
+  ],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Guidance Softened — soft recommendations",
+      "problem": "Readers may hear ‘still points to’ as current 2026 standing order rather than materials around the 2023 change.",
+      "suggestion": "Keep past-tense scoping (‘around the change’) explicit once near the recommendation list."
+    },
+    {
+      "severity": "minor",
+      "location": "Visible drop outdoors / more mixed on trains",
+      "problem": "Qualitative observation only — already hedged, but easy for a later edit to harden into fake stats.",
+      "suggestion": "Keep observation language; never add a survey figure without a named source."
+    }
+  ]
+}

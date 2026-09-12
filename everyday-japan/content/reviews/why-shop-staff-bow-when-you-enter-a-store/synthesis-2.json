@@ -1,0 +1,41 @@
+{
+  "round": 2,
+  "revision_required": false,
+  "trigger": "none — critical 0, major 0",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 5,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 90,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 88,
+    "originality": 88
+  },
+  "priority_note": "Cultural accuracy and Japanese perspective remain strong; Round 1 majors cleared. Remaining minors are polish only. Overall score supports PASS. Article status stays review; do not publish in this pass.",
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Early sister-link density",
+      "problem": "Three links in one welcome paragraph still a bit dense.",
+      "suggestion": "Optional thin later.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Manager / training-clip hedges",
+      "problem": "Observational typicality, already hedged.",
+      "suggestion": "No fake manual citation.",
+      "sources": ["fact-source", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Funeral comparison in deep-bow tip; casualization echo",
+      "problem": "Slight drama / sister echo.",
+      "suggestion": "Optional polish only; do not expand casualization.",
+      "sources": ["english-naturalness", "editorial-originality"]
+    }
+  ]
+}

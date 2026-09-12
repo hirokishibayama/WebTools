@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "overall_score": 87,
+  "overall_score": 86,
   "critical_issues": [],
   "major_issues": [
     {
@@ -26,16 +26,17 @@
   ],
   "revision_rounds": 0,
   "skill_scores": {
-    "reader": 88,
-    "japanese_perspective": 90,
-    "cultural_accuracy": 86,
+    "reader": 87,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 85,
     "fact_source": 82,
-    "seo": 91,
-    "english": 87,
-    "originality": 86
+    "seo": 90,
+    "english": 86,
+    "originality": 85
   },
-  "final_summary": "PASS without revision. Law vs manners is correctly split; empty-street waiting is hedged with night, rural, and cyclist exceptions. Top leftover issue is cameras implied as pedestrian enforcement. Ready to publish after optional hedge.",
+  "final_summary": "PASS without revision this pass. Law vs manners is correctly split; empty-street waiting is hedged with night, rural, and cyclist exceptions. Top leftover issue is cameras implied as pedestrian enforcement. Optional hedge only.",
   "slug": "why-japanese-people-wait-at-red-pedestrian-lights",
   "title": "Why Japanese People Wait at Red Pedestrian Lights",
-  "scored_at": "2026-08-15T22:00:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

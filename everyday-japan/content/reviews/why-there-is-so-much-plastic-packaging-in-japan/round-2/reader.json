@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Volume hook still strong; konbini lunch pile delivers the mid-article aha",
+    "Sister careful-packaging contrast stays short and useful",
+    "Tips stay practical without re-teaching gift wrap"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Locals section — pull a tab",
+      "problem": "One residual pull-tab beat remains in the local childhood paragraph.",
+      "suggestion": "Optional later trim; no longer carries the sister-article lesson."
+    }
+  ]
+}

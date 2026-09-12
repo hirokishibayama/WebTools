@@ -1,0 +1,31 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No fake survey percentages. Youth casualization is labeled a register trend, not a census.",
+    "Fact vs interpretation is marked on the no-law point and on uchi/soto.",
+    "Lived-practice claims (peer drop, homeroom vs classmate, genkan phrases, parents) are hedged with usually / often / ordinary / in some clubs."
+  ],
+  "verified": [
+    "There is no law requiring or forbidding friends to bow.",
+    "Ojigi / eshaku / keirei are standard manner-training labels for bow types; aizuchi and unazuki are listening, not greeting bows.",
+    "Homeroom standing-and-bow toward the teacher is common in many Japanese schools; hallway talk among classmates usually is not.",
+    "Hajimemashite, yoroshiku onegaishimasu, ojama shimasu / shimashita, shitsurei shimasu, otsukare are ordinary set phrases in the scenes named."
+  ],
+  "questionable": [
+    "A waist bow to a friend is typically read as “a request that is about to get expensive” — colorful; the grounded reading is joke, apology, or a large ask.",
+    "Locals “often” think the shop-counter sentence; that wording is editorial, not attested inner speech.",
+    "Speech and posture travel together (desu/masu brings the neck) — useful observation, not a measured rule."
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — expensive request / counter",
+      "problem": "Two punchy interiors are presented as how locals “often read” a waist bow. They are interpretation dressed as typical thought.",
+      "suggestion": "Keep the social reading (joke, apology, big ask, sudden distance). Drop “expensive” and do not quote an invented counter line as local speech."
+    }
+  ]
+}

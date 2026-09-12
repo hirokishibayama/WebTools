@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Concrete SKUs (tissues, frozen gyoza, kairo, allergy shelves).",
+    "No 'Japan is unique retail' fog.",
+    "Closing ('format doing its job') is dry enough."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "The fluorescent aisles are not a wellness temple",
+      "problem": "Slightly writerly jab; harmless.",
+      "suggestion": "Warehouse-with-a-medicines-corner already says it."
+    }
+  ]
+}

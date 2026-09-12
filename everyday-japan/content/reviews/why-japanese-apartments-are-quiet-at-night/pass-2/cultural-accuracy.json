@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Explicitly refuses nationwide curfew",
+    "Apaato vs mansion, detached/rural/new towers caveated",
+    "Slippers as cleanliness habit with a noise side effect, not silence technology"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Quiet hour language",
+      "problem": "‘Quiet hour’ heading could still sound like a national institution.",
+      "suggestion": "Body already says house rules vary; leave."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese Restaurants Say “Irasshaimase” without drifting into stereotypes.",
+    "Notes how locals stop noticing the pattern after childhood exposure.",
+    "Avoids inventing a single national personality explanation."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking."
+    }
+  ]
+}

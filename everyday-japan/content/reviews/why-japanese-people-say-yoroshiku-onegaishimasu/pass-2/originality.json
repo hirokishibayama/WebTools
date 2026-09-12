@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Anti-untranslatable is the editorial stance, not a dictionary essay",
+    "Shop vs relationship jobs, and ‘only yoroshiku’ as a bad email, are the aha",
+    "Sumimasen/daijoubu/onegai split without cloning those articles"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Gift adjacency",
+      "problem": "One clause; keep.",
+      "suggestion": "Do not grow."
+    }
+  ]
+}

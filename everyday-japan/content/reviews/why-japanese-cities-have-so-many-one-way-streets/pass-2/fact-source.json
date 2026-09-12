@@ -1,0 +1,31 @@
+{
+  "reviewer": "fact-source",
+  "score": 72,
+  "status": "revise",
+  "strengths": [
+    "One-way as traffic control under road law, not a cultural greeting",
+    "Widening vs signs: land/cost/time, no invented statute number",
+    "Zone 30 and school routes treated as patches"
+  ],
+  "issues": [
+    {
+      "severity": "critical",
+      "location": "Pedestrian side as ‘usual default’",
+      "problem": "Right-hand edge stated as usual everyday default. That overstates a legal idea and understates observed left-side walking.",
+      "suggestion": "Hedge practice as left-with-flow; do not add a Road Traffic Act exam or invent article numbers."
+    }
+  ],
+  "verified": [
+    "Dense inner grids use 一方通行 heavily; arterials and many new/rural roads are two-way",
+    "One-way signs can except two-wheelers via supplementary plates"
+  ],
+  "questionable": [
+    "Pedestrians ‘usually’ keep to the right-hand edge in daily life"
+  ],
+  "unsupported": [
+    "Right-hand edge as the usual visitor default on living streets"
+  ],
+  "needs_source": [
+    "Share of one-ways that except bicycles"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title and intro match the search: why the body rides with arigatō, not a general ojigi history.",
+    "Short answer plus FAQ cover the real follow-ups: same as hello? same as sorry? how deep? do staff always? should visitors copy? why a piece of paper? texting?",
+    "Keywords (arigatō, ojigi, eshaku, keirei, thank-you bow) sit in explanations, not stuffed lists.",
+    "Sibling links do remainder work: handshake for greeting default, sorry for repair, gifts/packaging for the handoff, sumimasen for verbal overlap, yoroshiku as a different closer. Off-intent history is explicitly deferred.",
+    "Meta description states the jobs split and the visitor takeaway (small nod for a receipt)."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 “Why the Phrase Comes With a Hinge”",
+      "problem": "Magazine heading; nobody searches “hinge.” Intent is carried by the title and FAQ, so this is not a ranking problem.",
+      "suggestion": "Optional clearer H2 (“Why Arigatō Comes With a Bow”) if the heading is ever rewritten; do not keyword-stuff the current prose."
+    }
+  ]
+}

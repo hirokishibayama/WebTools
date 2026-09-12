@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "‘Your sleeves are a bad backup plan’ and ‘sour commuting handkerchief’ are spoken English.",
+    "Avoids ‘this unique aspect of Japanese culture.’",
+    "Closing is instructional, not mystical."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Honesty about that is better than a brochure about purity’",
+      "problem": "Slightly editorial-self-aware.",
+      "suggestion": "Optional flatten; the mixing-jobs admission already works."
+    }
+  ]
+}

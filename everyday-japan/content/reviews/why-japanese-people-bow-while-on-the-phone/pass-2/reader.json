@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "The puzzle is clear: a bow the caller cannot see.",
+    "Shop vs friend split prevents a mid-article “always” story.",
+    "Visitor tips correctly say do not perform a ritual into the handset."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Training-video and standing-up tips stacked late",
+      "problem": "A reader already convinced may skim the last workplace notes.",
+      "suggestion": "Keep standing-up as one bullet; it is useful, not a second thesis."
+    }
+  ]
+}

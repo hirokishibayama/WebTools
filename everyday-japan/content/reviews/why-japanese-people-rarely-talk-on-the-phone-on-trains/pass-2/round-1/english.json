@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "‘Shared metal box into someone else’s room’ and ‘rips the shield’ are concrete, not AI stock.",
+    "Avoids ‘For visitors, this can be surprising’ as a thesis sentence.",
+    "Closing ‘shared corridor that happens to move’ is magazine-clear."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘The distinction is unfair if you are late for a hospital callback’",
+      "problem": "Slightly essayistic; still human.",
+      "suggestion": "Optional tighten; not a rewrite."
+    }
+  ]
+}

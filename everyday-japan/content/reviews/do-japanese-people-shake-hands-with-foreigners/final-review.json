@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "overall_score": 86,
+  "critical_issues": [],
+  "major_issues": [
+    {
+      "severity": "major",
+      "location": "Why a Handshake Appears — ‘The guest is classified as international’",
+      "problem": "Triggers listed as language, passport, overseas check-in. The Japanese-side switch is often a face-first 外国人 guess, which also explains returnee and fluent-resident mismatches already in the piece.",
+      "suggestion": "Name appearance as a common imperfect trigger. Keep hedges. No survey rates.",
+      "sources": ["japanese-perspective", "cultural-accuracy"]
+    }
+  ],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Tips/close and ‘most international person in the room’",
+      "problem": "Lead-following moral overlaps ‘Handshakes Happen Too’ in the default-greeting article.",
+      "suggestion": "Keep a short match list; do not clone the companion sentence or grow ojigi history.",
+      "sources": ["editorial-originality", "reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Introduction and refrain of follow-the-lead",
+      "problem": "Intro dumps the whole thesis; the same three rules recur through FAQ and close.",
+      "suggestion": "Thin the intro; let hotel/izakaya/homestay scenes carry new information.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Hotel manuals; counted check-ins",
+      "problem": "Document class and ‘hundreds of guests’ are anecdotal.",
+      "suggestion": "Hedge to training and may/sometimes.",
+      "sources": ["fact-source", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "kūki o yomu childhood glue; ‘ojigi file’",
+      "problem": "Handshake classroom is English class and guest work, not assembly posture. File metaphor is editorial.",
+      "suggestion": "Separate classrooms; prefer guest setting in plain English.",
+      "sources": ["japanese-perspective", "english-naturalness"]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 86,
+    "japanese_perspective": 82,
+    "cultural_accuracy": 85,
+    "fact_source": 87,
+    "seo": 91,
+    "english": 87,
+    "originality": 86
+  },
+  "final_summary": "PASS without a revision round. The piece stays the Japanese-side SWITCH for foreigners — who initiates, why the hybrid fires, how hotel/conference/izakaya/school differ — not a rewrite of why-japanese-people-bow-instead-of-shaking-hands. COVID stays a hedge, not a statistic. Remaining major: appearance as a common 外国人 trigger is underplayed next to language and passport.",
+  "slug": "do-japanese-people-shake-hands-with-foreigners",
+  "title": "Do Japanese People Shake Hands With Foreigners?",
+  "scored_at": "2026-08-17T23:30:00+09:00",
+  "article_status": "review",
+  "publish": false
+}

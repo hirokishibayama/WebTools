@@ -1,0 +1,17 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Job-split vs konbini/supermarket, flyer timing, and the independent pharmacy counterweight.",
+    "Does not clone the konbini-services article; this is price-and-assortment, not bills-and-parcels."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Overall angle",
+      "problem": "Drugstore-as-mini-mart is a common Japan blog observation; the flyer economy, registered-seller corner, and suburban-parking vs station-tax-free footprints are the local add.",
+      "suggestion": "Those three beats are the reason to keep the piece; do not thicken cosmetics souvenir lore."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "reviewer": "reader-experience",
+  "score": 78,
+  "status": "revise",
+  "strengths": [
+    "Geometry-plus-signs thesis is clear; taxi looping is the aha",
+    "Well split from the no-sidewalk sister article",
+    "Tips about signs vs GPS and delivery stops are useful"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "FAQ / visitor tips",
+      "problem": "Visitor guidance treated right-hand edge as the usual default on roads without sidewalks.",
+      "suggestion": "Tell readers what they will actually see: people walking left with cars; use the clearer edge."
+    },
+    {
+      "severity": "minor",
+      "location": "FAQ heading",
+      "problem": "‘Can I walk against the traffic?’ is the question visitors ask; the old answer pointed them the wrong everyday way.",
+      "suggestion": "Answer with daily left, not a statute exam."
+    }
+  ]
+}

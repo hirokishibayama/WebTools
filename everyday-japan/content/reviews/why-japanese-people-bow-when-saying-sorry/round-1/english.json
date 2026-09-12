@@ -1,0 +1,30 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Opening is spoken magazine, not brochure: “Same family of movement. Three different jobs.”",
+    "Concrete lines a native editor would keep: “You take up a little less height for a second.” “It buys a blockage and a scene.” “That clip is not a tutorial for a suitcase collision.” “not confusing the evening news with the station stairs.”",
+    "Avoids stock AI: no “Japan is a country where,” “this unique aspect,” “at first glance,” “it may seem strange, but.”"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Cluster template phrases",
+      "problem": "“Honesty requires the other footage” and “If you only watch X… you will think the story is fake” are identical to the thank-you and phone siblings. Reads like one editor’s stamp, not a fault of grammar.",
+      "suggestion": "Keep the contrast (shop floor vs sofa). Vary the sentence so this piece does not sound copy-pasted from the thank-you bow."
+    },
+    {
+      "severity": "minor",
+      "location": "Volume knob (What Visitors Are Seeing) then landing gear (How the Body Completes)",
+      "problem": "Two metaphors for the same function in consecutive sections. Both work; together they feel busy.",
+      "suggestion": "Keep volume (size of the moment). Cut landing gear, or keep landing gear and drop the knob."
+    },
+    {
+      "severity": "minor",
+      "location": "Closing H2 “A Visible Marker, Not a Repair Spell”",
+      "problem": "“Repair spell” is slightly clever-AI. The section’s own last sentence is plainer and stronger.",
+      "suggestion": "A plainer close title: visible marker, not the repair. Leave magic out of the H2."
+    }
+  ]
+}

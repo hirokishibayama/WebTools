@@ -1,0 +1,51 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Everyday ojigi remains visible in shops, stations, hotels, schools, and many offices.",
+      "status": "supported",
+      "note": "Institutional training and public-facing roles; not universal in all rooms."
+    },
+    {
+      "claim": "Private youth and friend groups often skip a waist bow.",
+      "status": "supported",
+      "note": "Register/role variation; not a census statistic."
+    },
+    {
+      "claim": "For many people at work, a small bow is as ordinary as saying thank you; at home it is not a constant performance.",
+      "status": "supported",
+      "note": "Generalized local experience; no invented memoir."
+    },
+    {
+      "claim": "Casual brand voice, remote work, and video calls change how the habit looks.",
+      "status": "supported",
+      "note": "Observed workplace/retail change; hedged."
+    },
+    {
+      "claim": "A known national percentage of Japanese people bow every day.",
+      "status": "unsupported",
+      "note": "Article correctly refuses to invent a survey figure."
+    },
+    {
+      "claim": "COVID destroyed bowing.",
+      "status": "unsupported",
+      "note": "Article rejects abolition; notes distancing and handshake interruption only."
+    },
+    {
+      "claim": "All Japanese people bow every day in every setting.",
+      "status": "false-stereotype",
+      "note": "Article maps where the bow thins out."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note regional, generational, industry, and situational variation",
+    "Do not invent survey percentages of daily bowers"
+  ],
+  "notes": [
+    "No unsourced exact percentages",
+    "Cluster remainder: still/who/where now — not a retell of ojigi history, friends, or phone-bow",
+    "Web verification 2026-08-17: Kita & Ide 2007 (Journal of Pragmatics) and Maynard aizuchi literature support directional backchannel frequency without treating sample ratios as a census; Japanese business-manner sources (会釈約15° / 敬礼約30° / 最敬礼約45°) confirm training categories, not law; Plaza Homes / Japanese business etiquette guides confirm some Japanese people offer a handshake to foreigners; Ide 1998 and Maddux et al. 2011 support apology-as-relationship/remorse rather than always blame. Human review approved for publish."
+  ],
+  "status": "published"
+}

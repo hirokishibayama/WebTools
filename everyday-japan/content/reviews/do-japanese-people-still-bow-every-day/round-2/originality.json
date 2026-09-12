@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Handshake-scale recap is gone. Persistence is job density in the 2020s, which is this URL’s job.",
+    "Sampling error, occupational-not-identity, industry-over-age, video-call optional audience remain the piece’s own meat.",
+    "Friends / phone-bow / origin / handshake-with-foreigners stay pointers. Published set in articles/ still has no duplicate “still every day?” headline."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "School vs home vs friends paragraphs",
+      "problem": "Still a short recap of rooms the friends article owns. Needed to answer “every day”; no longer grown into a second peer-drop essay.",
+      "suggestion": "Keep the friends link. Do not expand."
+    }
+  ]
+}

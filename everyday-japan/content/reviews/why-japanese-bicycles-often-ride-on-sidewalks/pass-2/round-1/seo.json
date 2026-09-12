@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Query is sidewalk cycling in Japan; intro and short answer hit legality vs what you see.",
+    "H2s map to law, street design, bells/speed, scenarios, tips, FAQ.",
+    "Related questions (priority, children, rentals, unmarked sidewalk) are in FAQ.",
+    "No-sidewalks sibling is on-intent, not a dump."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Helmets paragraph",
+      "problem": "Slight off-intent legal aside for a sidewalk-searcher.",
+      "suggestion": "Optional shorten."
+    }
+  ]
+}

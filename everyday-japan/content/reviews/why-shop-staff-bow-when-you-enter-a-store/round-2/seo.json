@@ -1,0 +1,11 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Search intent answered in title, short answer, scenes, tips, FAQ.",
+    "Off-intent history / persistence / protocol still routed to sisters without stuffing.",
+    "irasshaimase and bow-back queries covered naturally."
+  ],
+  "issues": []
+}

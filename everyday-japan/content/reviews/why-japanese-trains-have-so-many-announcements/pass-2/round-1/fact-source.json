@@ -1,0 +1,29 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Urban layered recordings vs thinner rural/live speech is labeled fact.",
+    "Door melodies as wayfinding/branding is a known JR/private-railway practice.",
+    "COVID extra layers (masks, ventilation) as easy-to-append audio is historically fair."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "FAQ: required by law in this volume?",
+      "problem": "Correctly says company practice, but 'safety and service rules' stays vague.",
+      "suggestion": "Do not invent a statute number; the hedge is right."
+    }
+  ],
+  "verified": [
+    "Major urban operators use layered recorded announcements and door chimes",
+    "English coverage varies widely by line",
+    "Women-only car hours/cars are announced on some urban services",
+    "Through-running can change operator voice and melody set"
+  ],
+  "questionable": [],
+  "unsupported": [],
+  "needs_source": [
+    "Any claim that a specific volume or bilingual stack is legally mandated"
+  ]
+}

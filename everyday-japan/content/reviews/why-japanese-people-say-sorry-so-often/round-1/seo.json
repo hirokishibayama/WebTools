@@ -1,0 +1,25 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Title and intro match the real query “why do Japanese people say sorry so often”",
+    "Remainder vs. the sumimasen dictionary is declared in the opening, which is the right cannibalization defense",
+    "H2s are natural (guilt ear, grease, meiwaku/ladder, when they don’t, scenes, tips, FAQ)",
+    "FAQ covers gomen vs sumimasen vs mōshiwake, legal fault, hotel English sorry, visitor frequency, and non-apology"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Whole article vs. why-japanese-people-say-sumimasen-so-often",
+      "problem": "Search overlap is real: many “sorry in Japan” queries will also hit the published sumimasen piece. Early sections still answer “it’s not really guilt / just say sumimasen” the way the sister already does, which weakens this slug’s distinct SERP remainder.",
+      "suggestion": "Keep the explicit pointer. Make meiwaku, the ladder, hotel English sorry, and non-apology the first unique payload after the hook so this URL is not a second sumimasen explainer."
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku section — link to greeting bows versus handshakes",
+      "problem": "Off-intent: a sorry-ecology searcher does not need the handshake article in the verbal-register section.",
+      "suggestion": "Keep the bow-when-sorry body remainder. Drop the handshake cross-link from this paragraph."
+    }
+  ]
+}

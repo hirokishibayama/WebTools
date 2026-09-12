@@ -1,0 +1,66 @@
+{
+  "round": 1,
+  "slug": "do-japanese-people-bow-to-their-friends",
+  "title": "Do Japanese People Bow to Their Friends?",
+  "overall_score": 83,
+  "skill_scores": {
+    "reader": 82,
+    "japanese_perspective": 87,
+    "cultural_accuracy": 86,
+    "fact_source": 85,
+    "seo": 91,
+    "english": 76,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Hook through closing — hinge used for bow and for genkan",
+      "problem": "Hinge means a waist bow and also the doorway between uchi and soto. Register, peer track, and calibration pile on. A visitor can lose the through-line; two metaphors collide.",
+      "suggestion": "Keep hinge for the genkan only. Call the greeting a waist bow or dip. Use service mode / friend mode in the tips.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "major",
+      "location": "Meeting the parents — scramble sorting",
+      "problem": "“Would scramble sorting the family already understands” is not grammatical.",
+      "suggestion": "“A matching deep bow to the friend in the same minute would scramble the roles the family already understands.”",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — counter / expensive request",
+      "problem": "Invented interiors (shop counter; expensive request) are presented as how locals often read a waist bow.",
+      "suggestion": "Joke, apology, or a large ask; sudden formality as “did something happen?”",
+      "sources": ["japanese-perspective", "fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Entering and leaving a home — dirt side; ryokan",
+      "problem": "Modern genkan is not a dirt floor. Over-bowing does not specifically mean “you visited a ryokan.”",
+      "suggestion": "Lower, outdoor side of the step. A deep held bow treats the apartment like a hotel.",
+      "sources": ["cultural-accuracy", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Formality Tracks the Role — they would find it comic",
+      "problem": "Overconfident that locals find a deep bow to a foreign classmate comic.",
+      "suggestion": "Hedge: many would find it slightly comic or distancing, then often downshift.",
+      "sources": ["cultural-accuracy"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 2,
+  "minor_count": 3,
+  "needs_revision": true,
+  "revision_reason": "major ≥ 2 (hinge/jargon collision; ungrammatical parents sentence)",
+  "priority_notes": [
+    "[major/reader+english] Reserve hinge for the genkan; call bows bows",
+    "[major/english] Fix scramble sorting",
+    "[minor/jp+fact] Soften counter / expensive interiors",
+    "[minor/cultural+jp] Dirt side → outdoor step; drop ryokan punchline",
+    "Remainder to keep: waist bow drops among peers; exceptions parents/genkan/real favors; nod ≠ ojigi"
+  ],
+  "existing_articles_count": 53,
+  "scored_at": "2026-08-17T23:25:00+09:00"
+}

@@ -1,0 +1,24 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Topic focus stays on Why Do Japanese Supermarkets Have So Many Prepared Foods without drifting into stereotypes.",
+    "Names Japanese terms with readable glosses.",
+    "Flags venue/region/generation variation where it matters."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity."
+    },
+    {
+      "severity": "minor",
+      "location": "Background section",
+      "problem": "One causal sentence could still be softened with “often/many.”",
+      "suggestion": "Prefer often/many over implied national uniformity."
+    }
+  ]
+}

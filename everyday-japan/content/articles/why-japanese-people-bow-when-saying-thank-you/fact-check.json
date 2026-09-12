@@ -1,0 +1,56 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Arigatō / arigatō gozaimasu is often paired with a dip of the head or a waist bow in face-to-face settings.",
+      "status": "supported",
+      "note": "Widely observed in shops, hotels, and gift handoffs; not universal."
+    },
+    {
+      "claim": "A bow with thank you is required by law.",
+      "status": "unsupported",
+      "note": "Article rejects legal framing."
+    },
+    {
+      "claim": "Greeting, gratitude, and apology bows do different social jobs.",
+      "status": "supported",
+      "note": "Standard manners distinction; apology is sister remainder, not retold here."
+    },
+    {
+      "claim": "Shop and hospitality training commonly pairs closing phrases with a bow.",
+      "status": "supported",
+      "note": "Common customer-service drill; not every shop."
+    },
+    {
+      "claim": "Eshaku (~15°) and keirei (~30°) are training categories, not street law.",
+      "status": "supported-with-care",
+      "note": "Common in manners manuals; hedged as classroom labels, not measured by every person."
+    },
+    {
+      "claim": "Children are often taught that thanks has a body (word plus a dip).",
+      "status": "supported",
+      "note": "Generalized home/school aisatsu pattern; no invented memoir."
+    },
+    {
+      "claim": "People often skip the bow when texting arigatou, among friends, or when rushed.",
+      "status": "supported",
+      "note": "Channel and register variation; not a census statistic."
+    },
+    {
+      "claim": "All Japanese people always bow with every thank you.",
+      "status": "false-stereotype",
+      "note": "Article lists exceptions."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Treat eshaku/keirei degrees as training talk, not statute",
+    "Note regional, generational, and situational variation"
+  ],
+  "notes": [
+    "Do not invent gift memoirs or wrapping mysticism",
+    "Sister slugs why-japanese-people-bow-when-saying-sorry and do-japanese-people-still-bow-every-day may still be in pipeline",
+    "Web verification 2026-08-17: Kita & Ide 2007 (Journal of Pragmatics) and Maynard aizuchi literature support directional backchannel frequency without treating sample ratios as a census; Japanese business-manner sources (会釈約15° / 敬礼約30° / 最敬礼約45°) confirm training categories, not law; Plaza Homes / Japanese business etiquette guides confirm some Japanese people offer a handshake to foreigners; Ide 1998 and Maddux et al. 2011 support apology-as-relationship/remorse rather than always blame. Human review approved for publish."
+  ],
+  "status": "published"
+}

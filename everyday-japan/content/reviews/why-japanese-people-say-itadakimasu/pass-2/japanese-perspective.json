@@ -1,0 +1,24 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Green-light for the table, not a creed, is how many households use it.",
+    "Hosted dinner: skipping gochisōsama is ruder than a foreign guest skipping itadakimasu—locals will agree.",
+    "Shokuiku / lives-in-the-meal is boxed as some classrooms, not family doctrine."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“School as a manners factory”",
+      "problem": "Slightly editorial-harsh; many teachers would say start-together and don’t-waste, not factory.",
+      "suggestion": "Keep the cafeteria-chorus history; soften the factory metaphor."
+    },
+    {
+      "severity": "minor",
+      "location": "shokuiku lives-in-the-meal",
+      "problem": "Must stay paired with “not required doctrine.”",
+      "suggestion": "Do not drop the hedge."
+    }
+  ]
+}

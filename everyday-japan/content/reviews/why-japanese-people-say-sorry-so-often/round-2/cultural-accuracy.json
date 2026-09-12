@@ -1,0 +1,19 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "English blame-sorry and cheap sorry now sit in one contrast; density, ladder, and short-wait scripts explain the puzzle",
+    "Meiwaku is not overclaimed as “only social”; moral apologies are allowed",
+    "Register ladder and service-versus-friends split still hold",
+    "Uniquely humble / national soul is rejected without claiming Japan has no pattern"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "When Japanese People Do Not Apologize — drunk stranger / yamete kudasai",
+      "problem": "Plausible but cinematic. Many people freeze, say a sharp sumimasen, or use chotto. The ecology point (boundaries without a soft apology) is right; the footage is a bit movie-like.",
+      "suggestion": "Keep as one possible reaction, or pair with a flatter refusal (shop rule, someone else’s job) which the same section already has."
+    }
+  ]
+}

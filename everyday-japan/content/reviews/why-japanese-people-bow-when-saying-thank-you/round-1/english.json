@@ -1,0 +1,31 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No stock AI travel lines (“Japan is a country where…,” “this unique aspect,” “it may seem strange, but…”).",
+    "Concrete nouns do the work: receipt, onigiri, kettle, soy sauce, plastic bag, empty space. “Protractor Japan” and “ranking of your onigiri” sound like an editor, not a brochure.",
+    "Short paragraphs, spoken rhythm, calm magazine tone. Matches the cluster voice without “Japan is amazing.”",
+    "Japanese terms are introduced once with a gloss and then used."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Throughout — “hinge” / “phrase plus hinge”",
+      "problem": "The metaphor is distinctive, then becomes a tic. By tips and FAQ the reader has been told “phrase plus hinge” enough times that it starts to sound like a product name.",
+      "suggestion": "Keep hinge in the hook and one later callback. Elsewhere say bow, dip, or close."
+    },
+    {
+      "severity": "minor",
+      "location": "Why the Phrase Comes With a Hinge — “In service Japan”",
+      "problem": "Slightly coined, as if it were a proper region. Native editorial would say Japanese service work or the shop floor.",
+      "suggestion": "Replace with “in Japanese shops” or “on the shop floor.”"
+    },
+    {
+      "severity": "minor",
+      "location": "Fact vs interpretation labels; “Honesty requires the other footage”; “Both are real”",
+      "problem": "Pipeline labels and two cloned cadences from the apology-bow sibling. Not wrong; a bit of house boilerplate in the mouth.",
+      "suggestion": "Fold one Fact vs interpretation into a sentence. Keep one “both scenes are real,” not two. Rewrite the footage line so this article has its own turn into exceptions."
+    }
+  ]
+}

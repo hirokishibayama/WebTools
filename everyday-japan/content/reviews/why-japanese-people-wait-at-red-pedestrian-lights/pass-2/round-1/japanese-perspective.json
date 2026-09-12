@@ -1,0 +1,19 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "School-zone audience vs 1 a.m. industrial road is how locals actually split the habit.",
+    "Meiwaku is explained as low-level reluctance, not a word people recite at corners.",
+    "Drunk groups, hurried cyclists, and rural vs city mutual complaints feel lived-in.",
+    "No invented first-person memoir; group-follows-the-first-person is a real crossing pattern."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Empty Streets — school cleaning drills",
+      "problem": "Locals do not explain red lights via classroom cleaning; it is an editorial sibling wink.",
+      "suggestion": "Drop it; the parent holding a child’s hand is the local picture."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-bow-when-saying-thank-you",
+  "title": "Why Do Japanese People Bow When Saying Thank You?",
+  "revision_required": false,
+  "reason": "critical=0 and major=0 (threshold is critical>0 OR major≥2). Remainder holds: thanks has a physical size; arigatō plus bow as a trained pair; distinct from greeting and apology. Remaining items are hedges and polish.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 8,
+  "overall_score": 87,
+  "skill_scores": {
+    "reader": 86,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 86,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 86,
+    "originality": 85
+  },
+  "priority_notes": [
+    "No critical factual error. Cultural accuracy and Japanese perspective outrank SEO: the jobs split is sound; do not rewrite for the magazine H2.",
+    "Do not invent degree statutes, chain manuals, or gift-refusal rules. Keep eshaku/keirei as training talk.",
+    "Originality vs handshake and gifts is clean. Scaffold overlap with the apology-bow sibling is a cadence issue, not a remainder failure—no rewrite of the thesis."
+  ],
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "id": "thanks-thesis-repeat",
+      "location": "Short answer → hinge section → tips → FAQ → close",
+      "problem": "Three-jobs, phrase-plus-hinge, and “small nod / not a deep bow for a receipt” are restated until the last third recaps the recap.",
+      "suggestion": "State the thesis in the short answer and once under Interpretation. Let scenarios and tips enact it. Cut the third pass of the three-job bullet.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-hinge-tic",
+      "location": "Hook first use; later “phrase plus hinge”",
+      "problem": "“Hinge” arrives before the bow is named, then repeats as a nickname.",
+      "suggestion": "Attach hinge to the body once in the hook. Elsewhere say bow, dip, or close.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-farewell-overlap",
+      "location": "Thanks Is Not the Same Job as Hello or Sorry",
+      "problem": "Greeting is start-or-end; thanks is receipt. The clerk’s closing bow often does thanks and farewell at once. The split is slightly neater than the counter.",
+      "suggestion": "Keep hello and sorry distinct. Note that the receipt bow is often also the end of the encounter.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-triple-refuse",
+      "location": "Receiving a souvenir",
+      "problem": "“Unless the relationship is already that formal” keeps the three-refuse myth as a live formal rule.",
+      "suggestion": "Drop the unless-clause. No theatrical refusal; leave gift channels to the gifts article.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-youth-gesture",
+      "location": "Younger peers — “flick a hand”",
+      "problem": "Imports a wave as the teen alternative. Locals would hear a muttered ありがと or a chin dip.",
+      "suggestion": "Voice or a small nod; keep the waist fold as what private youth skip.",
+      "sources": ["japanese-perspective", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-shop-heavy",
+      "location": "Local perspective / scenarios",
+      "problem": "Shop floor and doorway parcel dominate. Non-retail adult thanks (desk handoff, held door) are thin.",
+      "suggestion": "Optional one non-retail beat. Do not invent a memoir.",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-training-typicality",
+      "location": "How Thanks Gets a Body — managers / training video",
+      "problem": "What managers correct “more often” and what the training video “usually” shows are unsourced typicality.",
+      "suggestion": "Hedge as what training often models. No named chain, no frequencies.",
+      "sources": ["fact-source"]
+    },
+    {
+      "severity": "minor",
+      "id": "thanks-sorry-scaffold",
+      "location": "Architecture vs apology-bow sibling; “Honesty requires the other footage”; if-you-only-watch (twice)",
+      "problem": "Shared house scaffold and cloned cadences. Remainder is distinct; the mouth is shared. The if-you-only-watch contrast also repeats inside this piece.",
+      "suggestion": "Keep the jobs contrast. Rewrite cloned turns; keep the footage contrast once. Do not expand into depth-and-hold or saikeirei.",
+      "sources": ["editorial-originality", "english-naturalness", "reader-experience"]
+    }
+  ]
+}

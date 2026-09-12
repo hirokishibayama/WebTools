@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title and intro match “why balcony laundry.”",
+    "FAQ covers dryers, futons, pollen, freeze, building rules, uniqueness.",
+    "Keywords (sentakumono, futon, pollen) sit in natural prose."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Repeated “postcard” wording",
+      "problem": "Same search-intent hedge reused as a motif.",
+      "suggestion": "Two uses are enough."
+    }
+  ]
+}

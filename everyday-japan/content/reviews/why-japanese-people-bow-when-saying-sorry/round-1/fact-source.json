@@ -1,0 +1,45 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No statute requiring an apology bow; no fake survey percentages; no named-chain manual treated as national law.",
+    "Angle numbers are hedged as “often described” training conventions.",
+    "Fact vs interpretation boxes separate social reading from inner morality.",
+    "Shazai kaiken and dogeza are correctly scoped as public/extreme, not travel skills."
+  ],
+  "verified": [
+    "Ojigi is the ordinary Japanese term for bowing; apology is one function among greeting, thanks, and farewell.",
+    "Eshaku / keirei / saikeirei are standard three-tier categories in many business-manner manuals, often illustrated around 15 / 30 / 45 degrees.",
+    "There is no Japanese statute that requires bowing when apologizing.",
+    "Mōshiwake arimasen / mōshiwake gozaimasen are heavier apology registers than everyday sumimasen.",
+    "Meiwaku is an ordinary word for inconvenience/imposition.",
+    "Televised executive deep bows belong to apology press conferences (shazai kaiken), not aisle bumps.",
+    "Dogeza is a kneeling, head-to-floor extreme, not a visitor skill.",
+    "People often apologize in text, among intimates, and in moving crowds with little or no bow."
+  ],
+  "questionable": [
+    "“English blogs sometimes add a seventy-degree ‘apology bow’” — a real tourism-copy trope, but unsourced as a claim about English blogs.",
+    "“Company, hotel, and some school manuals name three everyday categories” — business and hotel manuals yes; “school manuals” is looser.",
+    "A serious apology “stays down for a counted second or two” and “staff are told not to bounce up while still speaking” — typical training talk, not a census.",
+    "Managers “sometimes” correct a bow that is too deep for a tiny error — plausible workplace anecdote."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any future named textbook, hotel chain, or degree chart presented as the national standard."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Etiquette classes sort bows by job — 15 / 30 / 45; English blogs’ 70°",
+      "problem": "The numbers and the seventy-degree blog claim are presented as known facts without a source line. Substance is standard manners-manual territory and correctly hedged as not law.",
+      "suggestion": "Keep the hedges. Do not add a fake citation. If a source is ever attached, use a manners guide as training talk, not as statute."
+    },
+    {
+      "severity": "minor",
+      "location": "Hold is as informative as angle — “counted second or two”",
+      "problem": "Hold time is training typicality, not measured practice.",
+      "suggestion": "The existing “often” / “meant to be read as serious” is enough. Do not invent a stopwatch rule."
+    }
+  ]
+}

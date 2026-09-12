@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Concrete sounds (chime, transfer list longer than the previous ride, last-train as deadline).",
+    "Avoids unique-culture wonder; fatigue is allowed.",
+    "Closing ('hearing it as content vs utility') is a clean distinction."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why the Car Became a Broadcast Booth",
+      "problem": "'Several conditions made dense audio a reasonable design' is series-formula sectioning.",
+      "suggestion": "The bullets themselves are concrete; the header formula is the only stiffness."
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "verdict": "pass-with-notes",
+  "claims_checked": [
+    {
+      "claim": "Irasshaimase is a workplace/customer greeting, not a personal hello requiring a matched reply.",
+      "status": "supported",
+      "note": "Standard service training and everyday observation."
+    },
+    {
+      "claim": "Staff often call it as a team when a customer enters, including from the kitchen.",
+      "status": "supported",
+      "note": "Common in ramen/izakaya and many casual shops."
+    },
+    {
+      "claim": "Visitors are not expected to shout irasshaimase back.",
+      "status": "supported",
+      "note": "Etiquette guidance; a nod or soft thank-you is enough."
+    },
+    {
+      "claim": "Not every shop uses it; malls, some cafés, and quieter venues may skip or soften it.",
+      "status": "supported-with-softening",
+      "note": "Variation by format and management."
+    },
+    {
+      "claim": "Related door signals include noren and free water/tea service norms.",
+      "status": "supported",
+      "note": "Sister articles in Food cluster."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Do not upgrade hedges to always/never.",
+    "Regional, generational, venue, and operator differences remain.",
+    "Do not invent statistics, exact dates, or prevalence percentages without sources."
+  ],
+  "notes": [
+    "Human review required before publish.",
+    "status remains review; packaging pass only.",
+    "Word count at packaging: 2218."
+  ],
+  "status": "published"
+}

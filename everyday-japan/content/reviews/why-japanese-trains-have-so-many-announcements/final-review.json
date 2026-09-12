@@ -1,28 +1,29 @@
 {
   "status": "PASS",
-  "overall_score": 89,
+  "overall_score": 88,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
     {
       "severity": "minor",
-      "location": "How Japanese People Tune the Noise",
-      "problem": "Sleeping commuter appears twice.",
-      "suggestion": "Leave; not a second revision."
+      "location": "Tune the Noise / Visitor Fatigue",
+      "problem": "Selective-hearing lesson repeats.",
+      "suggestion": "Do not add a third pass on ignoring manners spots."
     }
   ],
-  "revision_rounds": 1,
+  "revision_rounds": 0,
   "skill_scores": {
-    "reader": 90,
+    "reader": 87,
     "japanese_perspective": 90,
-    "cultural_accuracy": 89,
-    "fact_source": 88,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
     "seo": 90,
-    "english": 88,
-    "originality": 90
+    "english": 87,
+    "originality": 88
   },
-  "final_summary": "PASS after one revision. Passenger PA is crowd-and-schedule audio, distinct from crew checks. Limited express is not sold as a quiet car. Urban bilingual density vs rural thinness remains the map.",
+  "final_summary": "PASS without revision on this independent pass. Dense audio is crowd-and-schedule technology; rural/live speech and uneven English already block the one-soundtrack myth.",
   "slug": "why-japanese-trains-have-so-many-announcements",
   "title": "Why Japanese Trains Have So Many Announcements",
-  "scored_at": "2026-08-15T23:25:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

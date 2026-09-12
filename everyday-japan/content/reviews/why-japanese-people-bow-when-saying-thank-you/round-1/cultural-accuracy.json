@@ -1,0 +1,32 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Greeting, gratitude, and apology as different jobs is the right manners distinction, and the article refuses to retell handshake history or apology-hold.",
+    "No-law, no-protractor, eshaku/keirei as classroom categories: the degree myth is handled without pretending street life uses a chart. Saikeirei is correctly kept off the receipt.",
+    "Exceptions are not a footnote: texts, friends, haste, repeat thanks, youth, walking away. That kills the “all Japanese people always bow with arigatō” stereotype.",
+    "Sumimasen-as-thanks-for-waiting is accurately separated from a confession. Yoroshiku is correctly not a thank-you. Gift wrap is infrastructure, not a paper rite.",
+    "Staff/customer asymmetry is true. Deep held bows at a register would look theatrical to locals too."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Thanks Is Not the Same Job as Hello or Sorry — greeting = start or end",
+      "problem": "A greeting bow is defined as starting or ending an interaction; a thanks bow as marking receipt. At a konbini or wrap counter the clerk’s arigatō gozaimashita bow often does both at once—thanks and farewell in one close. The three-job split is slightly cleaner than the counter.",
+      "suggestion": "Keep the jobs distinct from hello and sorry. Add a clause that the receipt bow is often also the end of the encounter, which is why one small dip closes the sale."
+    },
+    {
+      "severity": "minor",
+      "location": "Receiving a souvenir — “refuse three times”",
+      "problem": "Tells readers they need not refuse three times “unless the relationship is already that formal.” The triple-refuse is a manners-page leftover more than a live formal rule. The clause keeps the myth on the books for “formal” cases.",
+      "suggestion": "Drop the unless-clause. Say you do not need a theatrical refusal; a brief arigatō and a small dip are the close. Leave gift-channel detail to the gifts article."
+    },
+    {
+      "severity": "minor",
+      "location": "Younger peers — “flick a hand”",
+      "problem": "Slightly imports a casual Western wave as the youth alternative to a waist bow.",
+      "suggestion": "Voice or a small nod; do not invent a teen gesture."
+    }
+  ]
+}

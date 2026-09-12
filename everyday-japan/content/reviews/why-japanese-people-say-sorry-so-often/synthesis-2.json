@@ -1,0 +1,64 @@
+{
+  "overall_score": 86,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 87,
+    "fact_source": 87,
+    "seo": 90,
+    "english": 87,
+    "originality": 84
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor tips + serious-harm beat + uniquely-humble FAQ vs. sumimasen sister",
+      "problem": "Practical rhyme with the published dictionary article remains (calm sumimasen, don’t walk away on one word, not uniquely humble). The first half is no longer a rewrite.",
+      "suggestion": "Accept with existing sister pointers. Do not expand the word-tutorial.",
+      "sources": ["editorial-originality", "seo-search-intent"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro + Automatic Grease + Office 9:12 scene",
+      "problem": "Late-to-meeting formula is shown three times.",
+      "suggestion": "Keep one full staging. Optional polish.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro / Automatic Grease straw man; drunk-stranger yamete scene",
+      "problem": "“Self-hatred” / “worthless” still oversells the visitor misread. The yamete example is plausible but cinematic.",
+      "suggestion": "Softer shame-mood phrasing; boundaries can lean on the shop-rule beat already in the section.",
+      "sources": ["english-naturalness", "japanese-perspective", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Omatase gloss; Wagatsuma/Maddux in-text",
+      "problem": "“Not even filed as an apology” is lived-practice interpretation. Papers remain unnamed in a sources list.",
+      "suggestion": "Keep hedges. Optional sources list from research.md—no new facts.",
+      "sources": ["fact-source"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 4,
+  "needs_revision": false,
+  "revision_reason": "Trigger is critical > 0 OR major ≥ 2; none remain after round 1",
+  "priority_notes": [
+    "[minor/originality] Practical overlap with sumimasen sister is acceptable remainder rhyme",
+    "[minor/reader] Office delay staged three times",
+    "[minor/english+JP+cultural] Straw-man intensity; cinematic yamete",
+    "[minor/fact] Interpretive omatase gloss; no sources list"
+  ],
+  "angle_vs_companion": {
+    "companion_slug": "why-japanese-people-say-sumimasen-so-often",
+    "this_angle": "Apology ecology: register ladder, meiwaku, English “sorry” as translation bucket, when people do not apologize",
+    "companion_angle": "One-word dictionary: sumimasen as sorry / excuse me / thanks",
+    "verdict": "Complementary after revision. This slug no longer retells the dictionary’s childhood/shrug/not-guilt first half."
+  },
+  "round": 2,
+  "slug": "why-japanese-people-say-sorry-so-often",
+  "title": "Why Do Japanese People Say “Sorry” So Often?",
+  "existing_articles_count": 1,
+  "scored_at": "2026-08-17T15:00:00.000Z"
+}

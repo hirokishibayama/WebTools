@@ -1,0 +1,31 @@
+{
+  "reviewer": "reader-experience",
+  "score": 81,
+  "status": "pass",
+  "strengths": [
+    "Izakaya hook is a clear scene: stacked clauses, head ticks, hai/un. The visitor question arrives immediately.",
+    "Short answer is usable on first scroll: listening, not consent; hai is not a contract.",
+    "Visitor tips are practical (timed nods, decision questions, match the room) and give a reason to finish.",
+    "FAQ matches the questions a traveler actually types after a meeting of nods."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "H2 The Nod Is Not a Bow, and It Is Not a Vote — opening stretch",
+      "problem": "The title asks why people nod while talking. The first full section spends its acreage on ojigi, phone-bows, and friends’ head-dips — the 2026-08-17 bow cluster — before the silent-listener explanation. A reader who did not confuse nodding with greeting bows hits a sister-article detour and may drop.",
+      "suggestion": "Fence ojigi in one short paragraph. Lead the body with how a silent listener feels and how turns leave landings. Keep ‘not a vote’ as the on-intent mix-up."
+    },
+    {
+      "severity": "minor",
+      "location": "Intro, first H2, tips, FAQ, close",
+      "problem": "Receipt / vote / contract / signature is restated five times. The insight is good; the repetition feels like the article does not trust the reader.",
+      "suggestion": "State the frame once in the short answer, once in tips/FAQ. Elsewhere show scenes instead of repeating the slogan."
+    },
+    {
+      "severity": "minor",
+      "location": "Real-Life Scenes Visitors Notice",
+      "problem": "Izakaya and Monday meeting recap the hook. After two rich middle sections, the list feels like a summary slide, not new footage.",
+      "suggestion": "Keep hotel-desk and tourist-overacting beats (those are new). Compress the izakaya/meeting recaps to one line or cut them."
+    }
+  ]
+}

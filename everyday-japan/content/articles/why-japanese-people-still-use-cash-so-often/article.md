@@ -136,7 +136,7 @@ The honest timeline is accumulation: passbook culture, then IC, then QR and cred
 
 **Install a QR app only if you will use it.** PayPay and similar apps help at many chains and some taxis. They are not universal, and setup can require a Japanese phone number or a card that the app accepts. Downloading one does not mean every counter will take it.
 
-**IC cards cover transit and a lot of retail—not everything.** They are excellent at stations, many konbini, and [vending machines](/why-japanese-vending-machines-are-everywhere). They will not replace cash at every independent counter.
+**IC cards cover transit and a lot of retail—not everything.** They are excellent at stations, many konbini, and [vending machines](/why-japanese-vending-machines-are-everywhere). They will not replace cash at every independent counter. The deeper pattern is explained in [why Japanese people use IC cards everywhere](/why-japanese-people-use-ic-cards-everywhere).
 
 **Keep notes unfolded and un-torn when you can.** Some machines reject folded bills. Trays on the counter are for placing money, not for tossing coins.
 

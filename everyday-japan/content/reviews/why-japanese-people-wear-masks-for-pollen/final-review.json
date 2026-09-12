@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "overall_score": 88,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "“Fact vs interpretation” / “Interpretation, not destiny”",
+      "problem": "Meta labels break magazine flow.",
+      "suggestion": "Same caution in plain prose.",
+      "sources": ["reader-experience", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Opening — “large share of the country”",
+      "problem": "Soft prevalence tone without numbers (correctly omitted).",
+      "suggestion": "Many people / common enough to reshape spring retail and news.",
+      "sources": ["japanese-perspective", "fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Closing vs sister mask article",
+      "problem": "Anti-stereotype closer overlaps sister wording.",
+      "suggestion": "Close on pollen calendar and drugstore seasonality.",
+      "sources": ["english-naturalness", "editorial-originality"]
+    },
+    {
+      "severity": "minor",
+      "location": "kairo analogy twice",
+      "problem": "Repeated seasonal-object comparison.",
+      "suggestion": "Keep one link.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Offices and schools / March sneezing",
+      "problem": "Slightly broad.",
+      "suggestion": "often / many workplaces and schools.",
+      "sources": ["cultural-accuracy"]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 87,
+    "cultural_accuracy": 90,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 85,
+    "originality": 88
+  },
+  "final_summary": "PASS without revision. kafunshō-deep piece (forecasts, eyes, laundry, drugstore walls, hanami/rain variation) — not a clone of the brief pollen layer in why-japanese-people-wear-masks-even-when-not-sick. No fake medical %. Optional polish: drop meta Fact/Interpretation labels, soften “large share,” vary the closing. status: review; no publish.",
+  "slug": "why-japanese-people-wear-masks-for-pollen",
+  "title": "Why Do Japanese People Wear Masks for Pollen?",
+  "scored_at": "2026-08-21T17:05:00+09:00",
+  "article_status": "review",
+  "published": false
+}

@@ -1,0 +1,65 @@
+{
+  "round": 1,
+  "slug": "why-japanese-people-bow-when-saying-sorry",
+  "title": "Why Do Japanese People Bow When Saying Sorry?",
+  "overall_score": 87,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 90,
+    "fact_source": 85,
+    "seo": 90,
+    "english": 86,
+    "originality": 85
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer “visible sincerity marker” vs body/FAQ/close",
+      "problem": "Remainder word “sincerity” is slightly stronger than the article’s own thesis (depth/hold are *read* as weight; training can look textbook while tired). Anti-moral language (souls, spiritual, magic, repair spell) then restates the hedge until the mystic frame stays on stage.",
+      "suggestion": "Lead the short answer with “how heavy the moment is supposed to feel.” Bust the moral-score myth once in Fact vs interpretation and once in FAQ. Let scenarios carry it.",
+      "sources": ["cultural-accuracy", "reader-experience", "japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Chassis vs why-japanese-people-bow-when-saying-thank-you",
+      "problem": "Same cluster stamp: packed short answer, childhood unit, shop pair, other footage, “if you only watch… fake.” Remainder is distinct; sentences are not.",
+      "suggestion": "Do not reprint greeting history or arigatō. A voice pass can vary template lines without new facts.",
+      "sources": ["editorial-originality", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Eshaku / keirei / saikeirei numbers; English-blog 70°; counted hold",
+      "problem": "Standard manners-manual territory, correctly hedged as not law, but unsourced. “Some school manuals” is looser than company/hotel guides.",
+      "suggestion": "Keep hedges. Do not invent a citation or a stopwatch rule.",
+      "sources": ["fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Short-answer paragraph",
+      "problem": "Sibling links, saikeirei, and the TV-genre warning crowd the first answer.",
+      "suggestion": "Keep depth/hold vs greeting in the short answer; let saikeirei and shazai kaiken live where manuals already are.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Meiwaku paragraph; closing H2 “Repair Spell”; volume knob / landing gear",
+      "problem": "Meiwaku examples start to re-teach say-sorry-so-often. Two metaphors plus a cute close title.",
+      "suggestion": "One meiwaku sentence plus the link. Keep one metaphor. Plainer close title.",
+      "sources": ["editorial-originality", "english-naturalness"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 5,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major < 2; remainder already lands (depth/hold vs greeting; TV bows not everyday; saikeirei rare for visitors).",
+  "priority_notes": [
+    "[minor/cultural+reader] Short answer “sincerity marker” vs social reading; cut soul/spell repeats",
+    "[minor/originality+english] Thank-you-bow chassis and template lines",
+    "[minor/fact-source] Angle/70°/hold are training talk, not sourced law",
+    "Watch: do not treat shazai kaiken as daily life; do not send visitors to saikeirei"
+  ],
+  "existing_articles_count": 54,
+  "scored_at": "2026-08-17T23:30:00+09:00"
+}

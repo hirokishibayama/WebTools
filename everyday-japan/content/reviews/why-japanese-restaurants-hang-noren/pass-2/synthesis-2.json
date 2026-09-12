@@ -1,0 +1,48 @@
+{
+  "round": 2,
+  "pass": 2,
+  "slug": "why-japanese-restaurants-hang-noren",
+  "title": "Why Japanese Restaurants Hang Noren",
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 89,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 88,
+    "originality": 87
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Some buildings disallow extra fabric",
+      "problem": "Still a hedge, not a cited lease clause.",
+      "suggestion": "Keep “some.”",
+      "sources": [
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Anti-magic / house formulas",
+      "problem": "Soul-veil deflation appears more than once.",
+      "suggestion": "Optional trim; not a contradiction anymore.",
+      "sources": [
+        "reader-experience",
+        "english-naturalness"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 2,
+  "needs_revision": false,
+  "revision_reason": "After one revision, major issues cleared; remaining notes are minor hedges.",
+  "priority_notes": [
+    "Smell/fire-code majors patched.",
+    "Do not run a second revision round."
+  ],
+  "existing_articles_count": 45,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

@@ -1,0 +1,25 @@
+{
+  "reviewer": "reader-experience",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Station bump, café wrong plate, and evening-news president: three scenes, three jobs, in one beat. The question is already visible.",
+    "Hold versus angle is the aha a traveler can use on the ground—copying waist depth and popping up is the mistake they would actually make.",
+    "Visitor tips are operational: do not drop to seventy degrees in a station; match friction size; a nod is enough when staff fold over a wrong coffee.",
+    "FAQ answers the real search follow-ups (saikeirei, TV bows, always?, does the bow repair it?)."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Short-answer paragraph",
+      "problem": "Remainder, two sibling links, saikeirei, and the TV-genre warning land in one block. A first-time reader has the whole article before the first H2.",
+      "suggestion": "Keep the sincerity/depth-hold/greeting contrast in the short answer. Let saikeirei and the news-clip genre wait one section, where manuals and shazai kaiken already live."
+    },
+    {
+      "severity": "minor",
+      "location": "Short answer → Fact vs interpretation → FAQ → close",
+      "problem": "Depth-and-hold, not-moral, not-a-repair is restated until the close feels like a recap of the recap. Worth finishing, but the middle already taught it.",
+      "suggestion": "Say the thesis fully once in the short answer and once in the second Fact vs interpretation. Let scenarios and tips enact it instead of renaming it (volume knob, landing gear, repair spell)."
+    }
+  ]
+}

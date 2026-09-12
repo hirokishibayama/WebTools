@@ -1,0 +1,49 @@
+{
+  "round": 1,
+  "pass": 2,
+  "slug": "why-japanese-people-use-kairo-in-winter",
+  "title": "Why Japanese People Use Kairo in Winter",
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 86,
+    "seo": 90,
+    "english": 86,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer — “dryers of a different kind”",
+      "problem": "Laundry-dryer echo muddies kairo for a beat.",
+      "suggestion": "Say adhesive packs leave hands free.",
+      "sources": [
+        "reader-experience",
+        "english-naturalness"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Teachers forbidding sloppy packs",
+      "problem": "Anecdotal school/work rule.",
+      "suggestion": "Keep “some.”",
+      "sources": [
+        "fact-source",
+        "japanese-perspective"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 2,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major = 0.",
+  "priority_notes": [
+    "tesaki/ashisaki already correct.",
+    "Not-everyone (region, job, preference) already in the draft."
+  ],
+  "existing_articles_count": 45,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

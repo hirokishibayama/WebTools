@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title is the query. Intro answers it immediately: often yes, not always, hospitality switch, not a dropped bow.",
+    "FAQ matches related searches: rude?, who initiates?, bow and shake at once?, stopped bowing?, only a bow?, shop staff?, COVID?",
+    "Internal links send default-greeting history, response protocol, and ‘still every day?’ to sister URLs instead of swallowing those intents.",
+    "Keywords (handshake, foreigners, bow, hotel, visitors) sit in natural sentences."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 ‘The Greeting That Changes When You Appear’",
+      "problem": "Magazine heading, not searcher language. House style allows this; it does not hurt intent.",
+      "suggestion": "Leave, or add a more query-like H2 only if a later pass needs a clearer ‘when / who starts’ label. Do not keyword-stuff."
+    }
+  ]
+}

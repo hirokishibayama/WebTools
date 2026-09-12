@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Night fried-chicken-and-onigiri scene is the right visitor picture.",
+    "Microwave, chopsticks, bins, overtime, last train explain why the shelf exists.",
+    "Tips (short stay, no floor sitting, pay first, no-eat-in signs) prevent tourist-counter hogging."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Standing in the Store Is a Different Habit vs FAQ",
+      "problem": "Eat-in ≠ tabearuki is correctly the spine, so it is also repeated in intro, manners paragraph, interpretation, tips, FAQ, and close.",
+      "suggestion": "Repetition is the watch item; do not add a seventh restatement."
+    }
+  ]
+}

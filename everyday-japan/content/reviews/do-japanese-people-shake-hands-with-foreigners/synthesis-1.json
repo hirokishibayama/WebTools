@@ -1,0 +1,75 @@
+{
+  "round": 1,
+  "slug": "do-japanese-people-shake-hands-with-foreigners",
+  "title": "Do Japanese People Shake Hands With Foreigners?",
+  "overall_score": 86,
+  "skill_scores": {
+    "reader": 86,
+    "japanese_perspective": 82,
+    "cultural_accuracy": 85,
+    "fact_source": 87,
+    "seo": 91,
+    "english": 87,
+    "originality": 86
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Why a Handshake Appears — ‘The guest is classified as international’",
+      "problem": "Triggers listed as language, passport, overseas check-in. The Japanese-side switch is often a face-first 外国人 guess. The hook already looks at the face; the explanation sanitizes it. That is also why returnees and fluent residents still get a hand.",
+      "suggestion": "Name appearance as a common imperfect trigger next to language and passport. Keep the mismatches. No survey rates, no race essay.",
+      "sources": ["japanese-perspective", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor tips, close, and ‘the more international person in the room’",
+      "problem": "Match-the-lead moral and the international-person protocol line overlap the default article’s ‘Handshakes Happen Too.’ This piece’s unique payload is the switch interior and the scenes, not that takeaway.",
+      "suggestion": "Keep a short lead-following list. Do not clone the companion sentence or grow ojigi history.",
+      "sources": ["editorial-originality", "reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Intro dump; follow-the-lead restated through FAQ and close",
+      "problem": "Paragraph 3 already delivers thesis, settings, sister links, and a prohibition. The same three rules return in Japanese-side, hybrid, tips, FAQ, and close.",
+      "suggestion": "Thin the intro. Let scenes carry new information; keep one compact tips block.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "‘Hotel manuals have long presented’; illustrative ‘hundreds of guests’",
+      "problem": "School English handshake pairing is fair. Manuals as a document class, and counted check-ins, are anecdotal.",
+      "suggestion": "Hedge to English class and hotel/guest training. Keep scenes as may/sometimes.",
+      "sources": ["fact-source", "cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Japanese-side — kūki o yomu / assembly; ‘ojigi file’; ‘A visitor is a situation’",
+      "problem": "Childhood reading-the-room is not the handshake classroom (that is English class and guest work). ‘Ojigi file’ is editorial metaphor.",
+      "suggestion": "Separate the classrooms. Prefer ‘guest setting’ in plainer English.",
+      "sources": ["japanese-perspective", "english-naturalness"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 1,
+  "minor_count": 4,
+  "needs_revision": false,
+  "revision_reason": "No revision: critical is 0 and major is 1 (threshold is critical > 0 or major ≥ 2).",
+  "priority_notes": [
+    "[major/jp+cultural] Appearance as a common 外国人 trigger is underplayed — remaining note, not a round-1 rewrite",
+    "[originality] Stays the SWITCH piece vs why-japanese-people-bow-instead-of-shaking-hands; do not grow ojigi history",
+    "COVID left as hedge; no invented stats",
+    "Watch: do not reprint Handshakes Happen Too"
+  ],
+  "angle_vs_companion": {
+    "companion_slug": "why-japanese-people-bow-instead-of-shaking-hands",
+    "this_angle": "Japanese-side switch for foreigners: who initiates, hybrid overlap, setting differences, hospitality not a dropped bow",
+    "companion_angle": "Why ojigi is the domestic default; short ‘Handshakes Happen Too’ subsection",
+    "related": [
+      "what-should-you-do-when-a-japanese-person-bows-to-you (response protocol)",
+      "do-japanese-people-still-bow-every-day (persistence)"
+    ],
+    "verdict": "Complementary, not a rewrite. Unique payload is the switch, not bowing history."
+  },
+  "existing_articles_count": 54,
+  "scored_at": "2026-08-17T23:30:00+09:00"
+}

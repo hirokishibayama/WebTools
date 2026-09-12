@@ -1,0 +1,36 @@
+{
+  "round": 1,
+  "article_path": "everyday-japan/content/articles/why-there-is-so-much-plastic-packaging-in-japan/article.md",
+  "draft_synced": "everyday-japan/content/drafts/why-there-is-so-much-plastic-packaging-in-japan/draft.md",
+  "status_unchanged": "review",
+  "changes": [
+    {
+      "issue_id": "humidity-overclaim",
+      "edit": "Reframed humidity as one pressure amplified by retail dating, displays, and complaint aversion; noted other humid places package differently."
+    },
+    {
+      "issue_id": "sister-echo-onigiri-bag",
+      "edit": "Replaced pull-tab pedagogy with konbini lunch wrapper-pile volume beat; shortened bag tip without repeating fukuro phrase from sister article."
+    },
+    {
+      "issue_id": "sorting-refrain",
+      "edit": "Removed Visitor Tips 'guilt eraser' subsection; kept policy + FAQ hedges on sorting ≠ source reduction."
+    },
+    {
+      "issue_id": "closing-cadence",
+      "edit": "Shortened Closing Insight; removed 'clap or condemn' flourish."
+    },
+    {
+      "issue_id": "attitude-texture",
+      "edit": "Added hedged line on younger/urban voices and uneven loose bins by store."
+    },
+    {
+      "issue_id": "proper-sealed",
+      "edit": "Softened sealed-as-proper claim to shelf-habit, not national rule."
+    }
+  ],
+  "not_done": [
+    "No recycling rates invented",
+    "No publish; status remains review"
+  ]
+}

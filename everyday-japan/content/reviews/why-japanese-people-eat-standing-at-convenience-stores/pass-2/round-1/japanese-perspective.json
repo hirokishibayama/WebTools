@@ -1,0 +1,24 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Short visit, trash sorting, not a café, fluorescent loneliness after a shift—locals would say yes.",
+    "Students after cram school, overtime fuel, night-shift microwave: schedule overflow, not dining upright as culture.",
+    "Night staff eating in rotation is correctly not a photo op."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Getting loud turns the shelf into meiwaku",
+      "problem": "meiwaku is the one unglossed Japanese term in a piece that otherwise glosses eat-in and tabearuki.",
+      "suggestion": "Gloss as nuisance/trouble for neighbors if edited later."
+    },
+    {
+      "severity": "minor",
+      "location": "Why the Store Became a Place to Eat",
+      "problem": "Register question 'eat-in or takeout?' (tax-rate prompt) is a local ritual the article never mentions; not why people stand, but visitors meet it.",
+      "suggestion": "Optional one-line visitor note; do not claim tax caused standing."
+    }
+  ]
+}

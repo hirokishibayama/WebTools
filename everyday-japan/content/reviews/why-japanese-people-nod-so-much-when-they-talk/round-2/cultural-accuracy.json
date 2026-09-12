@@ -1,0 +1,19 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Unazuki vs ojigi is now job-based (offered bow vs mid-turn chin tick), not a false neck-vs-waist taxonomy.",
+    "Hierarchical hedge: junior nod can mean not interrupting, still not a signed plan. That was the missing business reading.",
+    "English backchannels are acknowledged; uniqueness is timing/density, not a Western paragraph cartoon.",
+    "Exceptions section still blocks the always-nodding nation."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer — ‘A waist bow at a doorway’",
+      "problem": "Many greeting bows are small (eshaku), not waist folds. The fence is clearer than round 1 but still slightly over-sizes ojigi.",
+      "suggestion": "‘A greeting bow at a doorway’ is enough. Keep unazuki as the chin tick during talk."
+    }
+  ]
+}

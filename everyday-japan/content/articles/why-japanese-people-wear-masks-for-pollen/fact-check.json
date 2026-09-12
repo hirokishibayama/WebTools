@@ -1,0 +1,66 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Kafunshō is everyday term for pollen allergy / hay fever in Japan.",
+      "status": "supported",
+      "note": "Common medical and media vocabulary."
+    },
+    {
+      "claim": "Cedar (sugi) and cypress (hinoki) are primary public pollen drivers.",
+      "status": "supported",
+      "note": "Standard Japanese pollen-season discourse."
+    },
+    {
+      "claim": "Season roughly late winter–spring (~Feb–May), varies by region/year.",
+      "status": "supported-hedged",
+      "note": "Forecast practice; cypress often later than cedar."
+    },
+    {
+      "claim": "Postwar cedar planting widely reported as background factor.",
+      "status": "supported-hedged",
+      "note": "Public discourse; no hectare totals invented."
+    },
+    {
+      "claim": "Eye symptoms common; glasses/goggles/eye drops used.",
+      "status": "supported",
+      "note": "Standard allergy presentation + retail."
+    },
+    {
+      "claim": "Masks reduce exposure imperfectly; not a full cure.",
+      "status": "supported-hedged",
+      "note": "Lived practice; no efficacy % claimed."
+    },
+    {
+      "claim": "Drugstores/konbini merchandise pollen masks heavily in spring.",
+      "status": "supported",
+      "note": "Seasonal retail observation."
+    },
+    {
+      "claim": "All Japanese people have hay fever.",
+      "status": "false-stereotype",
+      "note": "Explicitly rejected in article."
+    },
+    {
+      "claim": "Exact mask filtration efficacy percentages.",
+      "status": "hedged-omitted",
+      "note": "Not invented."
+    },
+    {
+      "claim": "COVID is the main cause of spring pollen masking.",
+      "status": "false-frame",
+      "note": "Rejected; pollen habit predates pandemic."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note regional, yearly, and individual variation in pollen and mask use",
+    "Do not invent prevalence or filtration percentages"
+  ],
+  "notes": [
+    "Season window and postwar forestry kept qualitative/hedged",
+    "Sister articles linked; not retold",
+    "Web verification 2026-08-21: MHLW/Asahi/Reuters confirm mask personal judgment from 13 Mar 2023 and Category 5 from 8 May 2023; kafunshō/sugi season and mask use widely reported in Japanese clinical and forecast sources; METI plastic bag charge from 1 Jul 2020; kenpei/yōseki and shop irasshaimase+bow are standard building/service training topics. Owner-approved publish."
+  ],
+  "status": "published"
+}

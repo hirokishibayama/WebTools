@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Opening stack (melody, next station, door side, English, manners) lets a visitor hear the problem before the why.",
+    "Rural two-car contrast prevents 'all Japanese trains nag in English.'",
+    "Tips separate ambient manners spots from delay language—actually usable onboard."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Japanese People Tune the Noise vs Melodies, English, and Visitor Fatigue",
+      "problem": "Selective hearing / furniture-until-delay is taught twice; the second pass adds COVID layers and through-running, but the filter lesson repeats.",
+      "suggestion": "Keep through-running and last-train; do not re-explain fading the soundtrack."
+    }
+  ]
+}

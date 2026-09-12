@@ -1,0 +1,31 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Spoken magazine cadence: short paragraphs, concrete verbs (stops typing, holds an angle, rummaging).",
+    "Avoids stock AI lines (‘Japan is a country where,’ ‘this unique aspect,’ ‘it may seem strange’).",
+    "Close is clean: ‘You are not being tested. You are being addressed.’",
+    "‘The bow belongs to the script the way “welcome” belongs to the doorway’ is native, not brochure."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why Matching Works — ‘You need not to blast or go silent.’",
+      "problem": "Unidiomatic. ‘Need not to’ is not how English says this. Volume knobs then ‘frequency’ also mixes the metaphor.",
+      "suggestion": "‘You do not need to hit a note. Just don’t blast, and don’t go silent.’ Or drop the second sentence; matching-as-size already landed."
+    },
+    {
+      "severity": "minor",
+      "location": "Apology scene — waiver / contractual / courtroom",
+      "problem": "Three legal metaphors in a row sound like a US insurance FAQ dropped into a wrong-dish scene.",
+      "suggestion": "One plain sentence in the body; leave the blame question to the FAQ."
+    },
+    {
+      "severity": "minor",
+      "location": "Hosts are a different engine",
+      "problem": "‘Engine’ is slightly writerly next to otherwise physical prose.",
+      "suggestion": "‘Hosts are a different case’ or ‘a different job.’"
+    }
+  ]
+}

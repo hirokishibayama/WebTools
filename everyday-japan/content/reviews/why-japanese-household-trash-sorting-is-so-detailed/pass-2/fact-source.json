@@ -1,0 +1,30 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Categories and days vary by municipality — correctly the spine",
+    "Designated bags scoped to buildings/cities that require them",
+    "Meat-tray category treated as local-diagram, not national"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Incineration as backbone",
+      "problem": "‘Large share’ of household waste burned is directionally right, unsourced.",
+      "suggestion": "Do not invent a percentage."
+    }
+  ],
+  "verified": [
+    "Collection rules are set by cities/wards/towns, not one national pickup list",
+    "PET/cans/glass often collected as resource streams with local rinse/label rules",
+    "Crow nets/cages are common in many urban neighborhoods"
+  ],
+  "questionable": [
+    "Japan burns a large share of household waste — true in outline, no figure"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "How often a mixed bag is left with a sticker vs collected anyway"
+  ]
+}

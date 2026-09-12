@@ -1,0 +1,71 @@
+{
+  "slug": "why-japanese-houses-are-so-small",
+  "title": "Why Are Japanese Houses So Small?",
+  "introduction": {
+    "slug": "why-japanese-houses-are-so-small",
+    "rewritten": false,
+    "introduction_score": 87,
+    "introduction_path": "assets/why-japanese-houses-are-so-small/introduction.json"
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-houses-are-so-small",
+    "patched": false,
+    "japanese_perspective_score": 88,
+    "perspective_path": "assets/why-japanese-houses-are-so-small/japanese-perspective.json"
+  },
+  "editorial_score": {
+    "cultural_accuracy": 87,
+    "japanese_perspective": 88,
+    "reader_engagement": 86,
+    "seo_quality": 88,
+    "overall": 87,
+    "notes": {
+      "cultural_accuracy": [
+        "Shows nuance / limits (suburbs, rural, newer stock)",
+        "Fact vs interpretation separated",
+        "m² national averages hedged; no fake census figures",
+        "Seismic claims carefully hedged",
+        "Web-backed fact check 2026-08-21 (MHLW mask dates; kafunshō; METI bag charge; building ratios; irasshaimase training)"
+      ],
+      "japanese_perspective": [
+        "Everyday local experience without invented first-person memoir",
+        "Compact rooms normalized; storage tricks; not automatic poverty"
+      ],
+      "reader_engagement": [
+        "Opening has listing-vs-lived-size hook",
+        "Visitor tips + FAQ"
+      ],
+      "seo_quality": [
+        "Title matches Search Console intent (why are japanese houses so small)",
+        "Internal links present",
+        "Unique remainder vs homes-feel-different",
+        "No keyword stuffing"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-08-21T00:00:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "approved",
+    "publish": true
+  },
+  "scored_at": "2026-08-21T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review"
+  ],
+  "word_count": 2240,
+  "status": "published",
+  "human_review": "pending",
+  "publish": false,
+  "verdict": "review"
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Forest, wet cylinder, inverted vinyl — concrete",
+    "Closer allows skipping; not a national mood"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Forest of transparent vinyl’",
+      "problem": "Slightly set-piece, but earned by the photo everyone takes.",
+      "suggestion": "Leave."
+    }
+  ]
+}

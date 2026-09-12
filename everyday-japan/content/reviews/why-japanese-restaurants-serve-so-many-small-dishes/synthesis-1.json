@@ -1,0 +1,55 @@
+{
+  "round": 1,
+  "slug": "why-japanese-restaurants-serve-so-many-small-dishes",
+  "title": "Why Do Japanese Restaurants Serve So Many Small Dishes?",
+  "overall_score": 86,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 87,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 87,
+    "english": 89,
+    "originality": 81
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips",
+      "problem": "Tip list is useful but slightly dense.",
+      "suggestion": "Lead with the two highest-stakes tips.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Closing",
+      "problem": "Final paragraph slightly restates the short answer.",
+      "suggestion": "End on one fresh concrete image.",
+      "sources": [
+        "english-naturalness"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 3,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major < 2; optional polish only",
+  "priority_notes": [
+    "Keep status=review until human editorial approval.",
+    "Do not invent statistics.",
+    "Preserve hedges and sister-article distinctions."
+  ],
+  "scored_at": "2026-09-12T00:20:00+09:00"
+}

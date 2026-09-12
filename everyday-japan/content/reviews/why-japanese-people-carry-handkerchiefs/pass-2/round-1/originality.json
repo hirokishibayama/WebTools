@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "High-tech stall vs analog sink is the ‘I didn’t know that’ pairing.",
+    "Used handkerchief as toothbrush-close intimacy is a sharper boundary than ‘Japanese people are clean.’",
+    "Airport unteaching the habit for a day vs park toilet teaching it back is a concrete comparison."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Shoes / trash-cans / school-cleaning family",
+      "problem": "Bring-your-own public space is a series motif; still true, slightly templated.",
+      "suggestion": "Keep school list and restroom gap as the engine."
+    }
+  ]
+}

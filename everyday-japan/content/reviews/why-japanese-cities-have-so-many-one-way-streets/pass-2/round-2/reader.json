@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Taxi/GPS/delivery aha intact",
+    "Walking advice now matches what visitors will see",
+    "FAQ still answers ‘can I walk against traffic’ without a statute lecture"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "FAQ heading vs answer",
+      "problem": "Heading is ‘against the traffic’; answer is keep left (with cars).",
+      "suggestion": "Optional later: ‘which side do people walk?’"
+    }
+  ]
+}

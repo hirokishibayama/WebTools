@@ -1,0 +1,19 @@
+{
+  "reviewer": "reader-experience",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Hovering-note hook is the exact awkward moment.",
+    "Counting-surface answer deflates both ‘rejected’ and ‘sacred etiquette.’",
+    "Tips (dish if present, no tip, IC card) are immediately usable.",
+    "Scenarios cover supermarket, konbini well, soba, stall, self-checkout, clinic."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor Tips — two-handed presentation",
+      "problem": "After telling readers not to perform the most Japanese version, a two-handed note can re-stage a mini ceremony.",
+      "suggestion": "Keep ‘if no tray, hand it politely’; drop the two-handed optional unless describing a formal counter."
+    }
+  ]
+}

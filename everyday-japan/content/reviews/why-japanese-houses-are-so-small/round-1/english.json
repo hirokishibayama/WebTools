@@ -1,0 +1,30 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 82,
+  "status": "pass",
+  "strengths": [
+    "Opening scene reads like a magazine feature, not a glossary.",
+    "Concrete verbs and objects (soft bags, fridge door blocking entry, folding table) beat abstract “unique culture” filler.",
+    "Most stock AI lines (“Japan is a country where…”) are absent."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Closing — “the size question Search Console keeps hearing”",
+      "problem": "Production jargon; breaks native magazine voice and talks about the CMS/analytics pipeline instead of the reader.",
+      "suggestion": "Replace with plain English: the size question visitors keep asking / the question behind the search."
+    },
+    {
+      "severity": "minor",
+      "location": "Suburban and regional detached homes — “North American McMansion standards”",
+      "problem": "Slightly snarky cultural jab; may date or distract.",
+      "suggestion": "Softer: “large suburban houses in North America” or “spacious suburban norms.”"
+    },
+    {
+      "severity": "minor",
+      "location": "Throughout — costume / performance / tiny living",
+      "problem": "Strong framing words recur; effective once, slightly rhetorical on the third pass.",
+      "suggestion": "Vary or cut one instance in tips or closing."
+    }
+  ]
+}

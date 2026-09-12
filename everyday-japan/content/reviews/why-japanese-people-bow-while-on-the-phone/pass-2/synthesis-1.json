@@ -1,0 +1,48 @@
+{
+  "round": 1,
+  "pass": 2,
+  "slug": "why-japanese-people-bow-while-on-the-phone",
+  "title": "Why Japanese People Bow While on the Phone",
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 90,
+    "fact_source": 85,
+    "seo": 90,
+    "english": 87,
+    "originality": 86
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Training video typically inclining / standing for calls",
+      "problem": "Workplace typicality is anecdotal.",
+      "suggestion": "Keep hedges (“often,” “some offices”).",
+      "sources": [
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Keigo embodied on private calls",
+      "problem": "Could over-read sofa keigo; exceptions already exist.",
+      "suggestion": "Keep skip cases next to the keigo bullet.",
+      "sources": [
+        "cultural-accuracy",
+        "japanese-perspective"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 2,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major = 0.",
+  "priority_notes": [
+    "Phone-bowing stays leftover polite posture plus shop scripts.",
+    "Childhood ojigi already separated from handset training."
+  ],
+  "existing_articles_count": 45,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

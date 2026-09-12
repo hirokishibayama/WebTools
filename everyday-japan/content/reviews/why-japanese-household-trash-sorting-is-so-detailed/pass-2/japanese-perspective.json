@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Gomi no hi as a chore with a clock; complaints that rules are too fine",
+    "Crows as torn bags, not folklore",
+    "Wrong-bag sticker as logistics, not hostility"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "School-cleaning comparison",
+      "problem": "Visible civic labor is a stretch analogy for a curb pile.",
+      "suggestion": "Optional trim; do not invent a deeper school-garbage theory."
+    }
+  ]
+}

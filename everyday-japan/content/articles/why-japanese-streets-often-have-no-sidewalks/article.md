@@ -142,6 +142,8 @@ On a shared narrow road, even a short stop—[food in hand](/why-japanese-people
 
 **Tourist luggage is wider than local school bags.** If you are rolling a suitcase on a no-sidewalk street, take the edge and stop to let cars pass rather than forcing a squeeze.
 
+Shared-road streets often also carry [overhead utility poles and wires](/why-japanese-streets-have-so-many-utility-poles) close to the walking edge — another reason the “road” feels visually crowded even when traffic is light.
+
 ---
 
 ## Japanese Streets Without Sidewalks FAQ

@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Magazine feature voice: plastic gallery, sticky film, plastic toolkit",
+    "Avoids stock AI openers and 'Japan is amazing' tone",
+    "Calm distinction between ceremony and bulk reads native"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closing Insight",
+      "problem": "Three long parallel sentences stack 'pressures / policy / gift culture' with similar cadence.",
+      "suggestion": "Shorten one sentence; keep the distinction beat."
+    },
+    {
+      "severity": "minor",
+      "location": "Closing — 'clap or condemn'",
+      "problem": "Slightly performative editorial flourish.",
+      "suggestion": "Prefer plain: neither cheerleading nor blanket blame."
+    }
+  ]
+}

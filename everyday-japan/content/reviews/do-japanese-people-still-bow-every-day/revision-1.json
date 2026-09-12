@@ -1,0 +1,43 @@
+{
+  "round": 1,
+  "slug": "do-japanese-people-still-bow-every-day",
+  "source_path": "content/articles/do-japanese-people-still-bow-every-day/article.md",
+  "synced_path": "content/drafts/do-japanese-people-still-bow-every-day/draft.md",
+  "changes": [
+    {
+      "severity": "major",
+      "location": "Ordinary as Thank You — office typicality",
+      "before": "Many office workers would be more surprised by a day with zero small bows than by a day with a dozen. Slack has no waist / skip the hinge.",
+      "after": "Client-facing or traditional office vs internal standup on workplace chat; both are ordinary workdays. Chat thread has no waist; skip the bow.",
+      "reason": "Stop treating hotel/bank Japan as the default office"
+    },
+    {
+      "severity": "major",
+      "location": "Japanese terms and insider English",
+      "before": "otsukare, meishi, irasshaimase, yoroshiku, osewa ni natte orimasu, sumimasen, Slack, hinge, Private youth — unglossed or coined",
+      "after": "House-style glosses on first use; workplace chat; waist bow; young people among friends",
+      "reason": "Page must stand alone for a Google landing"
+    },
+    {
+      "severity": "minor",
+      "location": "Hotel lobby scenario",
+      "before": "You will see this every morning of the stay.",
+      "after": "You will often see this each morning of a staffed stay.",
+      "reason": "Unstaffed mornings exist"
+    },
+    {
+      "severity": "minor",
+      "location": "Why persist — handshake-scale recap; lede slogan; statistic voice",
+      "before": "A clerk cannot shake every hand / a bow scales; persistence plus casualization; Neither is a statistic we have; Fact vs interpretation labels",
+      "after": "Those jobs are still everywhere; movement still daily, angle and rooms shifted; We do not have a number for either; labels dropped, hedges kept",
+      "reason": "Stay on 2020s remainder; magazine English"
+    }
+  ],
+  "not_changed": [
+    "No new facts or survey percentages invented",
+    "Remainder still persistence vs casualization — not dying, not frozen",
+    "Friends, phone-bow, handshake-switch, and origin history stay linked, not retold",
+    "status remains review; no publish"
+  ],
+  "revised_at": "2026-08-17T23:40:00+09:00"
+}

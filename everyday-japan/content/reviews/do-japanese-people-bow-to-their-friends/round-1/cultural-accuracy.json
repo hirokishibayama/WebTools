@@ -1,0 +1,31 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Refuses the bow-to-everyone stereotype without claiming ojigi is dying. Remainder vs still-bow-every-day is clean.",
+    "Eshaku / ojigi / aizuchi / unazuki are used as different jobs, not as one exotic bow.",
+    "Uchi/soto is flagged as a useful reading, not a mystic key. Youth casualization is a register trend, not a lost-respect generation.",
+    "Exceptions (parents, genkan, real favor, introduction, ceremony, some senpai dips) are typical, not mandatory. Club hedge is present."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Entering and leaving a home — dirt side of the step",
+      "problem": "A modern genkan’s lower floor is usually tile, not dirt. “Dirt side” flattens the boundary into a rural 土間 picture.",
+      "suggestion": "Match the shoes article: lower, outdoor side of the step."
+    },
+    {
+      "severity": "minor",
+      "location": "Formality Tracks the Role — foreign classmate",
+      "problem": "“They would find the deep bow slightly comic” is a bit sure. Some classmates just file it as foreigner-polite and downshift without finding it funny.",
+      "suggestion": "Hedge: many would find it slightly comic or distancing, then often smile and go casual — as the later café scene already shows."
+    },
+    {
+      "severity": "minor",
+      "location": "Article as a whole — regional texture",
+      "problem": "Generational and club variation is named; regional/industry texture is thin. Some mixed-age or traditional rooms still keep a small eshaku among acquaintances.",
+      "suggestion": "One clause is enough: the drop is strongest among close same-age peers, not every acquaintance in every town."
+    }
+  ]
+}

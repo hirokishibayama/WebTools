@@ -1,0 +1,30 @@
+{
+  "reviewer": "fact-source",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "No invented national umbrella law or survey percentage",
+    "Konbini/100-yen vinyl as availability cause",
+    "Weather-app 40% is illustrative"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "‘Large share of commutes still include a walk’",
+      "problem": "Directionally right for dense cities, unsourced.",
+      "suggestion": "Keep ‘many urban lives’; no figure."
+    }
+  ],
+  "verified": [
+    "Convenience stores sell cheap vinyl umbrellas",
+    "Stations/shops often provide plastic sleeves or stands",
+    "Sun parasols (日傘) are a different tool"
+  ],
+  "questionable": [
+    "40 percent rain as a typical app number — example only"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "How often abandoned vinyl is taken vs discarded"
+  ]
+}

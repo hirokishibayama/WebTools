@@ -1,0 +1,36 @@
+{
+  "reviewer": "fact-source",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "No invented national recycling rates",
+    "Bag charges (July 2020) and 2022 plastics resource-circulation act framed as edge measures, not victory",
+    "Municipal sorting variation hedged; causation mostly presented as stacked practical forces"
+  ],
+  "verified": [
+    "Nationwide plastic shopping-bag charges from July 2020",
+    "Act on Promotion of Resource Circulation for Plastics (2022) targets design/reduction for specified single-use items",
+    "Household sorting rules vary by municipality"
+  ],
+  "questionable": [
+    "Humidity as a leading structural cause of grocery plastic volume without comparative caveat"
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Generic 'packaging recycling frameworks' (true but vague; no need to invent rates)"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Humidity and freshness subsection",
+      "problem": "Presents moisture control as powerful explanatory logic for volume without noting it interacts with retail norms; easy to misread as proven climate causation.",
+      "suggestion": "Hedge: one reason film proliferates in humid seasons and long shelf hours is moisture control — alongside stacking, dating, and complaint avoidance."
+    },
+    {
+      "severity": "minor",
+      "location": "Policy that chips at edges",
+      "problem": "2022 Act year is fine; enforcement month omitted (April) — not wrong, but slightly soft.",
+      "suggestion": "Optional 'from 2022' is enough; do not add recycling percentages."
+    }
+  ]
+}

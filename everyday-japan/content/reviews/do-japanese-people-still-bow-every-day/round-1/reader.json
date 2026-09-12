@@ -1,0 +1,31 @@
+{
+  "reviewer": "reader-experience",
+  "score": 83,
+  "status": "pass",
+  "strengths": [
+    "Hotel clerk, platform dip, then a cafe with no waist: the mixed footage is visible in three beats.",
+    "Short answer actually answers “still?” — public/work yes, private often no — before the history article can steal the page.",
+    "Scenarios (cafeteria two-register lunch, beer after a client visit, ticket-machine over-bow) are easy to use in Japan.",
+    "Sampling-error close is a real aha: visitors over-sample rooms that pay for ojigi."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Body Japanese: otsukare, meishi, irasshaimase, yoroshiku, osewa ni natte orimasu; also Slack / hinge",
+      "problem": "A Google landing does not have the cluster tab open. Those words and “Slack has no waist” / “skip the hinge” read as insider copy. House style glosses Japanese on first use.",
+      "suggestion": "Gloss each term in one clause. Say workplace chat, not Slack. Say waist bow, not hinge, unless hinge is already defined."
+    },
+    {
+      "severity": "minor",
+      "location": "Short answer through close — thesis restated",
+      "problem": "Persistence plus casualization / not dying / not frozen is said in the lede, the work section, the why section, FAQ, and the close. A determined reader already has it by the scenarios.",
+      "suggestion": "Keep the lede and the close. Let the middle show rooms instead of re-arguing the slogan."
+    },
+    {
+      "severity": "minor",
+      "location": "“Fact vs interpretation” labels",
+      "problem": "Useful against fake survey percentages; twice in bold they feel like a worksheet interrupting a magazine piece.",
+      "suggestion": "Keep the no-percentage sentence. The label can be quieter."
+    }
+  ]
+}

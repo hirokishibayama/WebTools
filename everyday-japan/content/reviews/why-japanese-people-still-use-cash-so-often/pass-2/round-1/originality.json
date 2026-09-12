@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Angle is accumulation/stacking, not 'Japanese love cash' or 'Japan went cashless.'",
+    "Shop-type split and ritual envelopes are the local supplement travel blogs skip.",
+    "Existing sister piece on cash trays is not cloned; this is about method mix, not the tray gesture."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "After overtime standing konbini meal cross-link",
+      "problem": "The IC-for-overtime-meal beat is true but mainly serves internal linking.",
+      "suggestion": "Keep if the scene stays one sentence."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "jō / m² coexistence hedge matches how talk and listings actually mix.",
+    "Location-over-size trade and storage-as-skill remain the strongest local lens.",
+    "No invented first-person Japanese memoir."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Neighbors / quiet nights sentence",
+      "problem": "Still a brief cousin digression.",
+      "suggestion": "Leave as one linked sentence; do not expand."
+    }
+  ]
+}

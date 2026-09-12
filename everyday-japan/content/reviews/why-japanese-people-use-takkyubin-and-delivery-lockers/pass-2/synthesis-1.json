@@ -1,0 +1,31 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Watch item held: takkyubin is not one company; COD is leftover, not cause.",
+  "skill_scores": {
+    "reader": 89,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 90,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 88,
+    "originality": 90
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Okihai theft / COD aside",
+      "problem": "Theft uncommonness is unquantified; COD paragraph is a fence against the cash article.",
+      "suggestion": "Keep hedges; do not recentralize Kuroneko or cash-on-delivery as the why.",
+      "sources": [
+        "cultural-accuracy",
+        "reader-experience"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Takkyubin is a market of carriers plus lockers, konbini, hotels.",
+    "Do not treat hotel forwarding as the whole system."
+  ]
+}

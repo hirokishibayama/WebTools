@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Peak-hour crossing is a sample, not a census",
+    "Complaints about poked eyes and abandoned vinyl",
+    "Bicycle ponchos / hoods on quiet blocks"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Hair and makeup",
+      "problem": "Honest local reason; could sound like a vanity stereotype if grown.",
+      "suggestion": "Already framed as commute plus appearance rules."
+    }
+  ]
+}

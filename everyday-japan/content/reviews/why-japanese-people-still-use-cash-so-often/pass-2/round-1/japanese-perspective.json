@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Otoshidama, clinic leftovers, independent ramen fees, and ATM density read as everyday, not tourist cash folklore.",
+    "Generational cartoons are explicitly rejected in favor of shop type—locals would nod.",
+    "Part-time pay into a bank then withdraw matches how arubaito usually works now."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Japanese People Carry Both / situational bullets",
+      "problem": "'Japanese people often describe payment as situational' is a bit of editorial ventriloquism, even though the shop-type split is locally true.",
+      "suggestion": "The shop-type list already does the work; the collective-voice line is optional."
+    }
+  ]
+}

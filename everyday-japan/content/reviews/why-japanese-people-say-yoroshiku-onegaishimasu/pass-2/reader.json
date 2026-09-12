@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Why it is not hello/please is clear in the first screen",
+    "Shop onegaishimasu vs first-meeting/email is the usable split",
+    "Tips: don’t bolt it onto coffee orders; vague email is still vague"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Lede job sentence",
+      "problem": "‘Offers it back’ slightly muddies the job before the article explains register.",
+      "suggestion": "One-line edit if touching the file; not enough alone to rewrite."
+    }
+  ]
+}

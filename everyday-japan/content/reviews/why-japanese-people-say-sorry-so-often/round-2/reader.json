@@ -1,0 +1,19 @@
+{
+  "reviewer": "reader-experience",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Hotel-pillow hook still earns the question in one beat",
+    "Section 1 now adds a reason to continue (English has cheap sorry too; Japan adds density, ladder, scripts) instead of restating the intro",
+    "Omatase-as-job-language and the non-apology section are the mid-article reasons to finish",
+    "Tips remain usable without asking visitors to perform guilt"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Intro office lateness + Automatic Grease + Office 9:12 scene",
+      "problem": "The late-to-meeting formula is shown three times. A reader who got it in the local section does not need the same beat staged again.",
+      "suggestion": "Keep intro mention or the office scene, not both at full length. Optional polish only."
+    }
+  ]
+}

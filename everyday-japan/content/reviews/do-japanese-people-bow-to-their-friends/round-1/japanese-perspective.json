@@ -1,0 +1,25 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "A Japanese reader would recognize the split: homeroom bow to the teacher, muttered yā to the next seat; otsukare after club; last names in the meeting and a chin dip after hours.",
+    "The local reading of a sudden waist bow among friends — joke, apology, or “did something happen?” — is the right instinct. Friendship here is often marked by dropping keigo and the waist, not adding ceremony.",
+    "Genkan leave-taking aimed at the household, not the buddy holding the door, is the kind of taken-for-granted detail tourism copy misses.",
+    "Formality tracks role, not passport: a foreign classmate is still a classmate. No invented teen memoir."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — counter / expensive request",
+      "problem": "Locals would think 改まってどうした or 他人行儀, not literally “putting a counter between us” or “a request that is about to get expensive.” Those are editorial translations of a real feeling.",
+      "suggestion": "Keep the customer-distance idea. Phrase the interior as sudden formality meaning a joke, an apology, or a large ask — not a shop-counter cartoon."
+    },
+    {
+      "severity": "minor",
+      "location": "Entering and leaving a home — ryokan line",
+      "problem": "Over-bowing at a friend’s apartment feels stiff or 他人行儀. It does not specifically feel like “you think you visited a ryokan.”",
+      "suggestion": "Say a deep held bow treats the apartment like a hotel. Drop the ryokan punchline."
+    }
+  ]
+}

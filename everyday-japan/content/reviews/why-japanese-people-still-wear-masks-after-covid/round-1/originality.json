@@ -1,0 +1,30 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Not a clone of why-japanese-people-wear-masks-even-when-not-sick: that hub owns pollen/pre-COVID stack; this page owns post-peak ‘still,’ 2023 policy shift, and leftover pockets.",
+    "Thesis ‘still visible ≠ still mandatory’ is a distinct Everyday Japan angle.",
+    "Skip-the-lecture tip captures post-COVID visitor culture-war impulse the sister piece does not."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor tips vs sister article",
+      "problem": "Posted signs / carry one / don’t over-read faces overlap structurally with the not-sick page.",
+      "suggestion": "Keep overlap minimal; preserve the lecture and personal-choice framing as this page’s delta."
+    },
+    {
+      "severity": "minor",
+      "location": "Closing ‘Watch the carriage density…’",
+      "problem": "Rhythm echoes sister closing ‘Watch the season…’",
+      "suggestion": "Keep the idea; vary the closing cadence slightly if revising English nearby."
+    },
+    {
+      "severity": "minor",
+      "location": "Pocket list restatement",
+      "problem": "Repeating trains/colds/habit/privacy reduces the ‘I didn’t know that’ density after a strong policy open.",
+      "suggestion": "One pocket inventory; second pass = scenes only."
+    }
+  ]
+}

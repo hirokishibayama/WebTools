@@ -146,6 +146,7 @@ What locals actually feel at the counter is often impatience with the line, not 
 
 **Do not treat refusal of a hand-to-hand bill as rudeness.** It is usually the counting system asserting itself.
 
+The same counter moment often includes a second script: [“Point card?”](/why-japanese-cashiers-ask-about-point-cards) — loyalty points are a parallel habit layered on top of the tray.
 
 ---
 

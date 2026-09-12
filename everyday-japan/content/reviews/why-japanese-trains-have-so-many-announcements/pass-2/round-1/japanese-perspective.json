@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Kids learn stations from repetition; bodies learn the closing melody; regulars wake at next-station the way you wake at a name.",
+    "指差喚呼-style crew checking is correctly separated from the passenger recording.",
+    "Through-running changing voice/melody is something commuters actually notice; tourists usually do not."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Japanese people often describe the soundtrack",
+      "problem": "Mild collective-voice, though 'useful and slightly too much' is a fair local shrug.",
+      "suggestion": "Complaints about sleep and ironic loud manners announcements already prove the shrug."
+    }
+  ]
+}

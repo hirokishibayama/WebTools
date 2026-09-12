@@ -1,0 +1,31 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 81,
+  "status": "pass",
+  "strengths": [
+    "Scene-first opening (hotel pillow, automatic “Sorry!”) sounds like a magazine, not a phrasebook",
+    "No stock “Japan is a country where…” / “this unique aspect of Japanese culture…” lines",
+    "Strong concrete lines: training video vs. a slow computer; cheap to mark and expensive to ignore",
+    "Short paragraphs and Japanese terms introduced with glosses"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Opening — “drowning in guilt” / “choir of guilty people”",
+      "problem": "The metaphors are vivid but dramatic. They slightly oversell the visitor straw man the rest of the essay then dismantles.",
+      "suggestion": "Keep one sharp visitor misread (“a country drowning in guilt” can stay). Cut “choir of guilty people.”"
+    },
+    {
+      "severity": "minor",
+      "location": "When Japanese People Do Not Apologize — “Honesty requires the other footage”; Real-Life Scenes — “The ladder moved”; closing — “the soundtrack gets quieter”",
+      "problem": "Film/music mannerisms are house-voice adjacent but stack into writerly tic. “The ladder moved” is too elliptical for a first-time visitor.",
+      "suggestion": "Say the register got heavier, or the apology got fuller. Keep one closing image, not a soundtrack plus courtroom."
+    },
+    {
+      "severity": "minor",
+      "location": "Repeated “Fact vs interpretation:” headings in body",
+      "problem": "Editorial scaffolding reads as AI-explaining-Japan worksheet, not as a feature.",
+      "suggestion": "Fold the distinction into sentences (“The fact is… That does not prove…”)."
+    }
+  ]
+}

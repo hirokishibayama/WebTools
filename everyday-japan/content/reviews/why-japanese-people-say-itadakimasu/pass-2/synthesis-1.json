@@ -1,0 +1,48 @@
+{
+  "round": 1,
+  "pass": 2,
+  "slug": "why-japanese-people-say-itadakimasu",
+  "title": "Why Japanese People Say Itadakimasu",
+  "overall_score": 88,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 90,
+    "fact_source": 85,
+    "seo": 91,
+    "english": 87,
+    "originality": 87
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "School as a manners factory / shokuiku hedge",
+      "problem": "Factory metaphor is a bit harsh; lives-in-the-meal must stay optional classroom talk.",
+      "suggestion": "Soften factory; keep the doctrine hedge.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Buddhist receiving-language",
+      "problem": "Historical brush without a source; everyday motive is manners.",
+      "suggestion": "Do not add a dated origin.",
+      "sources": [
+        "fact-source",
+        "cultural-accuracy"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 2,
+  "needs_revision": false,
+  "revision_reason": "critical = 0 and major = 0.",
+  "priority_notes": [
+    "Not a required religious prayer — already the spine of the piece.",
+    "Gochisōsama pairing is visitor-useful."
+  ],
+  "existing_articles_count": 45,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

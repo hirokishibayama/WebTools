@@ -1,28 +1,35 @@
 {
   "status": "PASS",
-  "overall_score": 90,
+  "overall_score": 89,
   "critical_issues": [],
   "major_issues": [],
   "minor_issues": [
     {
       "severity": "minor",
       "location": "meiwaku",
-      "problem": "Unglossed Japanese in the alcohol-at-counter beat.",
-      "suggestion": "Optional 迷惑 / nuisance if the line is ever opened."
+      "problem": "Unglossed Japanese term.",
+      "suggestion": "Optional brief gloss."
+    },
+    {
+      "severity": "minor",
+      "location": "eat-in/takeout prompt",
+      "problem": "Register tax question omitted.",
+      "suggestion": "Do not retrofit tax as the reason people stand."
     }
   ],
   "revision_rounds": 0,
   "skill_scores": {
-    "reader": 91,
-    "japanese_perspective": 90,
+    "reader": 90,
+    "japanese_perspective": 89,
     "cultural_accuracy": 91,
     "fact_source": 88,
     "seo": 91,
-    "english": 89,
-    "originality": 89
+    "english": 88,
+    "originality": 88
   },
-  "final_summary": "PASS without revision. Konbini standing eat-in is a pause inside the shop (heat, chopsticks, bins, few seats), not tabearuki. Variation by chain, COVID seating, and people who never eat in-store stay visible.",
+  "final_summary": "PASS without revision on this independent pass. Konbini eat-in is a bounded pause at a shelf (heat, chopsticks, bins), not tabearuki. Standing is missing chairs and late schedules, not a tradition of dining upright.",
   "slug": "why-japanese-people-eat-standing-at-convenience-stores",
   "title": "Why Japanese People Eat Standing at Convenience Stores",
-  "scored_at": "2026-08-15T23:20:00+09:00"
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
 }

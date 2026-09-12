@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Cook thinking “we are open” deflates soul-veil copy.",
+    "Concrete: 11:55 soba hang, photographer in the doorway.",
+    "Close is practical reading of cloth up/down."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Look for a hours sign”",
+      "problem": "Article error.",
+      "suggestion": "an hours sign."
+    },
+    {
+      "severity": "minor",
+      "location": "“Honesty requires the other facades”",
+      "problem": "House formula.",
+      "suggestion": "Optional."
+    }
+  ]
+}

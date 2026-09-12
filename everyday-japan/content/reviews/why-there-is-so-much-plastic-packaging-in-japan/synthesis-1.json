@@ -1,0 +1,71 @@
+{
+  "round": 1,
+  "revision_required": true,
+  "reason": "critical=0 but major≥2 (humidity over-attribution; sister-article echo on onigiri/bag)",
+  "critical_count": 0,
+  "major_count": 2,
+  "minor_count": 4,
+  "skill_scores": {
+    "reader": 86,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 78,
+    "fact_source": 84,
+    "seo": 91,
+    "english": 87,
+    "originality": 76
+  },
+  "priority_notes": [
+    "Cultural accuracy and originality veto a clean PASS despite strong SEO/reader spine",
+    "Remainder vs careful-packaging must stay volume-first; do not invent recycling rates"
+  ],
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "id": "humidity-overclaim",
+      "location": "Why Volume Built Up — Humidity and freshness",
+      "problem": "Humidity reads as near-primary cause of plastic volume; risks soft Japan-unique climate story without retail-norm interaction.",
+      "suggestion": "Hedge humidity as one pressure amplified by dating, stacking, and complaint avoidance.",
+      "sources": ["cultural-accuracy", "fact-source"]
+    },
+    {
+      "severity": "major",
+      "id": "sister-echo-onigiri-bag",
+      "location": "Konbini onigiri wrap; Visitor Tips bag line",
+      "problem": "Pull-tab pedagogy and fukuro phrase closely echo why-japanese-packaging-is-so-careful; volume aha weakens.",
+      "suggestion": "Compress onigiri to bulk/layers-per-meal; one-line bag tip; center produce trays and blister volume.",
+      "sources": ["reader-experience", "editorial-originality"]
+    },
+    {
+      "severity": "minor",
+      "id": "sorting-refrain",
+      "location": "Multiple sections",
+      "problem": "Sorting ≠ reduction restated too often.",
+      "suggestion": "Keep intro + FAQ/closing; trim one mid-body beat.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "id": "closing-cadence",
+      "location": "Closing Insight",
+      "problem": "Long parallel sentences; 'clap or condemn' flourish.",
+      "suggestion": "Shorten; plainer neither-cheer-nor-blame close.",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "id": "attitude-texture",
+      "location": "How Locals Live With the Plastic",
+      "problem": "Little age/chain texture beyond 'some shoppers'.",
+      "suggestion": "One hedged line on who complains / where loose bins appear.",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "id": "proper-sealed",
+      "location": "Retail standards subsection",
+      "problem": "'Once customers learn that proper food looks sealed' slightly overclaims.",
+      "suggestion": "Keep 'can feel riskier' hedge; soften completed-lesson tone.",
+      "sources": ["cultural-accuracy"]
+    }
+  ]
+}

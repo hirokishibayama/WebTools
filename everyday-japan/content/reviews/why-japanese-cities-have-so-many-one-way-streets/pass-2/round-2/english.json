@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Left-with-flow is plain English",
+    "Closer still not a riddle"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Density expressed twice",
+      "problem": "Writerly.",
+      "suggestion": "Leave."
+    }
+  ]
+}

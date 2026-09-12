@@ -1,0 +1,25 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "FAQ and closing refuse ‘national soul’ and ‘uniformly sterile.’",
+    "Not universal among youth; restroom provision varies by building.",
+    "Nose-blowing vs hand-drying cloth split is accurate manners, not exoticism.",
+    "Tenugui at festivals vs pocket hanky in a blazer is the right object split."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Short answer — train pole as barrier",
+      "problem": "Opening the why-list with a strap/pole germ barrier feeds the over-clean Japan myth the philosophy forbids, even though later text is honest about one cloth doing too many jobs.",
+      "suggestion": "Demote to a later ‘sometimes’ (bench, strap). Lead with paperless sinks, school kits, and humidity."
+    },
+    {
+      "severity": "minor",
+      "location": "COVID-era dryers",
+      "problem": "Some buildings changed equipment; a causal national COVID story would overreach. Current hedge (‘some places,’ ‘patterns differ’) is mostly enough.",
+      "suggestion": "Keep building-level variation; do not upgrade to a Japan-wide dryer ban."
+    }
+  ]
+}

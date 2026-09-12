@@ -1,0 +1,31 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 79,
+  "status": "revise",
+  "strengths": [
+    "Remainder is held: persistence plus casualization, not a dying ritual and not a frozen costume. No fake national percentage.",
+    "Pandemic is not treated as a civilizational switch; handshakes took the contact hit; both effects existed.",
+    "Friends, homes, casual offices, and headphones-on commutes are on the map. Youth is a slope, not a lost-respect generation.",
+    "Phone-bow and handshake-with-foreigners are linked, not retold. History is sent to the origin article."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "At work — zero-versus-dozen office claim",
+      "problem": "Over-generalizes 2020s office Japan. Remote work, internal meetings, and casual IT already sit in the article’s own later paragraph. Leaving “many office workers” unscoped repeats the tourist error the piece otherwise corrects: treating one room as the country.",
+      "suggestion": "Scope to client-facing / traditional workplaces in the same sentence. Keep startups and hoodie standups as a present tense, not a footnote."
+    },
+    {
+      "severity": "minor",
+      "location": "Hotel lobby scenario — “You will see this every morning of the stay.”",
+      "problem": "Staffed deluxe lobbies yes. Business hotels at 8:10, unstaffed check-in, and capsule counters often no. The heading already specifies a lobby; the every-morning line still overclaims.",
+      "suggestion": "Often, on a staffed stay."
+    },
+    {
+      "severity": "minor",
+      "location": "Why Daily Bows Persist — clerk cannot shake every hand / a bow scales",
+      "problem": "That is the origin article’s practical-advantage argument (why bow rather than handshake). Here it slightly mystifies persistence as geometry instead of “those jobs still exist.”",
+      "suggestion": "Keep density of retail and transport staff. Drop the handshake-scale recap."
+    }
+  ]
+}

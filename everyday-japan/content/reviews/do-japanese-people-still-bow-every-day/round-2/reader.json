@@ -1,0 +1,19 @@
+{
+  "reviewer": "reader-experience",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Hook still does the mixed-footage job in three beats; the short answer is quieter and clearer.",
+    "Glosses now carry a first-time visitor: otsukare, sumimasen, meishi, irasshaimase, yoroshiku, osewa ni natte orimasu.",
+    "Office split is readable: a dozen bows or none, both ordinary. Scenarios and tips still earn the finish.",
+    "Sampling-error close remains the reason to stay to the end."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Interpretation:” label before occupational-not-identity",
+      "problem": "One leftover worksheet header. The sentence already hedges with “For many people.”",
+      "suggestion": "Drop the label; keep the sentence."
+    }
+  ]
+}

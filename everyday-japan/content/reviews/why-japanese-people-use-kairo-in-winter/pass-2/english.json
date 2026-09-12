@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Microclimates sequence is clear magazine prose.",
+    "Avoids “Japan loves tiny heaters” in the close by naming it as the wrong picture.",
+    "Concrete: soccer match, shrine queue, izakaya doorway."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Dryers of a different kind”",
+      "problem": "Mixed metaphor in the short answer.",
+      "suggestion": "Cut the dryer joke."
+    },
+    {
+      "severity": "minor",
+      "location": "“Honesty requires the other winter”",
+      "problem": "House formula.",
+      "suggestion": "Optional trim."
+    }
+  ]
+}

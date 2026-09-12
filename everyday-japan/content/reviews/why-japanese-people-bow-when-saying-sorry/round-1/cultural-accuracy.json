@@ -1,0 +1,26 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Greeting dip versus apology hold is the right split; thanks is parked on the sibling article instead of collapsed into one “Japanese bow.”",
+    "Eshaku / keirei / saikeirei are training conventions, not law. The seventy-degree station bow is correctly treated as a poor everyday model.",
+    "Shazai kaiken is a press-conference genre; dogeza is named and taken off the travel list. Saikeirei exists; visitors almost never need it.",
+    "Variation is honest: duty vs sofa, text vs floor, younger casual shops, crowds in motion, repair over angle.",
+    "Does not claim a deeper bow proves a better person. Trained performance and muttered gomen can both be real."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Short answer “visible sincerity marker” vs later “read as taking the moment more seriously”",
+      "problem": "The remainder word “sincerity” is slightly stronger than the body’s own thesis. A skimmer could leave with bow = inner sincerity, which the article then spends pages undoing.",
+      "suggestion": "The short answer already has the better line: depth and hold tell the room how heavy the moment is supposed to feel. Lead with that social reading; keep “sincerity marker” as the name of the display, not proof of a heart."
+    },
+    {
+      "severity": "minor",
+      "location": "Anti-moral / anti-magic restatement (souls, spiritual, magic repair, repair spell)",
+      "problem": "The tourist myth (deep bow = Japanese soul; TV = daily life) is worth busting. Naming souls and spells in every section keeps the mystic frame on stage, milder than the phone-article trance vocabulary but the same pattern.",
+      "suggestion": "Bust once in Fact vs interpretation and once in FAQ. Elsewhere: size of friction, hold, role, repair."
+    }
+  ]
+}

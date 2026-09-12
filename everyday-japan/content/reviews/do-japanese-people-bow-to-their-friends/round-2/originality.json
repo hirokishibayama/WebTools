@@ -1,0 +1,19 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Dedicated remainder is intact: the waist bow dropping among equals is the friendship signal, not a recap of public ojigi.",
+    "Japanese-side supplements still land: genkan bow belongs to the house; a foreign friend does not restore the clerk bow; a nod is not ojigi.",
+    "Clearing hinge-as-bow also makes this piece sound less like a memo to the other bow articles."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Section frames vs still-bow-every-day",
+      "problem": "Shared house frames remain (What Visitors Are Actually Seeing, Fact vs interpretation, visitor overdoing it). Content remainder is distinct; skeleton is family resemblance.",
+      "suggestion": "No rewrite. House style is allowed."
+    }
+  ],
+  "existing_articles_count": 53
+}

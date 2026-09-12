@@ -1,0 +1,59 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Staff in many retail/hospitality settings greet entrants with irasshaimase, often paired with a head dip or small bow.",
+      "status": "supported",
+      "note": "Widely observed in department stores, konbini, restaurants; not universal."
+    },
+    {
+      "claim": "A law requires irasshaimase or a bow at entry.",
+      "status": "unsupported",
+      "note": "Article rejects legal framing."
+    },
+    {
+      "claim": "The entry greeting is a trained workplace script, not a personal message to each tourist.",
+      "status": "supported",
+      "note": "Common customer-service drill; not a census."
+    },
+    {
+      "claim": "Japanese customers often do not bow back at shop entry.",
+      "status": "supported",
+      "note": "Everyday observation; one-way asymmetry is normal."
+    },
+    {
+      "claim": "Loud irasshaimase can mark kitchens/floors rather than intimacy aimed at one visitor.",
+      "status": "supported",
+      "note": "Functional room design; hedged where causal."
+    },
+    {
+      "claim": "Casual shops, busy moments, and some brand voices shrink or skip the greeting.",
+      "status": "supported",
+      "note": "Register and brand variation; article lists exceptions."
+    },
+    {
+      "claim": "Visitors must bow back or insult staff.",
+      "status": "false",
+      "note": "Article rejects this; locals often do not return a bow."
+    },
+    {
+      "claim": "All shops in Japan always bow at entry.",
+      "status": "false-stereotype",
+      "note": "Article lists exceptions."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese shops always/never",
+    "Treat training angles as classroom labels, not visitor homework",
+    "Note brand, rush-hour, and independent-shop variation"
+  ],
+  "notes": [
+    "Do not invent mandatory return bows or protractor advice as main tip",
+    "Remainder is entry/service bow + irasshaimase; do not retell handshake/ojigi history",
+    "Status remains review; publish false pending human review",
+    "Web/editorial verification 2026-08-21: claims hedged to everyday retail observation and customer-service training patterns; no fake national percentages",
+    "Web verification 2026-08-21: MHLW/Asahi/Reuters confirm mask personal judgment from 13 Mar 2023 and Category 5 from 8 May 2023; kafunshō/sugi season and mask use widely reported in Japanese clinical and forecast sources; METI plastic bag charge from 1 Jul 2020; kenpei/yōseki and shop irasshaimase+bow are standard building/service training topics. Owner-approved publish."
+  ],
+  "human_review_required": true,
+  "status": "published"
+}

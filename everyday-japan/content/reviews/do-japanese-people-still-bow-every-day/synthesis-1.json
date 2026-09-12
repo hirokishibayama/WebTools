@@ -1,0 +1,64 @@
+{
+  "round": 1,
+  "slug": "do-japanese-people-still-bow-every-day",
+  "title": "Do Japanese People Still Bow Every Day?",
+  "overall_score": 82,
+  "skill_scores": {
+    "reader": 83,
+    "japanese_perspective": 78,
+    "cultural_accuracy": 79,
+    "fact_source": 84,
+    "seo": 90,
+    "english": 83,
+    "originality": 85
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Ordinary as Thank You — “Many office workers would be more surprised by a day with zero small bows than by a day with a dozen.”",
+      "problem": "Treats client-facing Japan as the default office. Casual/internal 2020s workdays already exist later in the same section; Japanese readers in those rooms will reject the earlier line. That is the tourist sampling error the article otherwise names.",
+      "suggestion": "Scope zero-versus-dozen to client-facing or traditional offices in the same breath as the hoodie standup / workplace-chat skip.",
+      "sources": ["japanese-perspective", "cultural-accuracy", "fact-source"]
+    },
+    {
+      "severity": "major",
+      "location": "Unglossed Japanese and insider English (otsukare, meishi, irasshaimase, yoroshiku, osewa ni natte orimasu; Slack; hinge)",
+      "problem": "The page must stand alone for a first-time visitor. House style glosses Japanese on first use. Slack and hinge assume cluster or Silicon Valley context.",
+      "suggestion": "Gloss each term once. Workplace chat. Waist bow.",
+      "sources": ["reader-experience", "japanese-perspective", "english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Hotel lobby — every morning of the stay",
+      "problem": "Overclaims for unstaffed or business-hotel mornings.",
+      "suggestion": "Often, on a staffed stay.",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "Why persist — bow scales / cannot shake every hand",
+      "problem": "Origin-article remainder (why bow, not handshake) on a still/who/where page.",
+      "suggestion": "Jobs still exist. Link the origin piece.",
+      "sources": ["cultural-accuracy", "editorial-originality"]
+    },
+    {
+      "severity": "minor",
+      "location": "Lede diction: Private youth; persistence-plus-casualization slogan; “Neither is a statistic we have”; Fact vs interpretation labels",
+      "problem": "Translationese, assignment leftover, fact-check voice in the magazine line.",
+      "suggestion": "Young people among friends; quieter lede; we do not have a number.",
+      "sources": ["english-naturalness", "reader-experience"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 2,
+  "minor_count": 3,
+  "needs_revision": true,
+  "revision_reason": "major ≥ 2 (unscoped office typicality; unglossed/insider terms)",
+  "priority_notes": [
+    "[major/jp+cultural] Scope the office zero-versus-dozen claim to the rooms that still require a dip",
+    "[major/reader] Gloss Japanese; drop Slack/hinge insider voice",
+    "Watch: no fake survey %; remainder stays 2020s persistence vs casualization, not dying, not frozen"
+  ],
+  "existing_articles_count": 46,
+  "scored_at": "2026-08-17T23:28:00+09:00"
+}

@@ -1,0 +1,31 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Opening is a scene, not ‘Japan is a country where…’ or ‘At first glance…’.",
+    "‘Offers a hand the way they offer a map: as a service’ is concrete magazine English.",
+    "Izakaya physics (arms too long, knees bump, laugh, dinner can start) sounds observed, not generated.",
+    "Imperatives in tips are short and native: do not crush, do not chase a withdrawn hand, the drop is not a snub."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "How Switching Feels — ‘The ojigi file is still open’; ‘A visitor is a situation.’",
+      "problem": "Clipped cleverness. Clear to an editor; slightly cute for a first-time visitor.",
+      "suggestion": "Keep the guest-setting idea in plainer syntax. One punchy short line is enough."
+    },
+    {
+      "severity": "minor",
+      "location": "Why a Handshake Appears — bold lead ‘Matching reduces talk.’",
+      "problem": "Headline fragment inside body prose.",
+      "suggestion": "Make it a full sentence: matching the offered hand avoids a manners lecture."
+    },
+    {
+      "severity": "minor",
+      "location": "Tips / close vs sister bow articles",
+      "problem": "‘You will not fail a test’ and ‘follow the lead’ are house-cluster diction shared with the response-protocol piece.",
+      "suggestion": "Fine in one tips bullet. Do not keep stacking ‘not a test’ across the bow cluster."
+    }
+  ]
+}

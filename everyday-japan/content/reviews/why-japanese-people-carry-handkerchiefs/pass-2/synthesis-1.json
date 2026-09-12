@@ -1,0 +1,66 @@
+{
+  "round": 1,
+  "revision_required": false,
+  "reason": "critical=0 and major=1 (<2). Train-pole germ image in the short answer is the merged cultural issue; COVID dryers and teacher checks stay hedged minors.",
+  "critical_count": 0,
+  "major_count": 1,
+  "minor_count": 7,
+  "overall_score": 86,
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 89,
+    "cultural_accuracy": 86,
+    "fact_source": 84,
+    "seo": 90,
+    "english": 87,
+    "originality": 86
+  },
+  "priority_notes": [
+    "No critical factual error: objects are distinguished; not universal; used cloth is personal.",
+    "One major (cultural, echoed by reader): pole-as-barrier in the short answer risks the over-clean myth.",
+    "COVID dryer line is already hedged; do not invent a national rule.",
+    "Cultural 86 and fact 84 pull overall; still ≥85 with no critical. Revision not required (major < 2)."
+  ],
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "id": "hanky-pole-germ",
+      "location": "Short answer — train pole barrier",
+      "problem": "Germ-barrier lead-in exoticizes cleanliness before the infrastructure why.",
+      "suggestion": "Demote pole/strap to later sometimes-uses; lead with paperless sinks, school kits, humidity.",
+      "sources": [
+        "cultural-accuracy",
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "hanky-covid-teachers",
+      "location": "Visitor Confusion / School Bags",
+      "problem": "COVID dryers and teacher checks are hedged but still easy to over-read as national systems.",
+      "suggestion": "Keep some/building/class hedges; no new policy facts.",
+      "sources": [
+        "fact-source",
+        "japanese-perspective",
+        "cultural-accuracy"
+      ]
+    },
+    {
+      "severity": "minor",
+      "id": "hanky-byo-chain",
+      "location": "Shoes / trash cans / brochure-purity line",
+      "problem": "Series glue and a self-aware sentence.",
+      "suggestion": "Optional tighten.",
+      "sources": [
+        "seo-search-intent",
+        "editorial-originality",
+        "english-naturalness"
+      ]
+    }
+  ],
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "slug": "why-japanese-people-carry-handkerchiefs",
+  "title": "Why Japanese People Carry Handkerchiefs",
+  "existing_articles_count": 46,
+  "pass": 2
+}

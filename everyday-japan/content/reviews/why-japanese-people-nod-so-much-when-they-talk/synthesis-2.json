@@ -1,0 +1,57 @@
+{
+  "round": 2,
+  "slug": "why-japanese-people-nod-so-much-when-they-talk",
+  "title": "Why Do Japanese People Nod So Much When They Talk?",
+  "overall_score": 86,
+  "skill_scores": {
+    "reader": 87,
+    "japanese_perspective": 84,
+    "cultural_accuracy": 86,
+    "fact_source": 87,
+    "seo": 88,
+    "english": 85,
+    "originality": 85
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "How a Silent Listener Feels — kikoeteru?",
+      "problem": "聞こえてる？ is audibility. The slot wants 聞いてる？ (are you listening?).",
+      "suggestion": "Swap to kiiteru? / ‘Are you listening?’",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Short answer — waist bow at a doorway",
+      "problem": "Greeting bows are often small, not waist folds. Fence still slightly over-sizes ojigi.",
+      "suggestion": "‘A greeting bow at a doorway.’",
+      "sources": ["cultural-accuracy"]
+    },
+    {
+      "severity": "minor",
+      "location": "When People Do Not Nod — ‘The other camera matters’; ‘national soul’",
+      "problem": "Leftover film/anti-mystic diction after the metaphor cut.",
+      "suggestion": "Plain openers; cut ‘national soul.’",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Real-Life Scenes; Japanese people say the same thing; ojigi fence count",
+      "problem": "Scenes section is thin; one national sweep remains; ojigi still appears as a repeated fence.",
+      "suggestion": "Optional glance-line in scenes; hedge the coworker sentence; do not grow ojigi.",
+      "sources": ["reader-experience", "japanese-perspective", "editorial-originality"]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 4,
+  "needs_revision": false,
+  "revision_reason": "No critical; majors resolved. Remaining notes are register (kikoeteru), fence wording, and diction. Do not open a second revision round.",
+  "priority_notes": [
+    "Cultural and JP majors from round 1 are closed (neck-ojigi, school/shop glue, hierarchy hedge, Western paragraph).",
+    "Originality remainder is aizuchi/unazuki again.",
+    "Minors may go to human polish; they do not veto PASS."
+  ],
+  "existing_articles_count": 53,
+  "scored_at": "2026-08-17T23:42:00+09:00"
+}

@@ -1,0 +1,25 @@
+{
+  "reviewer": "reader-experience",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Station-front bell hook is the actual visitor shock.",
+    "Short answer flips the myth: legal default is the road.",
+    "Tips split walking vs cycling; FAQ answers ‘is it illegal for a healthy adult?’",
+    "Concrete scenes (mamachari, shotengai, rain umbrellas, rental tourist) prevent dropout."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Visitor Tips — ‘keep right or left’",
+      "problem": "Walkers may think Japan has a sidewalk keep-side rule. The useful advice is predictability, not a national rail.",
+      "suggestion": "Say ‘be predictable’ without implying a keep-left/keep-right code."
+    },
+    {
+      "severity": "minor",
+      "location": "Street Design — eat-while-walking link",
+      "problem": "A rare eating-walker plus a weaving bike is a real near-miss, but the sibling link is a slight mid-article swerve.",
+      "suggestion": "Keep umbrellas and map-pausers; the eat-walking clause can go."
+    }
+  ]
+}

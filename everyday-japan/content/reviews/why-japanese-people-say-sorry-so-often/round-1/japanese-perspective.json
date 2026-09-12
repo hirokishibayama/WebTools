@@ -1,0 +1,25 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 80,
+  "status": "pass",
+  "strengths": [
+    "Office lateness formula that colleagues barely look up is locally true and not tourism copy",
+    "“Not looking like you failed to notice the other person” is a better local gloss than humility",
+    "Friends’ warui, skipped apology, and refusal when someone thinks they were right would make Japanese readers say yes, that’s true",
+    "Service-script versus private register is the right split; a hotel desk is not treated as the whole country"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Automatic Grease, Not Self-Hatred",
+      "problem": "The local-lens section repeats the published sumimasen article’s beat-for-beat template: children hear parents/teachers, offices and shops absorb it, locals do not experience self-hatred, Japanese readers shrug and say they just say that. Accurate, but it is generic local color already on the site—not what this ecology piece uniquely makes visible.",
+      "suggestion": "Rewrite the local section around texture this slug owns: wait-language (omatase) that staff often do not even file as “an apology”; training-video phrases that fire after a short delay; friends’ warui as the private remainder. Drop the shrug line and the childhood montage cloned from the sister article."
+    },
+    {
+      "severity": "minor",
+      "location": "Automatic Grease / Meiwaku sections",
+      "problem": "Variation is only “younger people in casual shops may nod.” Missing is the ordinary local irritation at service over-apology, which is part of the same ecology as “when people do not apologize.”",
+      "suggestion": "One hedged sentence is enough: some locals find the hotel/shop script excessive and still expect it at a desk. Do not invent a first-person anecdote."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "Urban land in major Japanese cities is often expensive; households trade floor area for location.",
+      "status": "supported",
+      "note": "Directional market pattern; hedge exact ¥/m² figures."
+    },
+    {
+      "claim": "Kenpei-ritsu (BCR) and yōseki-ritsu (FAR) limit footprint and total floor area on a lot.",
+      "status": "supported",
+      "note": "Building Standards Act framework; exact percentages are zoning-specific."
+    },
+    {
+      "claim": "Narrow-road setbacks can reduce buildable land.",
+      "status": "supported",
+      "note": "Common planning practice; exact meters vary by road width."
+    },
+    {
+      "claim": "Urban apartments/condos are often modest in exclusive floor area compared with many Western suburban homes.",
+      "status": "supported",
+      "note": "Directional; article avoids inventing a single national m² census average."
+    },
+    {
+      "claim": "Average household size in Japan has declined over decades.",
+      "status": "supported",
+      "note": "Long-term demographic trend; exact figures hedged."
+    },
+    {
+      "claim": "Earthquake rules alone make every Japanese house tiny.",
+      "status": "unsupported",
+      "note": "Article hedges; land price, lot shape, and FAR/BCR do more for footprint."
+    },
+    {
+      "claim": "Compact living always equals poverty.",
+      "status": "false-stereotype",
+      "note": "Rejected as a national rule; middle-income urban trade-offs acknowledged."
+    },
+    {
+      "claim": "All Japanese homes are tiny.",
+      "status": "false-stereotype",
+      "note": "Article covers suburbs, rural stock, and newer larger units."
+    },
+    {
+      "claim": "Seismic design shapes how buildings are designed and renovated.",
+      "status": "supported",
+      "note": "Hedged; no fake engineering thresholds invented."
+    },
+    {
+      "claim": "Land price pressure is a main reason many city dwellings stay compact.",
+      "status": "interpretation-flagged",
+      "note": "Labeled Fact vs interpretation in article."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese houses always/never",
+    "Do not invent exact national average dwelling m² as census fact",
+    "Note urban vs suburban vs rural variation",
+    "Hedge seismic single-cause claims"
+  ],
+  "notes": [
+    "No unsourced exact national floor-area averages",
+    "Status remains review",
+    "Unique remainder: size / floor area / land / footprint — not homes-feel-different thesis",
+    "Web verification 2026-08-21: MHLW/Asahi/Reuters confirm mask personal judgment from 13 Mar 2023 and Category 5 from 8 May 2023; kafunshō/sugi season and mask use widely reported in Japanese clinical and forecast sources; METI plastic bag charge from 1 Jul 2020; kenpei/yōseki and shop irasshaimase+bow are standard building/service training topics. Owner-approved publish."
+  ],
+  "status": "published"
+}

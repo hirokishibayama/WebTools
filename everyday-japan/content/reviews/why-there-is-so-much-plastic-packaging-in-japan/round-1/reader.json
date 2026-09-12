@@ -1,0 +1,24 @@
+{
+  "reviewer": "reader-experience",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Produce-aisle hook makes the volume question physical before theory",
+    "Clear split between gift-care mood and bulk-plastic mood answers why to finish",
+    "Concrete scenes (trays, onigiri toolkit, blister cards) and usable visitor tips"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Konbini onigiri wrap + Visitor Tips bag line",
+      "problem": "Readers who already know the sister careful-packaging piece get the same pull-tab lesson and fukuro phrase again; the volume aha (how much film leaves your hands) dips mid-article.",
+      "suggestion": "Keep one short functional beat, then stress count/bulk (wrappers after a konbini lunch, hotel basket fill) instead of re-teaching the wrap mechanism."
+    },
+    {
+      "severity": "minor",
+      "location": "Intro, locals, policy, tips, FAQ, closing",
+      "problem": "Sorting ≠ reduction is restated often enough to feel like a refrain.",
+      "suggestion": "Keep the hedge in intro + one FAQ/closing beat; trim one mid-body repeat."
+    }
+  ]
+}

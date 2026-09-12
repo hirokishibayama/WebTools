@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Fridge calendar lede answers why a visitor should care",
+    "Street-bin vs household split is repeated just enough to prevent the wrong article",
+    "Tips are actionable: local guide, host photos, designated bags, do not dump in a park"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why categories multiplied",
+      "problem": "Several industrial reasons in a row; a first-time reader may skim.",
+      "suggestion": "Already has Fact/Interpretation labels; leave."
+    }
+  ]
+}

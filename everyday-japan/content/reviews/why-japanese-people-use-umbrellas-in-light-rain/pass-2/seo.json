@@ -1,0 +1,17 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title matches the light-rain umbrella query",
+    "FAQ: all Japanese people? vinyl? manners? train? rain jacket? clear umbrellas?"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Trash-can FAQ",
+      "problem": "Loose sister link; short enough.",
+      "suggestion": "Keep one beat."
+    }
+  ]
+}

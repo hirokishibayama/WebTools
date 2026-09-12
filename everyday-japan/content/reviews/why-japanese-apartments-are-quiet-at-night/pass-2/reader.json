@@ -1,0 +1,18 @@
+{
+  "reviewer": "reader-experience",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Lede scene (bath smell, silent washer) makes the question feel earned",
+    "Visitor tips map onto a real stay: notice, washer timing, halls, kids, management",
+    "FAQ answers the illegal-or-not question without drama"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closer",
+      "problem": "Last line is slightly oracular (‘what the building can afford’).",
+      "suggestion": "Leave; do not add a fake national hour."
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Concrete corridor/bath-hour scenes, not ‘Japan is a country where…’",
+    "Short paragraphs; Japanese terms glossed once"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Bath hour / closer",
+      "problem": "‘Weather of water’ and ‘what the building can afford’ are writerly.",
+      "suggestion": "Optional flatten later; not a rewrite."
+    }
+  ]
+}

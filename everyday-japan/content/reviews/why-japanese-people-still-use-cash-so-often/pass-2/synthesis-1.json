@@ -1,0 +1,40 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Watch item held: Japan is stacked payments, not cash-only.",
+  "skill_scores": {
+    "reader": 88,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 85,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 86,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Low everyday crime, high everyday caution",
+      "problem": "Hedged safety line still brushes a national-safety myth even while denying national character.",
+      "suggestion": "Do not expand; phone-vs-notes failure modes are enough.",
+      "sources": [
+        "cultural-accuracy",
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Thesis restated across sections",
+      "problem": "Not-cash-only / stacked rails is repeated more than a mid-article reader needs.",
+      "suggestion": "No new slogan paragraph.",
+      "sources": [
+        "reader-experience"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Do not drift into cash-only Japan or overnight-cashless Japan.",
+    "Keep cashless-ratio figures unnamed unless a real series is cited."
+  ]
+}

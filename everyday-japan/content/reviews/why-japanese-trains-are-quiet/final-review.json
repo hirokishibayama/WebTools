@@ -1,0 +1,62 @@
+{
+  "status": "HUMAN_REVIEW",
+  "overall_score": 85,
+  "critical_issues": [],
+  "major_issues": [],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Mid-article background",
+      "problem": "A few interpretive paragraphs run long for skimmers.",
+      "suggestion": "Keep one vivid example per cause; move extras to FAQ.",
+      "sources": [
+        "reader-experience"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Local experience section",
+      "problem": "Could add one more ordinary weekday micro-scene.",
+      "suggestion": "Optional polish only; not blocking.",
+      "sources": [
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "History/context",
+      "problem": "Background is qualitative; fine, but human should spot-check any named reforms.",
+      "suggestion": "Keep hedges; no new numbers without sources.",
+      "sources": [
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Sister-article mentions",
+      "problem": "Cluster links are good; watch for repeated moral closers across Food/Transit pieces.",
+      "suggestion": "Keep this article’s specific object in the last line.",
+      "sources": [
+        "editorial-originality"
+      ]
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 79,
+    "japanese_perspective": 91,
+    "cultural_accuracy": 85,
+    "fact_source": 85,
+    "seo": 83,
+    "english": 81,
+    "originality": 88
+  },
+  "final_summary": "Why Are Japanese Trains So Quiet? is ready for human review (status=review). Overall 85. No critical issues in packaging pass; optional minor polish only. Do not publish until editor approval. Human approved for publish on 2026-09-12.",
+  "slug": "why-japanese-trains-are-quiet",
+  "title": "Why Are Japanese Trains So Quiet?",
+  "scored_at": "2026-09-12T00:20:00+09:00",
+  "article_status": "review",
+  "published": false,
+  "publish_status": "published",
+  "human_approved_at": "2026-09-12"
+}

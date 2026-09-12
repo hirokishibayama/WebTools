@@ -1,0 +1,37 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Correctly not typically a criminal ban; operator house rule.",
+    "Priority-seat policy shift (turn off vs silent) is labeled as operator- and time-dependent.",
+    "No fake bylaw numbers or survey percentages.",
+    "Voice memo treated as occupying the same acoustic space—fair, not a invented statute."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Texting section — drivers and conductors make their own calls",
+      "problem": "Train operations use radio and onboard PA, not passenger-style phone calls. The sentence can be read as staff taking mobile calls in the car, which is the wrong picture.",
+      "suggestion": "Rewrite as operational radio/announcements with a uniform. Do not invent a phone-call exception for crew."
+    },
+    {
+      "severity": "minor",
+      "location": "‘Unlikely to be arrested for a short call’",
+      "problem": "Rhetorical legal ceiling without a cited offense. Directionally right that this is manners, slightly over-specific as criminal law.",
+      "suggestion": "Stay with ‘not typically a law’ / follow staff."
+    }
+  ],
+  "verified": [
+    "Phone-call restraint on trains is operator manners, not a general criminal ban.",
+    "Silent phone use (text, maps, games) is ordinary.",
+    "Priority-seat notices exist and have changed with technology and operator policy."
+  ],
+  "questionable": [
+    "Staff ‘calls for operations’: radio/PA yes; mobile voice calls as the parallel object no."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Named operator sticker wording or a specific year of policy change would need a cited notice."
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No fake survey percentages, no statute requiring a return bow.",
+    "Training angles (fifteen / thirty / forty-five) are correctly parked as manual categories, not visitor homework or law.",
+    "Hybrid bow-plus-handshake and train-staff bows to a departing car are ordinary, checkable observations.",
+    "Fact vs interpretation labels are used for matching-as-social-size and for the no-law claim."
+  ],
+  "verified": [
+    "No law requires a visitor to bow back.",
+    "Shop and hotel bows are often trained aisatsu / service scripts.",
+    "Not returning a shop bow is typically uneventful; staff continue the queue.",
+    "Some people greet visitors with a bow and an offered hand.",
+    "Station staff bowing to a train are not addressing a seated passenger personally.",
+    "Manners manuals and hotel schools use degree categories; they are not statutes."
+  ],
+  "questionable": [
+    "Over-bowing reliably triggers a deeper matching bow (social dynamic, hedged with ‘may’; more plausible at a desk/host than a busy register).",
+    "Managers correct a mumbled irasshaimase more often than a missing customer return-bow (plausible workplace typicality, unsourced).",
+    "Eye contact: ‘physics, not a ban’ overstates; deeper-bow gaze convention exists in etiquette teaching."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any named hotel chain or retailer policy on return bows — do not add."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Hook / Why Matching Works — formality spiral; managers vs irasshaimase",
+      "problem": "Both are presented as typical workplace facts. They are observations, not counted practice.",
+      "suggestion": "Keep the hedges already on the hook (‘may’). Do not upgrade either line into ‘staff will’ or ‘managers always.’"
+    },
+    {
+      "severity": "minor",
+      "location": "Eye-contact paragraph",
+      "problem": "‘There is no rule’ is too absolute next to etiquette-class teaching for deep bows.",
+      "suggestion": "Hedge to the remainder: no useful visitor rule to stare at the floor for a shop nod."
+    }
+  ]
+}

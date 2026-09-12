@@ -1,0 +1,19 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Title, hook, and short answer match the how-to query: what to do when someone bows to you — not ojigi history.",
+    "H2s track the searcher’s path: what you’re seeing, how it looks from their side, why matching, settings, what if you don’t, protocol, FAQ.",
+    "FAQ covers depth, freeze, handshake, apology-as-blame, shop skip, eye contact, and non-addressee bows without stuffing.",
+    "Internal links push history, handshake, thanks, and sorry to sister slugs instead of expanding off-intent."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 ‘What to Do When Someone in Japan Bows FAQ’",
+      "problem": "The heading is slightly stacked: a second title plus the word FAQ.",
+      "suggestion": "A plainer ‘FAQ’ or ‘When Someone Bows: Quick Answers’ still ranks the questions in the H3s."
+    }
+  ]
+}

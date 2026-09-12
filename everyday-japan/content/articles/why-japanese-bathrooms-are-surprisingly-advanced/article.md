@@ -183,6 +183,8 @@ Less common in urban tourist areas and new buildings, but still present in some 
 
 Japanese bathrooms feel advanced because they treat a mundane room as a place where daily comfort and shared responsibility intersect.
 
+Home bathrooms and washlets are only part of the map. Shared soaking spaces add a different rule set — covered in [why Japanese onsen and sento have so many rules](/why-japanese-onsen-and-sento-have-so-many-rules).
+
 The washlet is the most visible symbol — heated, adjustable, embedded in a seat you use several times a day. Behind it lies a quieter set of choices: separating washing from bathing at home, maintaining public facilities as part of service quality, designing for tight urban spaces, and expecting people to leave restrooms usable for whoever comes next.
 
 That combination produces genuine convenience. It also sets a high bar that not every building meets. The thoughtful restroom at a city hotel or convenience store is real; the cramped stall in a decades-old bar is real too.

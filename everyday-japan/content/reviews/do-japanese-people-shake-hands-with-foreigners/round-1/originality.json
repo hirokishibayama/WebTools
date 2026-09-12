@@ -1,0 +1,38 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "This is the Japanese-side SWITCH: when locals decide a handshake is the tool for this person — not a rewrite of why ojigi is the domestic default.",
+    "why-japanese-people-bow-instead-of-shaking-hands already has ‘Handshakes Happen Too’ (international contexts, assume it is the visitor’s custom, follow the lead). This piece expands the seed into who initiates, hybrid overlap, classification mismatches, and setting physics. It explicitly refuses a second ojigi history.",
+    "what-should-you-do-when-a-japanese-person-bows-to-you owns response protocol and defers mixed-greeting detail here. still-bow-every-day owns persistence. Cross-links hold the division.",
+    "Payload readers will not get from the default-greeting subsection: hotel key-card bow returning; izakaya reach over a low table; homestay ceremony then breakfast default; students who do not shake a foreign classmate; lighter grip as signal not contest; unanswered offered palm worse than a missed handshake."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Who initiates — ‘the more international person in the room frequently sets the protocol’",
+      "problem": "Close echo of the default article: ‘Japanese participants often adapt to the most international person in the room.’",
+      "suggestion": "Keep the idea in this article’s voice (sales manager vs domestic-team manager). Do not clone the companion sentence."
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor Tips + close vs ‘Handshakes Happen Too’",
+      "problem": "The moral is the same: if they bow, bow; if they offer a hand, take it. Necessary for this search intent, but it is not new information.",
+      "suggestion": "Keep a short match-the-lead list. Do not grow a history of why bowing persisted, meishi angles, or temple bows — those belong in the default-greeting article."
+    },
+    {
+      "severity": "minor",
+      "location": "FAQ — ‘Have Japanese people stopped bowing?’",
+      "problem": "That question is do-japanese-people-still-bow-every-day. One pointer is enough; a second bow-persistence lecture would cannibalize.",
+      "suggestion": "Keep the one-sentence no plus the link. Do not expand."
+    }
+  ],
+  "companion_articles": {
+    "why-japanese-people-bow-instead-of-shaking-hands": "Default greeting: why ojigi stayed; short ‘Handshakes Happen Too’ subsection. Not this article’s job.",
+    "what-should-you-do-when-a-japanese-person-bows-to-you": "Visitor protocol when a bow lands. Defers hybrid detail here.",
+    "do-japanese-people-still-bow-every-day": "Is everyday ojigi still current. This FAQ should only point, not retell.",
+    "do-japanese-people-bow-to-their-friends": "Friend-register nods. Used here only to contrast student/classmate non-handshake."
+  },
+  "angle_verdict": "Remains the foreigner-SWITCH piece. Do not let a revision grow ojigi history, bow-depth charts, or a reprint of Handshakes Happen Too."
+}

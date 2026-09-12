@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Kotatsu vs hallway vs heated toilet seat is the lived winter map.",
+    "Tesaki and ashisaki (手先・足先) is the phrase people actually use.",
+    "Peeling packs in an overheated office at 10 a.m. is a local complaint, not tourism copy."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Teachers forbidding sloppy packs",
+      "problem": "Some schools fuss; not a national rule.",
+      "suggestion": "Keep “some.”"
+    }
+  ]
+}

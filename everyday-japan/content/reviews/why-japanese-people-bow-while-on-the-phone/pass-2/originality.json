@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Motor habit + shop-floor audience is stronger than “Japanese people are polite.”",
+    "Apology-bow when saying no on the line is a specific local supplement.",
+    "Does not clone the handshake-vs-bow article."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Voicemail-smile comparison",
+      "problem": "Helpful, slightly familiar from manners explainers.",
+      "suggestion": "Keep; it earns the leftover-gesture point."
+    }
+  ]
+}

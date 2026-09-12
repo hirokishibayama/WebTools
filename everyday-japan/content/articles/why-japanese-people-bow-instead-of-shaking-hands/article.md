@@ -87,7 +87,7 @@ Respect, in this framework, is often shown through attentiveness: pausing, facin
 
 ## Bowing in Business Culture
 
-Business settings are where visitors most often encounter bowing in a structured form. Meetings may open with bows between participants. Exchanging business cards — *meishi (名刺)* — is typically accompanied by a bow, sometimes a slight one while presenting the card with both hands. Departures from a client's office may involve a final bow at the door.
+Business settings are where visitors most often encounter bowing in a structured form. Meetings may open with bows between participants. Exchanging business cards — *meishi (名刺)* — is typically accompanied by a bow, sometimes a slight one while presenting the card with both hands. The card ritual itself has its own etiquette — covered in [why Japanese people exchange business cards so carefully](/why-japanese-people-exchange-business-cards-so-carefully). Departures from a client's office may involve a final bow at the door.
 
 In Japanese business etiquette, bowing can signal deference without requiring lengthy verbal apology. A sales representative who arrives late may bow before explaining the delay. A manager accepting responsibility for a team error may bow more deeply than colleagues. These gestures do not replace accountability, but they mark that the speaker recognizes the social cost of the situation.
 
@@ -179,7 +179,7 @@ Bowing often accompanies speech, but a bow with *arigatō gozaimasu* or *sumimas
 
 ### Should I bow back when someone bows to me?
 
-Yes, a small bow or nod in return is appropriate in most service and social situations. Match the general depth rather than trying to out-bow the other person.
+Yes, a small bow or nod in return is appropriate in most service and social situations. Match the general depth rather than trying to out-bow the other person. For a dedicated how-to, see [what to do when a Japanese person bows to you](/what-should-you-do-when-a-japanese-person-bows-to-you).
 
 ### How deep should my bow be?
 
@@ -187,7 +187,7 @@ For everyday travel, a slight inclination of the head and shoulders — roughly 
 
 ### Is it rude to shake hands instead of bowing?
 
-No. If you initiate a handshake politely, most Japanese people will respond without offense. Many prefer it when they know you are a visitor.
+No. If you initiate a handshake politely, most Japanese people will respond without offense. Many prefer it when they know you are a visitor. The dedicated account of that switch is [whether Japanese people shake hands with foreigners](/do-japanese-people-shake-hands-with-foreigners).
 
 ### Why do shop staff bow so often?
 

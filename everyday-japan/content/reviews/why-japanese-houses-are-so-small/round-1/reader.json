@@ -1,0 +1,30 @@
+{
+  "reviewer": "reader-experience",
+  "score": 86,
+  "status": "pass",
+  "strengths": [
+    "Listing-photo vs lived-size hook answers the search question in the first screen.",
+    "Short answer up front (land, lots, rules — not tiny-living romance) rewards skimmers.",
+    "Visitor tips and scenarios are concrete: soft bags, 1LDK vs m², suburban recalibration."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Closing — “Search Console keeps hearing”",
+      "problem": "Insider SEO shop talk breaks the magazine contract; a traveler reading for housing expectations hits production jargon and loses the ending.",
+      "suggestion": "Rewrite as a reader-facing size question (e.g. the question visitors keep asking) without naming Search Console."
+    },
+    {
+      "severity": "minor",
+      "location": "Local perspective / tips / FAQ / closing",
+      "problem": "“Not poverty / not minimalism / not a costume” is restated enough that mid-article readers may feel the thesis is finished before the land-and-lots section earns its keep.",
+      "suggestion": "Keep the anti-myth sharp in the short answer and closing; trim one middle restatement."
+    },
+    {
+      "severity": "minor",
+      "location": "Land, Lots, and Why the Footprint Shrinks",
+      "problem": "Kenpei-ritsu / yōseki-ritsu / setback block is dense; some readers will skim, but the WHY needs it.",
+      "suggestion": "Leave the concepts; keep one plain sentence after each term (already mostly done)."
+    }
+  ]
+}

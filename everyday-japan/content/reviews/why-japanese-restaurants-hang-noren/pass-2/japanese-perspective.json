@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Opening sequence lights-register-soup-noren is how small shops actually start.",
+    "Noren-wake as business vocabulary, not visitor bow-to-cotton, is local.",
+    "Faded noren as tired awning is the right flatness."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Malls — fire codes as the lead reason",
+      "problem": "Shopkeepers and regulars would say mall design and hassle, not recite fire law.",
+      "suggestion": "Lead with sightlines and operations."
+    }
+  ]
+}

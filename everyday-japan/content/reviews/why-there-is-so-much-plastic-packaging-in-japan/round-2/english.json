@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Closing is tighter; no clap/condemn flourish",
+    "Plastic gallery / wrapper pile voice remains concrete",
+    "Low AI-stock phrasing"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closing — 'amplified by retail norms, not climate destiny alone'",
+      "problem": "Slightly thesis-heavy echo of the humidity fix.",
+      "suggestion": "Acceptable; optional soft trim on next human pass."
+    }
+  ]
+}

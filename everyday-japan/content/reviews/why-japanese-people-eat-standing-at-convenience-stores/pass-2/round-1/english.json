@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Mechanical sequence (pay, heat, stand, sort, leave) is native and specific.",
+    "Avoids charming-convenience-culture tone; stark fluorescent meal is allowed.",
+    "Close ('finished before the next person needed the same slice of shelf') is concrete."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "a legal, lit, air-conditioned edge",
+      "problem": "'Legal' is a slightly odd adjective for a shelf.",
+      "suggestion": "Lit, indoor, out of the sidewalk flow is enough."
+    }
+  ]
+}

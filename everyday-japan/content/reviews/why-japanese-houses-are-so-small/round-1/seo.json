@@ -1,0 +1,24 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Title and H1 match the Search Console-style query “why are Japanese houses so small.”",
+    "Intro short answer + land/lots section + FAQ cover poverty, earthquakes, apartments vs houses, and “are all homes tiny.”",
+    "Unique remainder vs sister “homes feel different” is stated early and again in FAQ — good intent separation."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "H2 — “Why Japanese Houses Feel Small FAQ”",
+      "problem": "“Feel small” overlaps the sister article’s “feel different” framing and softens the size/footprint intent this URL must own.",
+      "suggestion": "Rename to size-owned wording: “Why Japanese Houses Are Small FAQ” or “Japanese House Size FAQ.”"
+    },
+    {
+      "severity": "minor",
+      "location": "Closing — Search Console mention",
+      "problem": "Meta SEO language does not help searchers and looks odd in SERP-snippet-adjacent closing prose.",
+      "suggestion": "Speak to the visitor question, not the analytics tool."
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Watch item (not a national curfew) is already the thesis.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 1,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 91,
+    "cultural_accuracy": 90,
+    "fact_source": 86,
+    "seo": 92,
+    "english": 88,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "House rules restated / 8–9 p.m. / closer",
+      "problem": "No-curfew is restated; printed hours are building-anecdotal; last line slightly oracular.",
+      "suggestion": "Leave. Do not invent a national hour.",
+      "sources": [
+        "reader-experience",
+        "fact-source",
+        "english-naturalness"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Quiet is thin construction + posted building rules + neighbor timing, not a national curfew."
+  ]
+}

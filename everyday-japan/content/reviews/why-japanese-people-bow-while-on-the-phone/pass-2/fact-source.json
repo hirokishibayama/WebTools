@@ -1,0 +1,35 @@
+{
+  "reviewer": "fact-source",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "No ordinance, no sacred-phone claim.",
+    "Set phrases (kashikomarimashita, osewa ni natte orimasu) are real.",
+    "In-person ojigi and phone bow are correctly same family, different puzzle."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Model employee in the training video is usually inclining",
+      "problem": "Typicality without a cited training manual.",
+      "suggestion": "Keep as “often in hospitality training clips,” not census."
+    },
+    {
+      "severity": "minor",
+      "location": "Some offices still treat standing as taking the call seriously",
+      "problem": "Real in some firms; not universal.",
+      "suggestion": "Already hedged with “some”; leave it."
+    }
+  ],
+  "verified": [
+    "In-person ojigi exists; phone parties cannot see posture on a normal voice call.",
+    "Service phone scripts use set keigo phrases.",
+    "Casual young calls often skip the bow."
+  ],
+  "questionable": [
+    "Training videos typically showing an incline as the model employee.",
+    "Standing up for business calls as still-common office habit."
+  ],
+  "unsupported": [],
+  "needs_source": []
+}

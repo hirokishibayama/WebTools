@@ -1,0 +1,19 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 89,
+  "status": "pass",
+  "strengths": [
+    "Peer drop is not sold as ojigi dying. Sister remainder vs still-bow-every-day holds.",
+    "Genkan is a tiled outdoor/indoor step, not a dirt floor. Over-bowing at a friend’s home is stiff, not a ryokan gag.",
+    "Same-age friends vs acquaintance hedge is in. Club senpai dip stays limited to some sports and traditional clubs.",
+    "Uchi/soto remains interpretation. Nodding stays aizuchi/unazuki, not ojigi."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — keirei",
+      "problem": "Keirei is a manner-training depth label; English readers who look it up may hit a military salute first.",
+      "suggestion": "Optional gloss: a held formal bow, in training-manual language keirei. Not required this round."
+    }
+  ]
+}

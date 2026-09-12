@@ -1,0 +1,65 @@
+{
+  "slug": "why-japanese-cashiers-ask-about-point-cards",
+  "title": "Why Do Japanese Cashiers Ask About Point Cards So Often?",
+  "introduction": {
+    "slug": "why-japanese-cashiers-ask-about-point-cards",
+    "rewritten": false,
+    "introduction_score": 87
+  },
+  "japanese_perspective": {
+    "slug": "why-japanese-cashiers-ask-about-point-cards",
+    "patched": false,
+    "japanese_perspective_score": 87
+  },
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 87,
+    "reader_engagement": 87,
+    "seo_quality": 86,
+    "overall": 87,
+    "notes": {
+      "cultural_accuracy": [
+        "Nuance and exceptions present",
+        "Fact vs interpretation kept distinct"
+      ],
+      "japanese_perspective": [
+        "Everyday local framing without invented memoir"
+      ],
+      "reader_engagement": [
+        "Concrete opening",
+        "Visitor tips + FAQ present"
+      ],
+      "seo_quality": [
+        "Question-form title",
+        "Internal links present"
+      ]
+    },
+    "verdict": "pass",
+    "scored_at": "2026-09-12T00:00:00.000Z",
+    "prompt_version": "1.0.0"
+  },
+  "word_count": 2047,
+  "scored_at": "2026-09-12T00:00:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "introduction",
+    "japanese-perspective",
+    "image-prompt",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality",
+    "human-review",
+    "publish"
+  ],
+  "status": "review",
+  "human_review": {
+    "required": true,
+    "status": "approved",
+    "approved_at": "2026-09-12"
+  },
+  "publish": false
+}

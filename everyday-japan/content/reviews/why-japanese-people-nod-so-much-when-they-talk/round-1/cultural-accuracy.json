@@ -1,0 +1,43 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 72,
+  "status": "revise",
+  "strengths": [
+    "Rejects ‘harmony of the Japanese soul’ and labels frequency/causation as interpretation.",
+    "Exceptions section (annoyance, fatigue, personality, public quiet) prevents an always-nodding nation.",
+    "Hai as multifunctional — here / I heard that / yes — is accurate and visitor-useful.",
+    "Still-photo unazuki vs moving ojigi is a real mix-up; the article is right to separate jobs."
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "The Nod Is Not a Bow — ‘Ojigi is … often from the neck and sometimes from the waist’",
+      "problem": "Eshaku (small greeting bow) already uses the neck. Calling ojigi ‘often from the neck’ blurs the exact contrast this article exists to make: greeting/thanks/apology bows versus mid-turn chin ticks. Unazuki is smaller and timed to someone else’s landings, not a mini-ojigi.",
+      "suggestion": "Define ojigi as greeting/thanks/apology bows (desk to waist). Define unazuki as a small chin drop during the other person’s turn. Do not classify ojigi as a neck nod."
+    },
+    {
+      "severity": "major",
+      "location": "The Nod Is Not a Bow — ‘the nod was traffic control, not a signature’; FAQ business hai",
+      "problem": "The receipt-not-vote frame is too clean for hierarchical talk. A junior nodding through a manager’s outline is often also not-interrupting / not-pushing-back. Stopping the nod is readable as a temperature change. The nod is still not a purchase order — but it is not only ‘the message arrived.’ Visitors who take the slogan literally will misread 部下の相槌.",
+      "suggestion": "Keep ‘not a signed plan.’ Add one hedge: with a senior, the same motion can also mean the listener is staying out of the way. Confirm the decision in a sentence that names who/when/what."
+    },
+    {
+      "severity": "major",
+      "location": "Why the Head Keeps Time — ‘If you wait for a Western-style paragraph break’",
+      "problem": "English speakers backchannel too (mm-hmm, yeah, right). The useful contrast is earlier and more frequent slots, not a West that waits for paragraph breaks. That stereotype otheres English conversation and oversells Japanese uniqueness.",
+      "suggestion": "Say English has backchannels; Japanese landings often come earlier and denser (particles, trailing ne). No ‘Western paragraph’ cartoon."
+    },
+    {
+      "severity": "minor",
+      "location": "Opening — Sō sō. Nobody is voting on the story.",
+      "problem": "そうそう is often affiliative — ‘exactly / I know’ — closer to joining the point than a blank receipt. Using it to prove ‘nobody is voting’ slightly cheats the scene.",
+      "suggestion": "Keep hai / un / ē as the receipt chorus. If sō sō stays, do not claim the table is only doing traffic control."
+    },
+    {
+      "severity": "minor",
+      "location": "Among friends, a tiny head dip at ‘thanks for yesterday’",
+      "problem": "True as a social fact, but it is the friends-bow article’s remainder. Here it re-blurs listening unazuki with a greeting head-dip.",
+      "suggestion": "Cut the in-between. One fence sentence to ojigi is enough; send friends’ greeting dips to that article."
+    }
+  ]
+}

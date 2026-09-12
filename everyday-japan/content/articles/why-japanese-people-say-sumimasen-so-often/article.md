@@ -243,7 +243,7 @@ This is a common spoken contraction. It is slightly more casual, but the basic f
 
 You may also hear other expressions:
 
-- **gomen / gomennasai** for apology
+- **gomen / gomennasai** for apology — part of a wider [apology ecology](/why-japanese-people-say-sorry-so-often) beyond this one word
 - **arigatō / arigatō gozaimasu** for thanks
 - **shitsurei shimasu** when excusing oneself in more formal situations
 - **mōshiwake arimasen** for a stronger formal apology

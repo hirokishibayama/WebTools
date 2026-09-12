@@ -1,0 +1,18 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 90,
+  "status": "pass",
+  "strengths": [
+    "Rural yards, snow-country freeze, combo machines, coin laundry, and facade bans are all on the page.",
+    "Explicitly refuses “Japan loves sunshine / refuses appliances.”",
+    "Pollen and yokushitsu kansōki are treated as logistics, not national character."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“many households watch electricity bills closely”",
+      "problem": "Mild national thrift stereotype; true for some, not a cause by itself.",
+      "suggestion": "Keep cost as one constraint among space and cycle time."
+    }
+  ]
+}

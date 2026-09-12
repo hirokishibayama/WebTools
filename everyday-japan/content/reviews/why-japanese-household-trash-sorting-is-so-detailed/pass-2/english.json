@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Calendar, sticker, crow net, Airbnb closet — concrete",
+    "Avoids ‘Japan is uniquely tidy’ stock lines"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Closer",
+      "problem": "‘Meeting a local truck’ is sharp; ‘the other problem’ slightly insider.",
+      "suggestion": "Fine for series readers."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "reviewer": "fact-source",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "No invented percentages",
+    "Meiwaku, register ladder, and omatase match ordinary usage",
+    "Legal-fault claims stay hedged",
+    "Business-manner claim is now “common teaching,” not an unnamed corpus of guides",
+    "Wagatsuma (1986) and Maddux et al. (2011) remain real papers used as meaning background"
+  ],
+  "verified": [
+    "Meiwaku / meiwaku o kakeru as inconvenience and imposition",
+    "Register ladder: warui / gomen / gomennasai; sumimasen; mōshiwake arimasen / gozaimasen",
+    "Omatase itashimashita as standard wait language",
+    "Maddux, Kim, Okumura, and Brett (2011); Wagatsuma and Rosett (1986)"
+  ],
+  "questionable": [],
+  "unsupported": [],
+  "needs_source": [
+    "“Many speakers do not even file [omatase] as an apology” is lived-practice interpretation, not a survey",
+    "Academic papers still have no sources section for follow-up"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Automatic Grease — omatase “not even file it as an apology”; Meiwaku — Wagatsuma/Maddux",
+      "problem": "The omatase gloss is a fair hedge but is new interpretive wording. The papers are still named without a visitor-facing sources list.",
+      "suggestion": "Keep the hedge. Optional sources list from research.md if packaging continues—no new claims."
+    }
+  ]
+}

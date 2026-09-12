@@ -1,0 +1,61 @@
+{
+  "verdict": "pass",
+  "claims_checked": [
+    {
+      "claim": "No law requires a visitor to bow back.",
+      "status": "supported",
+      "note": "Ordinary social practice, not statute."
+    },
+    {
+      "claim": "Shop and hotel bows are often workplace training or scripts.",
+      "status": "supported",
+      "note": "接客 aisatsu practice; intensity varies by workplace."
+    },
+    {
+      "claim": "Not bowing back in a shop is usually uneventful.",
+      "status": "supported",
+      "note": "Staff continue; Japanese customers often reply with only a murmur or tiny nod."
+    },
+    {
+      "claim": "Hosts may feel awkward if a visitor freezes.",
+      "status": "supported",
+      "note": "Greeting turn hangs; not framed as a tourist exam."
+    },
+    {
+      "claim": "Over-bowing can raise formality and prompt a matching deeper bow.",
+      "status": "interpretation-flagged",
+      "note": "Presented as social dynamic, not a rulebook."
+    },
+    {
+      "claim": "A visitor nod at an everyday apology is not a legal admission of blame.",
+      "status": "supported",
+      "note": "Everyday shop/hotel apology ≠ courtroom or waiver."
+    },
+    {
+      "claim": "Some Japanese people greet foreigners with a bow and an offered hand.",
+      "status": "supported",
+      "note": "Protocol: take the hand; mixed-greeting remainder on sister slug."
+    },
+    {
+      "claim": "Never make eye contact while bowing.",
+      "status": "false-stereotype",
+      "note": "Article rejects the myth; facing the person is ordinary."
+    },
+    {
+      "claim": "Visitors must hit specific bowing angles.",
+      "status": "false-stereotype",
+      "note": "Training categories exist; not visitor homework or law."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid Japanese people always/never",
+    "Note shop vs host vs apology vs hybrid handshake",
+    "Do not treat service scripts as personal tests"
+  ],
+  "notes": [
+    "Remainder is how-to-respond; do not expand into ojigi history",
+    "No unsourced exact percentages",
+    "Web verification 2026-08-17: Kita & Ide 2007 (Journal of Pragmatics) and Maynard aizuchi literature support directional backchannel frequency without treating sample ratios as a census; Japanese business-manner sources (会釈約15° / 敬礼約30° / 最敬礼約45°) confirm training categories, not law; Plaza Homes / Japanese business etiquette guides confirm some Japanese people offer a handshake to foreigners; Ide 1998 and Maddux et al. 2011 support apology-as-relationship/remorse rather than always blame. Human review approved for publish."
+  ],
+  "status": "published"
+}

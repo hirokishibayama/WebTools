@@ -1,0 +1,54 @@
+{
+  "round": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0 after revision; all skills ≥80",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 5,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 88,
+    "fact_source": 88,
+    "seo": 92,
+    "english": 90,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Locals — pull a tab",
+      "problem": "Residual pull-tab mention in childhood paragraph.",
+      "suggestion": "Optional trim on human pass.",
+      "sources": ["reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Younger shoppers / urban chains",
+      "problem": "Slightly neat demographic hedge.",
+      "suggestion": "Leave or soften wording.",
+      "sources": ["japanese-perspective"]
+    },
+    {
+      "severity": "minor",
+      "location": "Policy — recycling frameworks",
+      "problem": "Frameworks unnamed beyond 2022 act.",
+      "suggestion": "Optional Containers and Packaging Recycling Law; no rates.",
+      "sources": ["fact-source"]
+    },
+    {
+      "severity": "minor",
+      "location": "Closing Insight",
+      "problem": "Retail-norms / climate-destiny line echoes the humidity fix.",
+      "suggestion": "Optional soft trim.",
+      "sources": ["english-naturalness"]
+    },
+    {
+      "severity": "minor",
+      "location": "Overall structure",
+      "problem": "Series skeleton still parallels careful-packaging sister.",
+      "suggestion": "Acceptable while volume remainder holds.",
+      "sources": ["editorial-originality"]
+    }
+  ]
+}

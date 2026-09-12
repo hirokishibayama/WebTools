@@ -1,0 +1,60 @@
+{
+  "round": 1,
+  "pass": 2,
+  "slug": "why-japanese-restaurants-hang-noren",
+  "title": "Why Japanese Restaurants Hang Noren",
+  "overall_score": 82,
+  "skill_scores": {
+    "reader": 82,
+    "japanese_perspective": 88,
+    "cultural_accuracy": 78,
+    "fact_source": 76,
+    "seo": 91,
+    "english": 86,
+    "originality": 86
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Short answer — kitchen smell control vs later fan paragraph",
+      "problem": "Lede lists odor control as a job; body says fans do the work and scientific claims are a stretch.",
+      "suggestion": "Drop smell from the job bundle; keep shade and a partial screen as side effects.",
+      "sources": [
+        "reader-experience",
+        "cultural-accuracy",
+        "fact-source"
+      ]
+    },
+    {
+      "severity": "major",
+      "location": "Malls — fire codes / HVAC as lead reason",
+      "problem": "Unsourced causal claim; locals would cite design and hassle first.",
+      "suggestion": "Hedge: sightlines, housekeeping, building rules—not fire law as primary.",
+      "sources": [
+        "fact-source",
+        "japanese-perspective"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Visitor tips — “a hours sign”",
+      "problem": "Grammar.",
+      "suggestion": "an hours sign.",
+      "sources": [
+        "english-naturalness",
+        "reader-experience"
+      ]
+    }
+  ],
+  "critical_count": 0,
+  "major_count": 2,
+  "minor_count": 1,
+  "needs_revision": true,
+  "revision_reason": "critical = 0 but major = 2 (threshold major ≥ 2).",
+  "priority_notes": [
+    "Cultural accuracy and fact-source veto a clean PASS until smell and fire-code claims are patched.",
+    "SEO must not drive a rewrite."
+  ],
+  "existing_articles_count": 45,
+  "scored_at": "2026-08-16T14:45:00+09:00"
+}

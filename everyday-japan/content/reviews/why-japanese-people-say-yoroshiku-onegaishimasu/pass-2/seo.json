@@ -1,0 +1,10 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 92,
+  "status": "pass",
+  "strengths": [
+    "Title is the query people type",
+    "FAQ: literal meaning, untranslatable?, please?, sumimasen?, must I?, pushy?, every email?"
+  ],
+  "issues": []
+}

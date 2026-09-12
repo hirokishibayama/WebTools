@@ -1,0 +1,21 @@
+{
+  "reviewer": "fact-source",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "March 2023 personal-choice and May 2023 Category 5 claims remain accurate and once-dated.",
+    "Soft recommendations scoped with ‘Materials around the 2023 change.’",
+    "Still refuses invented national percentages."
+  ],
+  "verified": [
+    "Everyday mask use left largely to individual judgment from 13 March 2023.",
+    "COVID-19 reclassified as Category 5 on 8 May 2023.",
+    "Facilities may set premises rules; soft situational recommendations around the 2023 change."
+  ],
+  "questionable": [],
+  "unsupported": [
+    "National percentage of remaining mask wearers (correctly declined)."
+  ],
+  "needs_source": [],
+  "issues": []
+}

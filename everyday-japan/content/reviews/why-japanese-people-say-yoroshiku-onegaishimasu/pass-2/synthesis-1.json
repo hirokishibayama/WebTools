@@ -1,0 +1,44 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=1 (<2). Watch item (not magic untranslatable) is already the thesis.",
+  "critical_count": 0,
+  "major_count": 1,
+  "minor_count": 1,
+  "skill_scores": {
+    "reader": 91,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 84,
+    "fact_source": 86,
+    "seo": 92,
+    "english": 90,
+    "originality": 91
+  },
+  "aggregated_issues": [
+    {
+      "severity": "major",
+      "location": "Lede — ‘offers it back’",
+      "problem": "Opener is a request for favorable treatment; reciprocity is typically the reply, not automatic two-way offering.",
+      "suggestion": "Optional later line edit. Do not trigger a full rewrite (major=1).",
+      "sources": [
+        "cultural-accuracy",
+        "fact-source",
+        "english-naturalness"
+      ]
+    },
+    {
+      "severity": "minor",
+      "location": "Packaging of the self",
+      "problem": "Hedged wrapping comparison.",
+      "suggestion": "Do not grow.",
+      "sources": [
+        "japanese-perspective",
+        "cultural-accuracy"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Yoroshiku is a relational closer with a job, not an untranslatable soul."
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "round": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0 after revision-1. Remaining items are minor hedges and density notes.",
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 91,
+    "fact_source": 88,
+    "seo": 91,
+    "english": 90,
+    "originality": 90
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Land price international comparison / mid zoning density",
+      "problem": "Qualitative land comparison and dense BCR/FAR block remain; not false, just heavy.",
+      "suggestion": "Leave; do not invent numbers.",
+      "sources": ["fact-source", "reader-experience"]
+    },
+    {
+      "severity": "minor",
+      "location": "Quiet nights / balcony habit cousins",
+      "problem": "Brief cross-links still touch sister territories.",
+      "suggestion": "Keep one sentence each; size thesis already protected.",
+      "sources": ["japanese-perspective", "editorial-originality"]
+    }
+  ],
+  "priority_notes": [
+    "Round-1 majors (Search Console closer; Feel Small FAQ) resolved.",
+    "Overall score supports PASS; status stays review (no publish)."
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Concrete objects (slip, hatch, cooled label, wheelie in the aisle).",
+    "Closing ('black cat is a famous face, not the network') lands the watch item in natural prose."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "None of this is “loving delivery.”",
+      "problem": "Straw-man negation is slightly editorial.",
+      "suggestion": "The empty-house problem already killed the romance."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "japanese-perspective",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "Flyer prices, private-brand pads, hopping Welcia/Sundrug, Tuesday carts: household replenishment, not wellness tourism.",
+    "A local can visit twice a week without speaking to the pharmacist.",
+    "Independent neighborhood pharmacy still exists and is named as the other drugstore."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Customers learn which questions go to which vest color",
+      "problem": "Vest color as the cue is more store-specific than universal; locals more often look for 薬剤師/登録販売者 signs or the window.",
+      "suggestion": "Prefer counter/window over vest-color folklore."
+    }
+  ]
+}

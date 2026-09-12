@@ -1,0 +1,31 @@
+{
+  "reviewer": "reader-experience",
+  "score": 77,
+  "status": "revise",
+  "strengths": [
+    "Hotel-pillow hook is concrete and immediately answers why a visitor would care",
+    "The remainder promise (ladder, English sorry, when people do not apologize) is stated early and is worth finishing for",
+    "Visitor tips are usable in Japan without asking travelers to perform guilt",
+    "“When Japanese People Do Not Apologize” is the aha that prevents a one-note guilt essay"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Intro short answer + “What Visitors Hear as Constant Guilt” + “Automatic Grease, Not Self-Hatred”",
+      "problem": "The grease-versus-guilt thesis is fully delivered in the intro, then restated almost wholesale in the next two sections before meiwaku, the register ladder, hotel English, and non-apology arrive. A traveler who already got the short answer has little new reason to stay through the first third.",
+      "suggestion": "Keep the intro payoff short. Let section 1 be only the visitor’s English-collapse ear. Let section 2 add local texture that is not another “not self-hatred” paragraph. Move meiwaku and the ladder up so the ecology remainder is the mid-article reason to continue."
+    },
+    {
+      "severity": "minor",
+      "location": "Opening remainder paragraph + first two sections’ internal links",
+      "problem": "Sumimasen pointer, bow link, soft-no, daijōbu, and queue arrive before the ecology is taught. It reads like a cluster sitemap.",
+      "suggestion": "Keep the sumimasen boundary in the intro. Park other cross-links until the scene that actually needs them."
+    },
+    {
+      "severity": "minor",
+      "location": "“Fact vs interpretation” labels (four times)",
+      "problem": "The labels are editorially honest but interrupt magazine pace; they teach the reader to grade the essay instead of staying in the scene.",
+      "suggestion": "Keep the hedges in prose. Drop or cut to one label so the distinction still lands without a worksheet feel."
+    }
+  ]
+}

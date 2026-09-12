@@ -1,0 +1,29 @@
+{
+  "reviewer": "fact-source",
+  "score": 88,
+  "status": "pass",
+  "strengths": [
+    "No invented percentages or legal mandates.",
+    "Training and manager lines hedged after revision.",
+    "Remainder claims still match research / fact-check observation level."
+  ],
+  "verified": [
+    "Entry irasshaimase + dip common in many retail settings, not universal.",
+    "No law requires the greeting.",
+    "Customers often do not bow back.",
+    "Shops skip or shrink under casual / rush / indie conditions."
+  ],
+  "questionable": [
+    "Manager correction frequency vs degree-measuring remains anecdotal typicality (now hedged)."
+  ],
+  "unsupported": [],
+  "needs_source": [],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Manager / training-clip sentences",
+      "problem": "Still not cited; acceptable as everyday retail observation with hedge.",
+      "suggestion": "Leave; never invent a named 2026 manual quote."
+    }
+  ]
+}

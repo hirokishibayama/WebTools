@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title and intro match volume / 'why so much plastic' intent, not gift aesthetics",
+    "FAQ covers wrap reason, waste debate, reduction, disposal, difference from careful packaging",
+    "Cross-link to careful packaging captures related searches without keyword stuffing"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "The Question Behind the Trays and Film",
+      "problem": "Brief aesthetic mood is useful for disambiguation but slightly delays the volume answer.",
+      "suggestion": "Keep one short contrast paragraph; do not expand gift-presentation material."
+    }
+  ]
+}

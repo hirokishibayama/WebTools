@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Not a Wikipedia clone of ‘bikes may use sidewalks if signed.’ The stolen-third-lane frame is the series value.",
+    "Bell as ‘I’m here’ vs heard as a command is a concrete mismatch readers do not get from a traffic pamphlet.",
+    "Share-cycle docks helping the ends of a trip but not the middle sidewalk is a sharp observation."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Eat-while-walking / queueing sibling links",
+      "problem": "Correct-only series glue in places.",
+      "suggestion": "Keep no-sidewalks; drop eat-walking if it only exists to link."
+    }
+  ]
+}

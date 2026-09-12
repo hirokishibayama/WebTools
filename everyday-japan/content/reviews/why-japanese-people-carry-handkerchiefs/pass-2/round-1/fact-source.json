@@ -1,0 +1,38 @@
+{
+  "reviewer": "fact-source",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Many public restrooms lack paper towels—ordinary observation, not a fake statistic.",
+    "School lists including handkerchief and tissues are a real packing-list pattern.",
+    "No invented percentage of carriers.",
+    "Toilet-paper-as-hand-towel civic warning is practical, not a cited plumbing study—and not presented as one."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "COVID-era dryer removal",
+      "problem": "Directionally attested in some facilities; causation and scale are unspecified. Draft already says do not assume a national restroom standard.",
+      "suggestion": "Keep ‘some places / year / building.’ Do not add a ministry rule."
+    },
+    {
+      "severity": "minor",
+      "location": "Teachers still check",
+      "problem": "Anecdotal-institutional; hedged with ‘some.’",
+      "suggestion": "Leave hedged; do not add a curriculum citation you do not have."
+    }
+  ],
+  "verified": [
+    "Paper towels are often absent in Japanese public restrooms; dryers are uneven.",
+    "Hankachi, tenugui, and oshibori are different objects.",
+    "Elementary packing lists commonly include a handkerchief and tissues."
+  ],
+  "questionable": [
+    "COVID as a cause of dryer removal/switching: some buildings yes; not a sourced national policy in this draft.",
+    "Teacher bag checks as a current widespread practice (hedged as some classes)."
+  ],
+  "unsupported": [],
+  "needs_source": [
+    "Any national share of restrooms without paper, or a named COVID notice on jet dryers, would need a citation."
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Arrow as substitute for width is the editorial idea",
+    "Getting lost as design output, not hostility",
+    "Delivery drivers as expert users and main obstruction"
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Apartment thin-wall link",
+      "problem": "Sister-article rhyme; not how locals talk about arrows.",
+      "suggestion": "Do not expand."
+    }
+  ]
+}

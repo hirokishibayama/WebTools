@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "overall_score": 88,
+  "critical_issues": [],
+  "major_issues": [
+    {
+      "severity": "major",
+      "location": "Texting Is Fine — drivers and conductors",
+      "problem": "Staff ‘calls’ over-maps radio/PA as passenger-style phone calls.",
+      "suggestion": "Optional rewrite to radio/announcements; not a revision trigger alone."
+    }
+  ],
+  "minor_issues": [
+    {
+      "severity": "minor",
+      "location": "Arrest wording / women-only cars",
+      "problem": "Theatrical ceiling and slight off-intent aside.",
+      "suggestion": "Optional polish."
+    }
+  ],
+  "revision_rounds": 0,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 91,
+    "cultural_accuracy": 90,
+    "fact_source": 85,
+    "seo": 92,
+    "english": 89,
+    "originality": 88
+  },
+  "final_summary": "PASS without revision this pass. Texting vs voice, manners vs law, and priority-seat sticker-reading are in place. Top leftover issue is crew ‘calls’ vs operational radio. Publishable with optional wording fix.",
+  "slug": "why-japanese-people-rarely-talk-on-the-phone-on-trains",
+  "title": "Why Japanese People Rarely Talk on the Phone on Trains",
+  "scored_at": "2026-08-16T14:45:00+09:00",
+  "pass": 2
+}

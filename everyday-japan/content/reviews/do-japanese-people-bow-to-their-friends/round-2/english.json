@@ -1,0 +1,24 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "The ungrammatical parents sentence is fixed. Hinge now has one job (the genkan).",
+    "Still not stock AI Japan copy. Scenes stay concrete: kit bags, spare key, language café.",
+    "Tips and FAQ read as spoken advice rather than editor jargon."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Actually Seeing — large calibration would mark distance you are not supposed to mark",
+      "problem": "Double “mark” is clumsy.",
+      "suggestion": "Optional: a large calibration would advertise a distance the friendship is not supposed to keep."
+    },
+    {
+      "severity": "minor",
+      "location": "Students after club — waist folds",
+      "problem": "“Waist folds” is an odd stand-in for bows.",
+      "suggestion": "Optional: almost no waist bows."
+    }
+  ]
+}

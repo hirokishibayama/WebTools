@@ -1,0 +1,33 @@
+{
+  "round": 1,
+  "pass": 2,
+  "revision_required": false,
+  "reason": "critical=0, major=0. Watch item (not everyone) is already structural.",
+  "critical_count": 0,
+  "major_count": 0,
+  "minor_count": 1,
+  "skill_scores": {
+    "reader": 90,
+    "japanese_perspective": 90,
+    "cultural_accuracy": 90,
+    "fact_source": 86,
+    "seo": 91,
+    "english": 89,
+    "originality": 88
+  },
+  "aggregated_issues": [
+    {
+      "severity": "minor",
+      "location": "Packaging of the body",
+      "problem": "Already caveated comparison to wrapping.",
+      "suggestion": "Do not expand.",
+      "sources": [
+        "cultural-accuracy",
+        "editorial-originality"
+      ]
+    }
+  ],
+  "priority_notes": [
+    "Umbrellas are a peak-hour sample, not a census."
+  ]
+}

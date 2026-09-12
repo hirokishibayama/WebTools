@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Clerk, ramen owner, teenager on a bicycle are distinct cameras.",
+    "Avoids “Japan is a country where” and sacred-phone wonder.",
+    "“Leftover posture, not a second ritual” is a clean close."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Honesty requires the other footage”",
+      "problem": "House formula.",
+      "suggestion": "A plain “the other footage” is enough."
+    }
+  ]
+}

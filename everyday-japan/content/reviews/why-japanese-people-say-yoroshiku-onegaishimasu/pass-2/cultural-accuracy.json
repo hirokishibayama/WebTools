@@ -1,0 +1,24 @@
+{
+  "reviewer": "cultural-accuracy",
+  "score": 84,
+  "status": "pass",
+  "strengths": [
+    "Explicitly rejects untranslatable-magic tourism copy",
+    "Not uniquely Japanese as ‘only Japan has closing formulas’",
+    "Limits: friends, young chat, nightlife, customer-service scripts"
+  ],
+  "issues": [
+    {
+      "severity": "major",
+      "location": "Lede — ‘offers it back’",
+      "problem": "The phrase is mainly a request for favorable treatment of what follows. Reciprocity is usually the reply こちらこそよろしくお願いします, not built into the first utterance.",
+      "suggestion": "Ask for decent future treatment; do not make the opener automatically two-way."
+    },
+    {
+      "severity": "minor",
+      "location": "Packaging of the self",
+      "problem": "Hedged wrapping mystique.",
+      "suggestion": "Do not grow."
+    }
+  ]
+}

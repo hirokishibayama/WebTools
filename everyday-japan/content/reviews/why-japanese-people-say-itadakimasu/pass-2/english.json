@@ -1,0 +1,18 @@
+{
+  "reviewer": "english-naturalness",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "“Let’s eat” with thanks folded in is native, not translationese for I-humbly-receive.",
+    "Soup-gets-cold close is concrete.",
+    "Bless-you comparison deflates theology without sneering."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "“Honesty requires the messy usage”",
+      "problem": "House formula.",
+      "suggestion": "A shorter turn into exceptions is enough."
+    }
+  ]
+}

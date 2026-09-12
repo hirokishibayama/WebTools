@@ -1,0 +1,25 @@
+{
+  "reviewer": "editorial-originality",
+  "score": 85,
+  "status": "pass",
+  "strengths": [
+    "Unique remainder is actually unique: 2020s still / who / where — persistence plus casualization — not a second ojigi history.",
+    "Sampling error (travelers live in paid service space; locals also live in unpaid rooms) is the piece’s own insight.",
+    "Remote work, video-call optional audience, casual brand voice, and industry-over-age are 2020s texture the origin article does not own.",
+    "Friends, phone-bow, and handshake-with-foreigners are pointed at, not cloned. Existing published set (46 in articles/) does not already answer “still every day?” as the headline."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Why Daily Bows Persist — “cannot shake every hand / a bow scales”",
+      "problem": "Retells the origin article’s non-contact advantage. This URL’s job is whether the default is still daily, not why bowing beat the handshake.",
+      "suggestion": "One line: the jobs still exist. Link the origin piece for the rest."
+    },
+    {
+      "severity": "minor",
+      "location": "What Visitors Are Seeing + Ordinary as Thank You — school vs home vs friends",
+      "problem": "Necessary to answer “every day,” but the homeroom-versus-charger split is already the friends article’s classroom. Risk is recap, not theft.",
+      "suggestion": "Keep it short; the friends link already does the right job. Do not grow this into another peer-drop essay."
+    }
+  ]
+}

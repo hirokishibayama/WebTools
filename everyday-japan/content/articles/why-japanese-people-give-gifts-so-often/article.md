@@ -127,7 +127,7 @@ Hospital visits and funerals are different channels. Do not mix them.
 
 **If invited to a home, bring a small shareable food item.** Fruit, sweets, or a boxed snack from a proper shop. Avoid anything that needs immediate cooking unless you know the kitchen.
 
-**If you traveled, workplace-style *omiyage* is optional for you as a short-term visitor.** If you sit in an office for weeks, ask a colleague whether people do it. Copy the local scale.
+**If you traveled, workplace-style *omiyage* is optional for you as a short-term visitor.** If you sit in an office for weeks, ask a colleague whether people do it. Copy the local scale. Station kiosks and [department-store basement food halls (depachika)](/why-japanese-department-stores-have-depachika) are classic places locals buy those shareable boxes.
 
 **Keep receipts of obligation small.** A modest gift is easier for everyone.
 

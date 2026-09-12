@@ -1,0 +1,24 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "Title and intro match ‘still after COVID’ intent; sister link clarifies cluster roles.",
+    "FAQ covers requirement, drop after peak, trains vs parks, pollen, tourists, rudeness.",
+    "Keywords sit naturally; no stuffing."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "H2 An Optional Tool Again — Both Choices Are Ordinary",
+      "problem": "Literary H2 is on-brand but slightly soft for people scanning for ‘required or not.’",
+      "suggestion": "Optional polish only; FAQ already catches the requirement query."
+    },
+    {
+      "severity": "minor",
+      "location": "Meta description ‘when people stopped’",
+      "problem": "Body answers with policy dates and uneven decline, not a single stop month — slight description stretch.",
+      "suggestion": "Keep description if dates stay prominent in the first section."
+    }
+  ]
+}

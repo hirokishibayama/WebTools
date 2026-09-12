@@ -1,0 +1,25 @@
+{
+  "reviewer": "reader-experience",
+  "score": 87,
+  "status": "pass",
+  "strengths": [
+    "Hotel-desk hook makes freeze vs over-bow visible before the question is asked.",
+    "Short answer is usable on the sidewalk: pause, face, match, smile-and-nod, take a hand.",
+    "Shop vs host, missed-bow consequences, and the train-staff ‘not you’ beat give reasons to finish.",
+    "Scenarios (konbini, desk, doorway, apology, hybrid, train) are easy to replay in Japan."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "A Protocol You Can Use Without Rehearsing + handshake beats",
+      "problem": "The recap restates pause/face/match and the offered-hand rule already given in the intro, matching section, and scenarios. A how-to needs a card; the handshake half is the part that starts to feel like a second article.",
+      "suggestion": "Keep the recap short. One sentence plus the sister link is enough for the hybrid; spend the card on freeze, shop vs host, and ‘if you missed it, let it go.’"
+    },
+    {
+      "severity": "minor",
+      "location": "Short answer: ‘a receipt, not a performance’",
+      "problem": "Receipt as metaphor is the article’s best frame, but it is slightly foggy on first read next to actual shop receipts later in the cluster.",
+      "suggestion": "The following sentence already unpacks it. Leave the metaphor; do not pile more ‘receipt’ lines into the apology scene."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "reviewer": "seo-search-intent",
+  "score": 91,
+  "status": "pass",
+  "strengths": [
+    "FAQ H2 now owns “Are Small” size intent, not “Feel Small.”",
+    "Title/intro/FAQ still match why-houses-are-so-small queries.",
+    "Sister-article unique remainder remains explicit."
+  ],
+  "issues": [
+    {
+      "severity": "minor",
+      "location": "Internal habit links",
+      "problem": "Shoes/laundry/quiet links are useful but must stay short.",
+      "suggestion": "Already one-sentence each; no SEO rewrite."
+    }
+  ]
+}
