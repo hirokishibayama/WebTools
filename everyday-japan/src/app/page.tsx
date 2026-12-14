@@ -80,6 +80,9 @@ export default function HomePage() {
       <footer className="site-footer">
         <p>© {new Date().getFullYear()} Everyday Japan</p>
         <SisterSiteLinks variant="footer" />
+        <p className="footer-legal">
+          <Link href="/privacy">Privacy Policy</Link>
+        </p>
       </footer>
     </>
   );

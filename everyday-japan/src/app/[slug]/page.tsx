@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { compileMDX } from "next-mdx-remote/rsc";
 import { SisterSiteLinks } from "@/components/SisterSiteLinks";
+import { AdSlot } from "@/components/ads/AdSlot";
 import { getArticle, listArticleSlugs } from "@/lib/articles";
 import { getRelatedToolsForArticle } from "@/lib/cross-links";
 
@@ -101,6 +102,7 @@ export default async function ArticlePage({
             <p className="mb-4 text-sm text-[var(--muted)]">Status: {article.meta.status} (preview)</p>
           )}
           <div className="article-content">{content}</div>
+          <AdSlot slot="in-article" />
           <footer className="article-footer">
             <p>
               {article.meta.status === "published" ? "Published" : "Updated"}{" "}
@@ -114,6 +116,8 @@ export default async function ArticlePage({
             <Link href="/">← Back to Everyday Japan</Link>
           </footer>
 
+          <AdSlot slot="bottom" />
+
           <SisterSiteLinks
             items={relatedTools}
             title="Useful tools while reading"
@@ -125,6 +129,9 @@ export default async function ArticlePage({
       <footer className="site-footer">
         <p>© {new Date().getFullYear()} Everyday Japan</p>
         <SisterSiteLinks variant="footer" />
+        <p className="footer-legal">
+          <Link href="/privacy">Privacy Policy</Link>
+        </p>
       </footer>
 
       <script

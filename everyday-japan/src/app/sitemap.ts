@@ -19,6 +19,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1,
     },
+    {
+      url: `${siteUrl}/privacy`,
+      lastModified: new Date("2026-12-14T00:00:00Z"),
+      changeFrequency: "yearly" as const,
+      priority: 0.2,
+    },
     ...getPublishedArticles().map((article) => ({
       url: `${siteUrl}/${article.slug}`,
       lastModified: new Date(`${article.updated_at}T00:00:00Z`),
