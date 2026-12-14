@@ -4,6 +4,9 @@ import { zenkakuHankakuConfig } from "@/tools/zenkaku-hankaku/config";
 import { pdfCompressConfig } from "@/tools/pdf-compress/config";
 import { imageCompressConfig } from "@/tools/image-compress/config";
 import { aiProofreadConfig } from "@/tools/ai-proofread/config";
+import { warekiSeirekiConfig } from "@/tools/wareki-seireki/config";
+import { nissuKeisanConfig } from "@/tools/nissu-keisan/config";
+import { shohizeiKeisanConfig } from "@/tools/shohizei-keisan/config";
 
 /**
  * Central tool registry.
@@ -30,6 +33,18 @@ export const tools: ToolDefinition[] = [
   {
     ...aiProofreadConfig,
     loadComponent: () => import("@/tools/ai-proofread/component"),
+  },
+  {
+    ...warekiSeirekiConfig,
+    loadComponent: () => import("@/tools/wareki-seireki/component"),
+  },
+  {
+    ...nissuKeisanConfig,
+    loadComponent: () => import("@/tools/nissu-keisan/component"),
+  },
+  {
+    ...shohizeiKeisanConfig,
+    loadComponent: () => import("@/tools/shohizei-keisan/component"),
   },
 ];
 

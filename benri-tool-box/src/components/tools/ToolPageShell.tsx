@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import type { ToolDefinition } from "@/tools/types";
 import { getRelatedTools } from "@/tools/registry";
+import { getGuidesForTool } from "@/guides";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { ToolCard } from "@/components/tools/ToolCard";
 
@@ -12,6 +13,7 @@ type ToolPageShellProps = {
 
 export function ToolPageShell({ tool, children }: ToolPageShellProps) {
   const related = getRelatedTools(tool.slug);
+  const guides = getGuidesForTool(tool.slug);
 
   return (
     <div className="space-y-10 py-8 sm:py-10">
@@ -58,6 +60,24 @@ export function ToolPageShell({ tool, children }: ToolPageShellProps) {
           ))}
         </ol>
       </section>
+
+      {guides.length > 0 && (
+        <section className="space-y-3">
+          <h2 className="text-xl font-semibold">くわしい解説</h2>
+          <ul className="space-y-2">
+            {guides.map((guide) => (
+              <li key={guide.slug}>
+                <Link
+                  href={`/guides/${guide.slug}`}
+                  className="text-[var(--color-accent)] underline-offset-4 hover:underline"
+                >
+                  {guide.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="space-y-4">
         <h2 className="text-xl font-semibold">よくある質問</h2>

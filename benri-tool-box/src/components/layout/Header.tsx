@@ -12,6 +12,9 @@ export function Header() {
           <Link href="/tools" className="transition-colors hover:text-[var(--color-text)]">
             ツール一覧
           </Link>
+          <Link href="/guides" className="transition-colors hover:text-[var(--color-text)]">
+            使い方ガイド
+          </Link>
         </nav>
       </div>
     </header>
