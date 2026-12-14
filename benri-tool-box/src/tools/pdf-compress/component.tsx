@@ -16,7 +16,7 @@ const STRINGS = {
     original: "元サイズ",
     compressed: "圧縮後",
     reduction: "削減率",
-    noChange: t.noChange,
+    noChange: "0%（変化なし）",
     note: "※ ブラウザ内再保存による圧縮です。画像が多いPDFでは削減幅が小さい場合があります。",
     download: "圧縮PDFをダウンロード",
   },
