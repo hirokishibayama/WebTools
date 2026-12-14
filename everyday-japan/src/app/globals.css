@@ -314,3 +314,29 @@ a {
     line-height: 1.72;
   }
 }
+
+.footer-legal {
+  margin-top: 10px;
+}
+
+.footer-legal a {
+  color: var(--muted);
+  text-decoration: underline;
+}
+
+.ad-slot {
+  width: 100%;
+  margin: 36px 0;
+  min-height: 90px;
+  overflow: hidden;
+}
+
+.ad-slot--placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed var(--line);
+  color: var(--muted);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+}

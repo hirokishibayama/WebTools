@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { AdSenseScript } from "@/components/ads/AdSenseScript";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
@@ -24,7 +25,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen antialiased">{children}</body>
+      <body className="min-h-screen antialiased">
+        {children}
+        <AdSenseScript />
+      </body>
     </html>
   );
 }
