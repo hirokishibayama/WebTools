@@ -4,6 +4,7 @@ import { Container } from "@/components/layout/Container";
 import { ToolPageShell } from "@/components/tools/ToolPageShell";
 import { ToolRunner } from "@/components/tools/ToolRunner";
 import { getAllSlugs, getToolBySlug } from "@/tools/registry";
+import { hasEnglishVersion } from "@/tools/en";
 
 type PageProps = {
   params: Promise<{ slug: string }>;
@@ -22,6 +23,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: tool.seo.title,
     description: tool.seo.description,
     keywords: tool.keywords,
+    alternates: hasEnglishVersion(slug)
+      ? {
+          canonical: `/tools/${slug}`,
+          languages: { ja: `/tools/${slug}`, en: `/en/tools/${slug}` },
+        }
+      : undefined,
     openGraph: {
       title: tool.seo.title,
       description: tool.seo.description,

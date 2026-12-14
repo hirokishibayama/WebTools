@@ -1,13 +1,15 @@
 "use client";
 
 import { lazy, Suspense, useMemo } from "react";
+import type { Locale } from "@/lib/i18n";
 import { getToolBySlug } from "@/tools/registry";
 
 type ToolRunnerProps = {
   slug: string;
+  locale?: Locale;
 };
 
-export function ToolRunner({ slug }: ToolRunnerProps) {
+export function ToolRunner({ slug, locale = "ja" }: ToolRunnerProps) {
   const tool = getToolBySlug(slug);
 
   const ToolComponent = useMemo(() => {
@@ -16,18 +18,22 @@ export function ToolRunner({ slug }: ToolRunnerProps) {
   }, [tool]);
 
   if (!tool || !ToolComponent) {
-    return <p className="text-sm text-red-600">ツールが見つかりません。</p>;
+    return (
+      <p className="text-sm text-red-600">
+        {locale === "en" ? "Tool not found." : "ツールが見つかりません。"}
+      </p>
+    );
   }
 
   return (
     <Suspense
       fallback={
         <div className="flex min-h-[200px] items-center justify-center text-sm text-[var(--color-muted)]">
-          ツールを読み込み中...
+          {locale === "en" ? "Loading tool…" : "ツールを読み込み中..."}
         </div>
       }
     >
-      <ToolComponent />
+      <ToolComponent locale={locale} />
     </Suspense>
   );
 }

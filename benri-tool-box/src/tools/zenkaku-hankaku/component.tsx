@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { trackEvent } from "@/lib/analytics/events";
+import type { ToolComponentProps } from "@/tools/types";
 
 type Mode =
   | "full-to-half"
@@ -11,14 +12,33 @@ type Mode =
   | "kana-to-half"
   | "kana-to-full";
 
-const MODES: { id: Mode; label: string }[] = [
-  { id: "full-to-half", label: "全角 → 半角" },
-  { id: "half-to-full", label: "半角 → 全角" },
-  { id: "alnum-to-half", label: "英数字のみ半角へ" },
-  { id: "alnum-to-full", label: "英数字のみ全角へ" },
-  { id: "kana-to-half", label: "カタカナ → 半角" },
-  { id: "kana-to-full", label: "カタカナ → 全角" },
+const MODES: { id: Mode; label: string; labelEn: string }[] = [
+  { id: "full-to-half", label: "全角 → 半角", labelEn: "Full-width → Half-width" },
+  { id: "half-to-full", label: "半角 → 全角", labelEn: "Half-width → Full-width" },
+  { id: "alnum-to-half", label: "英数字のみ半角へ", labelEn: "Letters & numbers → Half-width" },
+  { id: "alnum-to-full", label: "英数字のみ全角へ", labelEn: "Letters & numbers → Full-width" },
+  { id: "kana-to-half", label: "カタカナ → 半角", labelEn: "Katakana → Half-width" },
+  { id: "kana-to-full", label: "カタカナ → 全角", labelEn: "Katakana → Full-width" },
 ];
+
+const STRINGS = {
+  ja: {
+    input: "入力",
+    output: "変換結果",
+    placeholder: "変換したい文字列を入力",
+    copy: "結果をコピー",
+    copied: "コピーしました",
+    clear: "クリア",
+  },
+  en: {
+    input: "Input",
+    output: "Result",
+    placeholder: "Type or paste the text to convert",
+    copy: "Copy result",
+    copied: "Copied",
+    clear: "Clear",
+  },
+} as const;
 
 const FULL_ALNUM =
   "０１２３４５６７８９ＡＢＣＤＥＦＧＨＩＪＫＬＭＮＯＰＱＲＳＴＵＶＷＸＹＺａｂｃｄｅｆｇｈｉｊｋｌｍｎｏｐｑｒｓｔｕｖｗｘｙｚ";
@@ -173,7 +193,8 @@ function convert(text: string, mode: Mode): string {
   }
 }
 
-export default function ZenkakuHankakuTool() {
+export default function ZenkakuHankakuTool({ locale = "ja" }: ToolComponentProps) {
+  const t = STRINGS[locale];
   const [input, setInput] = useState("");
   const [mode, setMode] = useState<Mode>("full-to-half");
   const [copied, setCopied] = useState(false);
@@ -209,24 +230,24 @@ export default function ZenkakuHankakuTool() {
                 : "border border-[var(--color-border)] bg-white text-[var(--color-muted)] hover:text-[var(--color-text)]"
             }`}
           >
-            {item.label}
+            {locale === "en" ? item.labelEn : item.label}
           </button>
         ))}
       </div>
 
       <div className="grid gap-4 md:grid-cols-2">
         <label className="block space-y-2">
-          <span className="text-sm font-medium">入力</span>
+          <span className="text-sm font-medium">{t.input}</span>
           <textarea
             value={input}
             onChange={(e) => setInput(e.target.value)}
-            placeholder="変換したい文字列を入力"
+            placeholder={t.placeholder}
             rows={10}
             className="w-full resize-y rounded-[var(--radius)] border border-[var(--color-border)] bg-white px-4 py-3 text-sm outline-none focus:border-[var(--color-accent)] focus:ring-2 focus:ring-blue-100"
           />
         </label>
         <label className="block space-y-2">
-          <span className="text-sm font-medium">変換結果</span>
+          <span className="text-sm font-medium">{t.output}</span>
           <textarea
             value={output}
             readOnly
@@ -243,7 +264,7 @@ export default function ZenkakuHankakuTool() {
           disabled={!output}
           className="rounded-[var(--radius)] bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white transition hover:bg-[var(--color-accent-hover)] disabled:cursor-not-allowed disabled:opacity-40"
         >
-          {copied ? "コピーしました" : "結果をコピー"}
+          {copied ? t.copied : t.copy}
         </button>
         <button
           type="button"
@@ -251,7 +272,7 @@ export default function ZenkakuHankakuTool() {
           disabled={!input}
           className="rounded-[var(--radius)] border border-[var(--color-border)] bg-white px-4 py-2 text-sm font-medium disabled:cursor-not-allowed disabled:opacity-40"
         >
-          クリア
+          {t.clear}
         </button>
       </div>
     </div>

@@ -68,6 +68,7 @@ export async function POST(request: Request) {
     const text = typeof body.text === "string" ? body.text.trim() : "";
     const mode: ProofreadMode =
       body.mode === "translate-en" ? "translate-en" : "proofread";
+    const explainIn = body.explainIn === "en" ? "en" : "ja";
     const maxChars = Number.isFinite(MAX_CHARS) && MAX_CHARS > 0 ? MAX_CHARS : 2000;
 
     if (!text) {
@@ -81,7 +82,7 @@ export async function POST(request: Request) {
     }
 
     // Call AI first; only count successful paid/free API usage.
-    const result = await proofreadWithFallback({ text, mode });
+    const result = await proofreadWithFallback({ text, mode, explainIn });
     const consumed = consumeAiRateLimit(ip);
 
     return NextResponse.json(

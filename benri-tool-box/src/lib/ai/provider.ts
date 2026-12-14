@@ -3,6 +3,8 @@ export type ProofreadMode = "proofread" | "translate-en";
 export type ProofreadRequest = {
   text: string;
   mode?: ProofreadMode;
+  /** Language for the "explanation" notes. Defaults to Japanese. */
+  explainIn?: "ja" | "en";
 };
 
 export type ProofreadIssue = {
@@ -27,7 +29,11 @@ export interface AiProvider {
   proofread(request: ProofreadRequest): Promise<ProofreadResult>;
 }
 
-function getSystemPrompt(mode: ProofreadMode): string {
+function getSystemPrompt(mode: ProofreadMode, explainIn: "ja" | "en" = "ja"): string {
+  const englishNotes =
+    explainIn === "en"
+      ? "\n\nexplanation と suggestion の説明文は、日本語が読めない人向けに英語で書いてください。"
+      : "";
   if (mode === "translate-en") {
     return `あなたはプロの日英翻訳者です。入力された日本語を自然な英語に翻訳してください。次のJSONだけを返してください（余分な文字禁止）:
 {
@@ -38,7 +44,7 @@ function getSystemPrompt(mode: ProofreadMode): string {
     { "type": "style", "original": "原文の該当箇所", "suggestion": "英語での訳し分けメモ", "explanation": "翻訳上の注意（日本語で）" }
   ]
 }
-issues は重要な訳し分けや注意点があれば記入し、なければ空配列にしてください。`;
+issues は重要な訳し分けや注意点があれば記入し、なければ空配列にしてください。${englishNotes}`;
   }
 
   return `あなたは日本語のプロ校正者です。入力文章について次のJSONだけを返してください（余分な文字禁止）:
@@ -49,7 +55,7 @@ issues は重要な訳し分けや注意点があれば記入し、なければ�
   "issues": [
     { "type": "typo|style|business|keigo", "original": "...", "suggestion": "...", "explanation": "..." }
   ]
-}`;
+}${englishNotes}`;
 }
 
 function parseProofreadJson(
@@ -203,7 +209,7 @@ export class GeminiAiProvider implements AiProvider {
     model: string,
   ): Promise<ProofreadResult> {
     const mode = request.mode ?? "proofread";
-    const system = getSystemPrompt(mode);
+    const system = getSystemPrompt(mode, request.explainIn);
     const label = mode === "translate-en" ? "翻訳対象（日本語）" : "校正対象";
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${this.apiKey}`;
 
@@ -262,7 +268,7 @@ export class OpenAiProvider implements AiProvider {
         temperature: 0.2,
         response_format: { type: "json_object" },
         messages: [
-          { role: "system", content: getSystemPrompt(mode) },
+          { role: "system", content: getSystemPrompt(mode, request.explainIn) },
           { role: "user", content: request.text },
         ],
       }),
