@@ -2,23 +2,36 @@
 
 import Script from "next/script";
 
-const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
+/**
+ * Google tag shared by Benri Toolbox and Everyday Japan.
+ * NEXT_PUBLIC_GOOGLE_TAG_ID (or the older NEXT_PUBLIC_GA_MEASUREMENT_ID) overrides the default.
+ * - GTM-/GT- container IDs load gtm.js, as in the snippet Google Analytics gives for this property.
+ * - G- measurement IDs load gtag.js and send a config call.
+ */
+const DEFAULT_GOOGLE_TAG_ID = "GTM-T8HJSR8Z";
+
+const TAG_ID =
+  process.env.NEXT_PUBLIC_GOOGLE_TAG_ID?.trim() ||
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() ||
+  DEFAULT_GOOGLE_TAG_ID;
 
 export function Analytics() {
-  if (!GA_ID) return null;
+  if (!TAG_ID || process.env.NODE_ENV === "development") return null;
+
+  const isMeasurementId = TAG_ID.startsWith("G-");
+  const src = isMeasurementId
+    ? `https://www.googletagmanager.com/gtag/js?id=${TAG_ID}`
+    : `https://www.googletagmanager.com/gtm.js?id=${TAG_ID}`;
 
   return (
     <>
-      <Script
-        src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-        strategy="afterInteractive"
-      />
-      <Script id="ga-init" strategy="afterInteractive">
+      <Script src={src} strategy="afterInteractive" />
+      <Script id="google-tag-init" strategy="afterInteractive">
         {`
           window.dataLayer = window.dataLayer || [];
           function gtag(){dataLayer.push(arguments);}
           gtag('js', new Date());
-          gtag('config', '${GA_ID}', { anonymize_ip: true });
+          ${isMeasurementId ? `gtag('config', '${TAG_ID}', { anonymize_ip: true });` : ""}
         `}
       </Script>
     </>
