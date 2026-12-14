@@ -12,6 +12,9 @@ export function Footer() {
           <Link href="/tools" className="hover:text-[var(--color-text)]">
             ツール一覧
           </Link>
+          <Link href="/guides" className="hover:text-[var(--color-text)]">
+            使い方ガイド
+          </Link>
           <Link href="/privacy" className="hover:text-[var(--color-text)]">
             プライバシー
           </Link>

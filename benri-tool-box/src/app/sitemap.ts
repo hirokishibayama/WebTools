@@ -1,9 +1,11 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 import { getAllTools } from "@/tools/registry";
+import { getAllGuides } from "@/guides";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const tools = getAllTools();
+  const guides = getAllGuides();
   const now = new Date();
 
   return [
@@ -18,6 +20,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "weekly",
       priority: 0.9,
+    },
+    {
+      url: `${SITE_URL}/guides`,
+      lastModified: now,
+      changeFrequency: "weekly",
+      priority: 0.7,
     },
     {
       url: `${SITE_URL}/privacy`,
@@ -36,6 +44,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: new Date(tool.publishedAt),
       changeFrequency: "monthly" as const,
       priority: 0.8,
+    })),
+    ...guides.map((guide) => ({
+      url: `${SITE_URL}/guides/${guide.slug}`,
+      lastModified: new Date(guide.publishedAt),
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
     })),
   ];
 }
