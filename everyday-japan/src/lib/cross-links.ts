@@ -7,22 +7,19 @@ export type CrossLinkItem = {
 export const BENRI_TOOLBOX_URL =
   process.env.NEXT_PUBLIC_BENRI_TOOLBOX_URL ?? "https://webtools-two-swart.vercel.app";
 
-/**
- * Base for links into Benri Toolbox. The toolbox has no English (/en) locale yet,
- * so links point at the Japanese pages, which work in any language.
- */
-export const BENRI_LOCALE_PREFIX = BENRI_TOOLBOX_URL;
+/** English pages of Benri Toolbox, for Everyday Japan readers. */
+export const BENRI_LOCALE_PREFIX = `${BENRI_TOOLBOX_URL}/en`;
 
 export const BENRI_HOME: CrossLinkItem = {
   href: BENRI_LOCALE_PREFIX,
   title: "Benri Toolbox",
-  description: "Free online utility tools for text, files, images, and AI proofreading (site in Japanese).",
+  description: "Free online tools for life in Japan: AI translation, text, PDFs, and images.",
 };
 
 export const BENRI_TOOLS_LIST: CrossLinkItem = {
   href: `${BENRI_LOCALE_PREFIX}/tools`,
   title: "All tools",
-  description: "Browse free Japanese utility tools.",
+  description: "Browse all free tools in English.",
 };
 
 export const FEATURED_BENRI_TOOLS: CrossLinkItem[] = [
@@ -38,8 +35,8 @@ export const FEATURED_BENRI_TOOLS: CrossLinkItem[] = [
   },
   {
     href: `${BENRI_LOCALE_PREFIX}/tools/ai-proofread`,
-    title: "AI Proofreading",
-    description: "Polish Japanese text and translate to English.",
+    title: "Japanese → English AI Translator",
+    description: "Translate Japanese into natural English, or proofread Japanese.",
   },
   {
     href: `${BENRI_LOCALE_PREFIX}/tools/pdf-compress`,

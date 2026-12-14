@@ -1,4 +1,5 @@
 import type { ComponentType } from "react";
+import type { Locale } from "@/lib/i18n";
 
 export type ToolCategory =
   | "text"
@@ -59,10 +60,15 @@ export type ToolDefinition = {
   features?: ToolFeatures;
   limits?: ToolLimits;
   /** Dynamic import of the interactive tool UI */
-  loadComponent: () => Promise<{ default: ComponentType }>;
+  loadComponent: () => Promise<{ default: ComponentType<ToolComponentProps> }>;
 };
 
 export type ToolSlug = string;
+
+/** Props every interactive tool component accepts. */
+export type ToolComponentProps = {
+  locale?: Locale;
+};
 
 export const CATEGORY_LABELS: Record<ToolCategory, string> = {
   text: "テキスト",
@@ -71,3 +77,15 @@ export const CATEGORY_LABELS: Record<ToolCategory, string> = {
   image: "画像",
   ai: "AI",
 };
+
+export const CATEGORY_LABELS_EN: Record<ToolCategory, string> = {
+  text: "Text",
+  convert: "Convert",
+  file: "Files",
+  image: "Images",
+  ai: "AI",
+};
+
+export function categoryLabel(category: ToolCategory, locale: Locale = "ja"): string {
+  return locale === "en" ? CATEGORY_LABELS_EN[category] : CATEGORY_LABELS[category];
+}

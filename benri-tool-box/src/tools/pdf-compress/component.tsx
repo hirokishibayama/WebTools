@@ -4,6 +4,36 @@ import { useRef, useState } from "react";
 import { PDFDocument } from "pdf-lib";
 import { formatBytes, formatPercent } from "@/lib/utils/format";
 import { trackEvent } from "@/lib/analytics/events";
+import type { ToolComponentProps } from "@/tools/types";
+
+const STRINGS = {
+  ja: {
+    notPdf: "PDFファイルを選択してください。",
+    failed: "PDFの処理に失敗しました。暗号化されていないPDFをお試しください。",
+    drop: "PDFをドラッグ＆ドロップ、またはクリックして選択",
+    local: "ファイルはブラウザ内でのみ処理され、サーバーへは送信されません",
+    busy: "圧縮処理中…",
+    original: "元サイズ",
+    compressed: "圧縮後",
+    reduction: "削減率",
+    noChange: "0%（変化なし）",
+    note: "※ ブラウザ内再保存による圧縮です。画像が多いPDFでは削減幅が小さい場合があります。",
+    download: "圧縮PDFをダウンロード",
+  },
+  en: {
+    notPdf: "Please choose a PDF file.",
+    failed: "Could not process this PDF. Try a PDF without a password.",
+    drop: "Drag and drop a PDF, or click to choose one",
+    local: "Your file is processed in your browser and never uploaded",
+    busy: "Compressing…",
+    original: "Original",
+    compressed: "Compressed",
+    reduction: "Saved",
+    noChange: "0% (no change)",
+    note: "This re-saves the PDF in your browser. PDFs made mostly of images may shrink only a little.",
+    download: "Download compressed PDF",
+  },
+} as const;
 
 type Result = {
   originalName: string;
@@ -31,7 +61,8 @@ async function compressPdf(file: File): Promise<Result> {
   };
 }
 
-export default function PdfCompressTool() {
+export default function PdfCompressTool({ locale = "ja" }: ToolComponentProps) {
+  const t = STRINGS[locale];
   const inputRef = useRef<HTMLInputElement>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -40,7 +71,7 @@ export default function PdfCompressTool() {
   async function handleFile(file: File | undefined) {
     if (!file) return;
     if (file.type !== "application/pdf" && !file.name.toLowerCase().endsWith(".pdf")) {
-      setError("PDFファイルを選択してください。");
+      setError(t.notPdf);
       return;
     }
 
@@ -61,7 +92,7 @@ export default function PdfCompressTool() {
         },
       });
     } catch {
-      setError("PDFの処理に失敗しました。暗号化されていないPDFをお試しください。");
+      setError(t.failed);
     } finally {
       setBusy(false);
     }
@@ -94,9 +125,9 @@ export default function PdfCompressTool() {
           void handleFile(e.dataTransfer.files[0]);
         }}
       >
-        <p className="font-medium">PDFをドラッグ＆ドロップ、またはクリックして選択</p>
+        <p className="font-medium">{t.drop}</p>
         <p className="mt-1 text-sm text-[var(--color-muted)]">
-          ファイルはブラウザ内でのみ処理され、サーバーへは送信されません
+          {t.local}
         </p>
         <input
           ref={inputRef}
@@ -107,40 +138,40 @@ export default function PdfCompressTool() {
         />
       </div>
 
-      {busy && <p className="text-sm text-[var(--color-muted)]">圧縮処理中…</p>}
+      {busy && <p className="text-sm text-[var(--color-muted)]">{t.busy}</p>}
       {error && <p className="text-sm text-red-600">{error}</p>}
 
       {result && (
         <div className="space-y-4 rounded-[var(--radius)] bg-[var(--color-bg)] p-4">
           <div className="grid gap-3 sm:grid-cols-3">
             <div>
-              <p className="text-xs text-[var(--color-muted)]">元サイズ</p>
+              <p className="text-xs text-[var(--color-muted)]">{t.original}</p>
               <p className="text-lg font-semibold tabular-nums">
                 {formatBytes(result.originalSize)}
               </p>
             </div>
             <div>
-              <p className="text-xs text-[var(--color-muted)]">圧縮後</p>
+              <p className="text-xs text-[var(--color-muted)]">{t.compressed}</p>
               <p className="text-lg font-semibold tabular-nums text-[var(--color-accent)]">
                 {formatBytes(result.compressedSize)}
               </p>
             </div>
             <div>
-              <p className="text-xs text-[var(--color-muted)]">削減率</p>
+              <p className="text-xs text-[var(--color-muted)]">{t.reduction}</p>
               <p className="text-lg font-semibold tabular-nums text-[var(--color-success)]">
-                {reduction > 0 ? formatPercent(reduction) : "0%（変化なし）"}
+                {reduction > 0 ? formatPercent(reduction) : t.noChange}
               </p>
             </div>
           </div>
           <p className="text-xs text-[var(--color-muted)]">
-            ※ ブラウザ内再保存による圧縮です。画像が多いPDFでは削減幅が小さい場合があります。
+            {t.note}
           </p>
           <button
             type="button"
             onClick={handleDownload}
             className="rounded-[var(--radius)] bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white hover:bg-[var(--color-accent-hover)]"
           >
-            圧縮PDFをダウンロード
+            {t.download}
           </button>
         </div>
       )}

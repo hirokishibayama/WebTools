@@ -3,6 +3,8 @@
 import { useEffect, useState } from "react";
 import { trackEvent } from "@/lib/analytics/events";
 import type { ProofreadMode, ProofreadResult } from "@/lib/ai/provider";
+import { NUMBER_LOCALE } from "@/lib/i18n";
+import type { ToolComponentProps } from "@/tools/types";
 
 type Tab = "corrected" | "business" | "keigo" | "issues";
 
@@ -13,21 +15,75 @@ type Quota = {
   maxChars: number;
 };
 
-const TABS_PROOFREAD: { id: Tab; label: string }[] = [
-  { id: "corrected", label: "自然な修正" },
-  { id: "business", label: "ビジネス向け" },
-  { id: "keigo", label: "敬語チェック" },
-  { id: "issues", label: "指摘一覧" },
+const TABS_PROOFREAD: { id: Tab; label: string; labelEn: string }[] = [
+  { id: "corrected", label: "自然な修正", labelEn: "Corrected" },
+  { id: "business", label: "ビジネス向け", labelEn: "Business Japanese" },
+  { id: "keigo", label: "敬語チェック", labelEn: "Polite (keigo)" },
+  { id: "issues", label: "指摘一覧", labelEn: "Notes" },
 ];
 
-const TABS_TRANSLATE: { id: Tab; label: string }[] = [
-  { id: "corrected", label: "自然な英語" },
-  { id: "business", label: "ビジネス英語" },
-  { id: "keigo", label: "丁寧な英語" },
-  { id: "issues", label: "訳し分けメモ" },
+const TABS_TRANSLATE: { id: Tab; label: string; labelEn: string }[] = [
+  { id: "corrected", label: "自然な英語", labelEn: "Natural English" },
+  { id: "business", label: "ビジネス英語", labelEn: "Business English" },
+  { id: "keigo", label: "丁寧な英語", labelEn: "Formal English" },
+  { id: "issues", label: "訳し分けメモ", labelEn: "Translation notes" },
 ];
 
-export default function AiProofreadTool() {
+const STRINGS = {
+  ja: {
+    quota: (daily: number, hourly: number) =>
+      `無料枠: 1日 ${daily} 回 / 1時間 ${hourly} 回まで（広告で運営）`,
+    remaining: (n: string) => `残り ${n} 回`,
+    placeholder: (max: number) => `日本語の文章を入力してください（最大${max}文字）`,
+    counter: "文字",
+    proofread: "AIで校正する",
+    proofreading: "校正中…",
+    translate: "英語にする",
+    translating: "翻訳中…",
+    providerNote: "Gemini 無料枠を利用（有料APIへの自動フォールバックは無効）",
+    genericError: "エラーが発生しました。",
+    networkError: "通信に失敗しました。",
+    demo: "デモモードです。APIキー未設定時の簡易応答です。",
+    modeTranslate: " / 日本語→英語",
+    modeProofread: " / 日本語校正",
+    noNotesTranslate: "特記事項はありません。",
+    noNotesProofread: "指摘はありませんでした。",
+    copy: "結果をコピー",
+    copied: "コピーしました",
+  },
+  en: {
+    quota: (daily: number, hourly: number) =>
+      `Free: up to ${daily} runs a day and ${hourly} an hour (supported by ads)`,
+    remaining: (n: string) => `${n} left today`,
+    placeholder: (max: number) => `Paste Japanese text here (up to ${max} characters)`,
+    counter: "characters",
+    proofread: "Proofread Japanese",
+    proofreading: "Proofreading…",
+    translate: "Translate to English",
+    translating: "Translating…",
+    providerNote: "Runs on the Gemini free tier.",
+    genericError: "Something went wrong. Please try again later.",
+    networkError: "Could not reach the server. Check your connection and try again.",
+    demo: "Demo mode: the AI service is not configured, so this is a sample response.",
+    modeTranslate: " / Japanese → English",
+    modeProofread: " / Japanese proofreading",
+    noNotesTranslate: "No special notes.",
+    noNotesProofread: "No issues found.",
+    copy: "Copy result",
+    copied: "Copied",
+  },
+} as const;
+
+function englishError(status: number): string {
+  if (status === 429) return "You have reached the free limit for now. Please try again later.";
+  if (status === 400) return "Please check your text. It may be empty or too long.";
+  if (status === 503) return "The AI tool is under maintenance. Please try again later.";
+  return STRINGS.en.genericError;
+}
+
+export default function AiProofreadTool({ locale = "ja" }: ToolComponentProps) {
+  const t = STRINGS[locale];
+  const isEn = locale === "en";
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [activeMode, setActiveMode] = useState<ProofreadMode | null>(null);
@@ -61,7 +117,7 @@ export default function AiProofreadTool() {
       const res = await fetch("/api/ai/proofread", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ text, mode }),
+        body: JSON.stringify({ text, mode, explainIn: locale }),
       });
       const data = await res.json();
       if (typeof data.remaining === "number" && typeof data.limit === "number") {
@@ -73,7 +129,7 @@ export default function AiProofreadTool() {
         }));
       }
       if (!res.ok) {
-        setError(data.error ?? "エラーが発生しました。");
+        setError(isEn ? englishError(res.status) : (data.error ?? t.genericError));
         return;
       }
       setResult(data as ProofreadResult);
@@ -87,7 +143,7 @@ export default function AiProofreadTool() {
         },
       });
     } catch {
-      setError("通信に失敗しました。");
+      setError(t.networkError);
     } finally {
       setBusy(false);
       setActiveMode(null);
@@ -114,23 +170,23 @@ export default function AiProofreadTool() {
     <div className="space-y-5">
       <div className="flex flex-wrap items-center justify-between gap-2 rounded-[var(--radius)] bg-[var(--color-bg)] px-3 py-2 text-xs text-[var(--color-muted)]">
         <span>
-          無料枠: 1日 {quota?.limit ?? 10} 回 / 1時間 {quota?.hourlyLimit ?? 5}{" "}
-          回まで（広告で運営）
+          {t.quota(quota?.limit ?? 10, quota?.hourlyLimit ?? 5)}
         </span>
         <span className="font-medium text-[var(--color-text)]">
-          残り {remaining ?? "—"} 回
+          {t.remaining(remaining === undefined ? "—" : String(remaining))}
         </span>
       </div>
 
       <textarea
         value={text}
         onChange={(e) => setText(e.target.value.slice(0, maxChars))}
-        placeholder={`日本語の文章を入力してください（最大${maxChars}文字）`}
+        placeholder={t.placeholder(maxChars)}
         rows={10}
         className="w-full resize-y rounded-[var(--radius)] border border-[var(--color-border)] bg-white px-4 py-3 text-sm leading-relaxed outline-none focus:border-[var(--color-accent)] focus:ring-2 focus:ring-blue-100"
       />
       <p className="text-xs text-[var(--color-muted)]">
-        {text.length.toLocaleString("ja-JP")} / {maxChars.toLocaleString("ja-JP")} 文字
+        {text.length.toLocaleString(NUMBER_LOCALE[locale])} /{" "}
+        {maxChars.toLocaleString(NUMBER_LOCALE[locale])} {t.counter}
       </p>
 
       <div className="flex flex-wrap items-center gap-3">
@@ -140,7 +196,7 @@ export default function AiProofreadTool() {
           disabled={busy || !text.trim() || overQuota}
           className="rounded-[var(--radius)] bg-[var(--color-accent)] px-4 py-2 text-sm font-medium text-white transition hover:bg-[var(--color-accent-hover)] disabled:cursor-not-allowed disabled:opacity-40"
         >
-          {busy && activeMode === "proofread" ? "校正中…" : "AIで校正する"}
+          {busy && activeMode === "proofread" ? t.proofreading : t.proofread}
         </button>
         <button
           type="button"
@@ -148,10 +204,10 @@ export default function AiProofreadTool() {
           disabled={busy || !text.trim() || overQuota}
           className="rounded-[var(--radius)] border border-[var(--color-accent)] bg-white px-4 py-2 text-sm font-medium text-[var(--color-accent)] transition hover:bg-[var(--color-accent-soft)] disabled:cursor-not-allowed disabled:opacity-40"
         >
-          {busy && activeMode === "translate-en" ? "翻訳中…" : "英語にする"}
+          {busy && activeMode === "translate-en" ? t.translating : t.translate}
         </button>
         <p className="text-xs text-[var(--color-muted)]">
-          Gemini 無料枠を利用（有料APIへの自動フォールバックは無効）
+          {t.providerNote}
         </p>
       </div>
 
@@ -161,13 +217,13 @@ export default function AiProofreadTool() {
         <div className="space-y-4">
           {result.isDemo && (
             <p className="rounded-[var(--radius)] bg-amber-50 px-3 py-2 text-xs text-amber-800">
-              デモモードです。APIキー未設定時の簡易応答です。
+              {t.demo}
             </p>
           )}
           {!result.isDemo && (
             <p className="text-xs text-[var(--color-muted)]">
               provider: {result.provider}
-              {result.mode === "translate-en" ? " / 日本語→英語" : " / 日本語校正"}
+              {result.mode === "translate-en" ? t.modeTranslate : t.modeProofread}
             </p>
           )}
 
@@ -183,7 +239,7 @@ export default function AiProofreadTool() {
                     : "border border-[var(--color-border)] bg-white text-[var(--color-muted)]"
                 }`}
               >
-                {item.label}
+                {isEn ? item.labelEn : item.label}
               </button>
             ))}
           </div>
@@ -192,9 +248,7 @@ export default function AiProofreadTool() {
             <ul className="space-y-3">
               {result.issues.length === 0 ? (
                 <li className="text-sm text-[var(--color-muted)]">
-                  {resultMode === "translate-en"
-                    ? "特記事項はありません。"
-                    : "指摘はありませんでした。"}
+                  {resultMode === "translate-en" ? t.noNotesTranslate : t.noNotesProofread}
                 </li>
               ) : (
                 result.issues.map((issue, idx) => (
@@ -228,7 +282,7 @@ export default function AiProofreadTool() {
             onClick={() => void handleCopy()}
             className="rounded-[var(--radius)] border border-[var(--color-border)] bg-white px-4 py-2 text-sm font-medium"
           >
-            {copied ? "コピーしました" : "結果をコピー"}
+            {copied ? t.copied : t.copy}
           </button>
         </div>
       )}
