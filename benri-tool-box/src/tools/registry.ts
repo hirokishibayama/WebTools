@@ -7,6 +7,7 @@ import { aiProofreadConfig } from "@/tools/ai-proofread/config";
 import { warekiSeirekiConfig } from "@/tools/wareki-seireki/config";
 import { nissuKeisanConfig } from "@/tools/nissu-keisan/config";
 import { shohizeiKeisanConfig } from "@/tools/shohizei-keisan/config";
+import { jikyuKansanConfig } from "@/tools/jikyu-kansan/config";
 import { nenreiKeisanConfig } from "@/tools/nenrei-keisan/config";
 import { gensenChoshuConfig } from "@/tools/gensen-choshu/config";
 import { tsuboHeibeiConfig } from "@/tools/tsubo-heibei/config";
@@ -48,6 +49,10 @@ export const tools: ToolDefinition[] = [
   {
     ...shohizeiKeisanConfig,
     loadComponent: () => import("@/tools/shohizei-keisan/component"),
+  },
+  {
+    ...jikyuKansanConfig,
+    loadComponent: () => import("@/tools/jikyu-kansan/component"),
   },
   {
     ...nenreiKeisanConfig,
