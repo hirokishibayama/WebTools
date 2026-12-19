@@ -1,0 +1,64 @@
+{
+  "verdict": "pass-with-notes",
+  "claims_checked": [
+    {
+      "claim": "Susuharai was a religious act to welcome toshigami before the New Year, not only hygiene; soot came from wood fires, candles and oil lamps; swept with bamboo poles tipped with straw or leaves.",
+      "status": "supported",
+      "note": "imidas 和の心 暦と行事「煤払い」.",
+      "sources": [
+        "https://imidas.jp/series/l-95-wa228-26-12-g222/"
+      ]
+    },
+    {
+      "claim": "In the Edo period Edo Castle's soot sweeping was set on December 13 and commoners followed; Ihara Saikaku wrote it was fixed on the 13th of the last month.",
+      "status": "supported",
+      "note": "imidas, quoting 世間胸算用.",
+      "sources": [
+        "https://imidas.jp/series/l-95-wa228-26-12-g222/"
+      ]
+    },
+    {
+      "claim": "Nishi Honganji's osusuharai is held on December 20 (2026: from about 7:00); tatami beaten with bamboo sticks and dust fanned out with large paper fans; said to continue 500+ years from Rennyo's time.",
+      "status": "supported",
+      "note": "Kyoto City Tourism Association event page.",
+      "sources": [
+        "https://ja.kyoto.travel/event/single.php?event_id=3806"
+      ]
+    },
+    {
+      "claim": "Many temples such as Senso-ji hold it on December 12; temples call it ominugui.",
+      "status": "supported",
+      "note": "imidas.",
+      "sources": [
+        "https://imidas.jp/series/l-95-wa228-26-12-g222/"
+      ]
+    },
+    {
+      "claim": "December 13 is often treated as the start of New Year preparations (shogatsu-koto-hajime).",
+      "status": "supported-hedged",
+      "note": "Widely described custom; written as 'often treated'."
+    },
+    {
+      "claim": "Many local governments pause household trash collection around the New Year.",
+      "status": "supported-hedged",
+      "note": "Varies by municipality; article tells readers to check their own calendar."
+    },
+    {
+      "claim": "Some avoid decorating on December 29 or 31.",
+      "status": "supported-hedged",
+      "note": "Common belief; presented as belief, varies by family and region."
+    },
+    {
+      "claim": "Share of households doing osoji.",
+      "status": "hedged-omitted",
+      "note": "No unsourced survey figure."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Not everyone does a full osoji",
+    "Timing varies"
+  ],
+  "notes": [
+    "Human review required before publish"
+  ]
+}

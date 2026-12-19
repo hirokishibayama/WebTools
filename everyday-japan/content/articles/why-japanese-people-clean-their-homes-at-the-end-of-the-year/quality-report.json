@@ -1,0 +1,45 @@
+{
+  "slug": "why-japanese-people-clean-their-homes-at-the-end-of-the-year",
+  "title": "Why Japanese People Clean Their Homes at the End of the Year",
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 85,
+    "reader_engagement": 85,
+    "seo_quality": 86,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Origin and temple dates sourced",
+        "Hedged household variation"
+      ],
+      "japanese_perspective": [
+        "Everyday routine without invented memoir"
+      ],
+      "reader_engagement": [
+        "Opening scene",
+        "Visitor scenarios + FAQ"
+      ],
+      "seo_quality": [
+        "Title matches intent",
+        "Internal links present",
+        "No keyword stuffing"
+      ]
+    },
+    "verdict": "review",
+    "scored_at": "2026-12-19T00:30:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "pending",
+    "publish": true
+  },
+  "scored_at": "2026-12-19T00:30:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality"
+  ]
+}
