@@ -12,6 +12,7 @@ import { jikyuKansanConfig } from "@/tools/jikyu-kansan/config";
 import { nenreiKeisanConfig } from "@/tools/nenrei-keisan/config";
 import { gensenChoshuConfig } from "@/tools/gensen-choshu/config";
 import { tsuboHeibeiConfig } from "@/tools/tsubo-heibei/config";
+import { inchCmConfig } from "@/tools/inch-cm/config";
 import { waribikiKeisanConfig } from "@/tools/waribiki-keisan/config";
 
 /**
@@ -71,6 +72,10 @@ export const tools: ToolDefinition[] = [
   {
     ...tsuboHeibeiConfig,
     loadComponent: () => import("@/tools/tsubo-heibei/component"),
+  },
+  {
+    ...inchCmConfig,
+    loadComponent: () => import("@/tools/inch-cm/component"),
   },
   {
     ...waribikiKeisanConfig,
