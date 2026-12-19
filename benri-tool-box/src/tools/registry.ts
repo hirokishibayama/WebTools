@@ -1,6 +1,7 @@
 import type { ToolCategory, ToolDefinition } from "@/tools/types";
 import { textCounterConfig } from "@/tools/text-counter/config";
 import { zenkakuHankakuConfig } from "@/tools/zenkaku-hankaku/config";
+import { hebonRomajiConfig } from "@/tools/hebon-romaji/config";
 import { pdfCompressConfig } from "@/tools/pdf-compress/config";
 import { imageCompressConfig } from "@/tools/image-compress/config";
 import { aiProofreadConfig } from "@/tools/ai-proofread/config";
@@ -26,6 +27,10 @@ export const tools: ToolDefinition[] = [
   {
     ...zenkakuHankakuConfig,
     loadComponent: () => import("@/tools/zenkaku-hankaku/component"),
+  },
+  {
+    ...hebonRomajiConfig,
+    loadComponent: () => import("@/tools/hebon-romaji/component"),
   },
   {
     ...pdfCompressConfig,
