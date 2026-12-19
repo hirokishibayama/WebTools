@@ -10,6 +10,7 @@ import { shohizeiKeisanConfig } from "@/tools/shohizei-keisan/config";
 import { nenreiKeisanConfig } from "@/tools/nenrei-keisan/config";
 import { gensenChoshuConfig } from "@/tools/gensen-choshu/config";
 import { tsuboHeibeiConfig } from "@/tools/tsubo-heibei/config";
+import { waribikiKeisanConfig } from "@/tools/waribiki-keisan/config";
 
 /**
  * Central tool registry.
@@ -60,6 +61,10 @@ export const tools: ToolDefinition[] = [
   {
     ...tsuboHeibeiConfig,
     loadComponent: () => import("@/tools/tsubo-heibei/component"),
+  },
+  {
+    ...waribikiKeisanConfig,
+    loadComponent: () => import("@/tools/waribiki-keisan/component"),
   },
 ];
 
