@@ -1,0 +1,80 @@
+{
+  "verdict": "pass-with-notes",
+  "claims_checked": [
+    {
+      "claim": "For 2027 cards, Japan Post begins accepting New Year's cards on December 20, 2026 and asks senders to post by December 27, 2026 for January 1 delivery.",
+      "status": "supported",
+      "note": "Japan Post FAQ page on New Year's card acceptance and Japan Post press release of 2026-08-31 on 2027 New Year's postcards.",
+      "sources": [
+        "https://www.post.japanpost.jp/question/140.html",
+        "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/159168aef19d465baf3350d358e46fa9/20260831_02_06.pdf"
+      ]
+    },
+    {
+      "claim": "Initial issue of 2027 New Year's postcards is about 560 million, about 74% of the 2026 initial issue of 750 million.",
+      "status": "supported",
+      "note": "Japan Post press release 2026-08-31 (5.6億枚, 74.3%); 2026 figure 7.5億枚 in Japan Post release 2025-08-29.",
+      "sources": [
+        "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/159168aef19d465baf3350d358e46fa9/20260831_02_06.pdf",
+        "https://www.post.japanpost.jp/notification/pressrelease/2025/00_honsha/0829_02_01.pdf"
+      ]
+    },
+    {
+      "claim": "Issuance peaked with the cards for 2004 at about 4.46 billion.",
+      "status": "supported",
+      "note": "nippon.com Japan Data (44億6000万枚 for 04年用).",
+      "sources": [
+        "https://www.nippon.com/ja/features/h00331/"
+      ]
+    },
+    {
+      "claim": "A standard New Year's postcard costs 85 yen.",
+      "status": "supported",
+      "note": "Japan Post 2027 postcard listing (85円 for standard cards).",
+      "sources": [
+        "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/6a5764c4148f470dbb68ca7288b9ba83/20260831_02_02.pdf"
+      ]
+    },
+    {
+      "claim": "Post office sales of 2027 New Year's postcards began on November 2, 2026.",
+      "status": "supported",
+      "note": "Japan Post press release 2026-08-31; article says 'early November'.",
+      "sources": [
+        "https://files.japanpost.jp/assets/34d9d11432734cfaa759e78fe395b688/159168aef19d465baf3350d358e46fa9/20260831_02_06.pdf"
+      ]
+    },
+    {
+      "claim": "2027 is the year of the sheep in the Japanese zodiac.",
+      "status": "supported",
+      "note": "Zodiac cycle: 2026 horse, 2027 sheep."
+    },
+    {
+      "claim": "People in mourning send mochu hagaki, usually in November or early December, instead of New Year's cards.",
+      "status": "supported-hedged",
+      "note": "Widely described custom; timing written as 'usually'."
+    },
+    {
+      "claim": "Late replies are written as kanchu mimai; cut-off commonly January 7, some regions the 15th.",
+      "status": "supported-hedged",
+      "note": "Matsu-no-uchi varies by region; hedged."
+    },
+    {
+      "claim": "Official New Year's postcards carry an otoshidama lottery number drawn in January.",
+      "status": "supported-hedged",
+      "note": "Exact draw date and prizes not stated; kept general."
+    },
+    {
+      "claim": "Nengajo-jimai (announcing an end to sending cards) is a growing practice.",
+      "status": "supported-hedged",
+      "note": "Reported trend; no unsourced statistic given."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Avoid saying all Japanese people send cards",
+    "Note generational and workplace differences"
+  ],
+  "notes": [
+    "Human review required before publish",
+    "Dates and counts are for 2027 cards; update next year"
+  ]
+}

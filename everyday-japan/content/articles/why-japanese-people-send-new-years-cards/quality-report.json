@@ -1,0 +1,45 @@
+{
+  "slug": "why-japanese-people-send-new-years-cards",
+  "title": "Why Japanese People Send New Year's Cards",
+  "editorial_score": {
+    "cultural_accuracy": 86,
+    "japanese_perspective": 85,
+    "reader_engagement": 85,
+    "seo_quality": 86,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Dates and counts sourced to Japan Post",
+        "Hedged regional customs"
+      ],
+      "japanese_perspective": [
+        "Everyday routine without invented memoir"
+      ],
+      "reader_engagement": [
+        "Opening scene on January 1",
+        "Visitor scenarios + how-to + FAQ"
+      ],
+      "seo_quality": [
+        "Title matches intent",
+        "Internal links present",
+        "No keyword stuffing"
+      ]
+    },
+    "verdict": "review",
+    "scored_at": "2026-12-17T00:30:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "pending",
+    "publish": true
+  },
+  "scored_at": "2026-12-17T00:30:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality"
+  ]
+}
