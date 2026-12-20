@@ -70,7 +70,7 @@ Japanese people often describe points as **small returns for attention**:
 
 - The drugstore run for shampoo and snacks — card out by habit, especially where [drugstores feel like mini-supermarkets](/why-japanese-drugstores-feel-like-mini-supermarkets) and baskets run large.
 - The electronics store — points may fund the next accessory; staff ask because high-ticket items make the percentage feel real.
-- The [konbini](/why-japanese-convenience-stores-have-so-many-services) — some chains push apps hard; some customers ignore them for a quick onigiri.
+- The [konbini](/why-japanese-convenience-stores-feel-so-different) — some chains push apps hard; some customers ignore them for a quick onigiri.
 - The supermarket double-points day — people who care plan around it; people who do not still get asked.
 
 Locals also know the friction. Cards multiply. Apps want notifications. Privacy-conscious shoppers limit what they register. Students may share a family card against the fine print. None of that requires loving loyalty programs. It requires living inside retail that priced them into the default script.

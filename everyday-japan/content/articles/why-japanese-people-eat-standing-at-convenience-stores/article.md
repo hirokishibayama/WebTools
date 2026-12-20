@@ -102,7 +102,7 @@ A typical sequence is mechanical.
 
 Pay. If the clerk offers to heat it, say yes, or use the customer microwave. Take condiments and chopsticks. Stand at the counter facing the window or the aisle. Eat quickly. Separate trash. Leave so the next person can stand in the same thirty centimeters.
 
-At lunch in a business district, the shelf can be a silent row of suits. At 1 a.m., it can be one student and one taxi driver. The furniture does not change. The [services stack](/why-japanese-convenience-stores-have-so-many-services)—ATM, printer, parcels—keeps running beside people chewing. That combination is what feels strange to visitors: a civic counter and a dining ledge in one box.
+At lunch in a business district, the shelf can be a silent row of suits. At 1 a.m., it can be one student and one taxi driver. The furniture does not change. The [services stack](/why-japanese-convenience-stores-feel-so-different)—ATM, printer, parcels—keeps running beside people chewing. That combination is what feels strange to visitors: a civic counter and a dining ledge in one box.
 
 COVID years taught a temporary new rule: some stores banned on-site eating. People stood outside, which collided with walking-eating manners and rain. The return of indoor shelves, where it happened, was a relief for night workers more than a lifestyle headline.
 

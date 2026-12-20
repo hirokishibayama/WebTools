@@ -42,7 +42,7 @@ The older story: Japan barely uses cards; you must withdraw mountains of yen. Th
 
 Both maps fail on a real street.
 
-Major chains, department stores, hotels, and many restaurants now take cards. **Konbini (コンビニ)** typically take several methods at once—cash, IC, QR, sometimes credit—because the store already functions as [errand infrastructure](/why-japanese-convenience-stores-have-so-many-services), not only a snack box. [Vending machines](/why-japanese-vending-machines-are-everywhere) often take coins, bills, and IC. Station gates are IC-first.
+Major chains, department stores, hotels, and many restaurants now take cards. **Konbini (コンビニ)** typically take several methods at once—cash, IC, QR, sometimes credit—because the store already functions as [errand infrastructure](/why-japanese-convenience-stores-feel-so-different), not only a snack box. [Vending machines](/why-japanese-vending-machines-are-everywhere) often take coins, bills, and IC. Station gates are IC-first.
 
 Then you turn a corner. A neighborhood bakery, a shrine’s amulet counter, a tiny bar, a dental clinic’s front desk, or a market stall still prefers cash. Some take PayPay but not Visa. Some take IC but not foreign cards. The mix is local, not a national personality.
 

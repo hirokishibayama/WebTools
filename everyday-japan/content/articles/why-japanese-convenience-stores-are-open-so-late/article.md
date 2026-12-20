@@ -50,7 +50,7 @@ Rural stores, highway-adjacent stores, and some residential shops close overnigh
 
 The useful visitor takeaway is not a percentage. It is this: **late-night konbini is a dense urban habit with gaps**, not a national law of retail.
 
-This article is about *hours*. The food culture, seasonal shelves, and neighborhood rhythm of konbini are covered in [why Japanese convenience stores feel so different](/why-japanese-convenience-stores-feel-so-different). The ATMs, bill pay, parcels, and printing stack are covered in [why konbini have so many services](/why-japanese-convenience-stores-have-so-many-services). Late opening is the quieter infrastructure underneath both.
+This article is about *hours*. The food culture, seasonal shelves, and neighborhood rhythm of konbini are covered in [why Japanese convenience stores feel so different](/why-japanese-convenience-stores-feel-so-different). The ATMs, bill pay, parcels, and printing stack are covered in [why konbini have so many services](/why-japanese-convenience-stores-feel-so-different). Late opening is the quieter infrastructure underneath both.
 
 ---
 

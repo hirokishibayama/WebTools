@@ -64,7 +64,7 @@ For many urban residents, the IC card is not a hobby. It is infrastructure.
 
 You charge it at a machine or from a bank link. You keep a balance that covers a few days of commuting. You tap in, tap out, and trust the fare system to calculate transfers. When the balance runs low, a machine or app top-up takes a minute. The card stays in a wallet or phone case because you will need it again before dinner.
 
-Retail taps feel like an extension of the commute, not a separate “fintech lifestyle.” Grabbing tea from a [vending machine](/why-japanese-vending-machines-are-everywhere), paying at a [convenience store with many services](/why-japanese-convenience-stores-have-so-many-services), or buying a snack inside a station uses the same gesture as the ticket gate. Speed matters when the train is [expected to stay on time](/why-japanese-trains-are-always-on-time) and the platform is crowded.
+Retail taps feel like an extension of the commute, not a separate “fintech lifestyle.” Grabbing tea from a [vending machine](/why-japanese-vending-machines-are-everywhere), paying at a [convenience store with many services](/why-japanese-convenience-stores-feel-so-different), or buying a snack inside a station uses the same gesture as the ticket gate. Speed matters when the train is [expected to stay on time](/why-japanese-trains-are-always-on-time) and the platform is crowded.
 
 Locals do not experience this as proof that Japan is fully cashless. They experience it as: the gate is faster with a tap; many station-area shops accept the same tap; some neighborhood shops still want bills. People often carry **both** a charged IC card and some cash. That dual habit is ordinary, not contradictory.
 
@@ -116,7 +116,7 @@ Foreign-issued cards and tourist IC products add another layer. A welcome card c
 
 **The vending machine with a reader.** You tap; a drink drops. The same afternoon, a different machine a street away is cash-only. Vending is widespread; acceptance is not uniform — a cousin of why [vending machines are everywhere](/why-japanese-vending-machines-are-everywhere) without being identical.
 
-**The konbini multitask.** Pay for food, print tickets, pick up a parcel — services that make convenience stores feel like mini hubs. IC is one payment rail among others at the counter. See [konbini services](/why-japanese-convenience-stores-have-so-many-services).
+**The konbini multitask.** Pay for food, print tickets, pick up a parcel — services that make convenience stores feel like mini hubs. IC is one payment rail among others at the counter. See [konbini services](/why-japanese-convenience-stores-feel-so-different).
 
 **Phone vs plastic.** A traveler’s physical card works; a local taps a phone. Both are normal. Battery death is the phone user’s special risk — which is why some people still keep a plastic backup.
 
