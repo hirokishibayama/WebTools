@@ -1,10 +1,10 @@
 ---
 title: Why Japanese Streets Often Have No Trash Cans
-seo_title: Why Japanese Streets Often Have Few Trash Cans
+seo_title: "Why Japan Has So Few Public Trash Cans: The History and Habits"
 description: >-
-  Many Japanese streets have few public trash cans. Learn how post-1995 security
-  changes, carry-home habits, sorting, and convenience-store bins shape what
-  visitors see.
+  Why does Japan have so few public trash cans? The history behind it, from the
+  1995 Tokyo subway attack to carry-home habits, sorting rules and
+  convenience-store bins, and where to throw trash away.
 slug: why-japanese-streets-often-have-no-trash-cans
 category: Everyday Life
 tags:
@@ -14,7 +14,7 @@ tags:
   - public manners
   - everyday Japan
 published_at: '2026-08-11'
-updated_at: '2026-08-11'
+updated_at: '2026-12-20'
 status: published
 hero_prompt: >-
   Documentary editorial photograph of a clean Japanese urban sidewalk near a

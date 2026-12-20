@@ -34,6 +34,8 @@ Why are Japanese convenience stores open so late?
 
 Night hours grew out of how people actually move through Japanese cities—shift work, last trains, small kitchens, and errands that do not wait for office hours. The pattern is common, not universal, and it is changing as staffing gets harder.
 
+If you are wondering about the opposite, why most other shops don't open until 10 or 11 in the morning, see [why shops in Japan open so late in the morning](/why-shops-in-japan-open-so-late-in-the-morning).
+
 ---
 
 ## Late Does Not Mean Every Store, Every Night

@@ -1,0 +1,44 @@
+{
+  "slug": "why-shops-in-japan-open-so-late-in-the-morning",
+  "title": "Why Shops in Japan Open So Late in the Morning",
+  "editorial_score": {
+    "cultural_accuracy": 85,
+    "japanese_perspective": 85,
+    "reader_engagement": 86,
+    "seo_quality": 88,
+    "overall": 86,
+    "notes": {
+      "cultural_accuracy": [
+        "Hours sourced to JNTO",
+        "History sourced"
+      ],
+      "japanese_perspective": [
+        "Everyday routine without invented memoir"
+      ],
+      "reader_engagement": [
+        "Opening scene",
+        "Planning tips + FAQ"
+      ],
+      "seo_quality": [
+        "Matches observed search queries",
+        "Internal links present"
+      ]
+    },
+    "verdict": "review",
+    "scored_at": "2026-12-20T01:30:00.000Z",
+    "prompt_version": "1.0.0",
+    "human_review": "pending",
+    "publish": true
+  },
+  "scored_at": "2026-12-20T01:30:00.000Z",
+  "pipeline": [
+    "topic",
+    "research",
+    "outline",
+    "writing",
+    "seo",
+    "internal-link",
+    "fact-check",
+    "editorial-quality"
+  ]
+}
