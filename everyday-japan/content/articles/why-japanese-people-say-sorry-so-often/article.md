@@ -99,7 +99,7 @@ Comparative work by Wagatsuma and Rosett (1986), and later Maddux and colleagues
 
 In ordinary daily talk, the apology is frequently a **friction marker** — a verbal patch on a scrape, not “I accept legal liability.”
 
-The body has its own remainder: a [bow whose depth and hold](/why-japanese-people-bow-when-saying-sorry) can track seriousness. This article stays with the verbal ecology.
+The body has its own remainder: a [bow whose depth and hold](/why-japanese-people-bow-instead-of-shaking-hands) can track seriousness. This article stays with the verbal ecology.
 
 ---
 

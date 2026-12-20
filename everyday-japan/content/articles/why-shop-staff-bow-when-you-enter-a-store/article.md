@@ -42,7 +42,7 @@ What visitors hear is a service greeting. What they see is a small **ojigi (お�
 
 A social greeting bow says: I see you; we are starting an exchange as people. A shop entry greeting says: this floor now has a customer; the visit is open. The spine can look similar. The social job is not. Staff are not ranking your outfit or your passport with the first dip. The same line runs for a regular buying milk and for someone who will leave empty-handed.
 
-Visitors often ask: Do I need to bow back? Why so loud? Same as a business introduction? Do all shops do this? [Whether people still bow every day](/do-japanese-people-still-bow-every-day) covers persistence. [What to do when a Japanese person bows to you](/what-should-you-do-when-a-japanese-person-bows-to-you) covers general protocol. [Bowing when saying thank you](/why-japanese-people-bow-when-saying-thank-you) covers the *arigatō* hinge at a receipt. Here the question is only why the door gets a voice and a dip.
+Visitors often ask: Do I need to bow back? Why so loud? Same as a business introduction? Do all shops do this? [Whether people still bow every day](/why-japanese-people-bow-instead-of-shaking-hands) covers persistence. [What to do when a Japanese person bows to you](/what-should-you-do-when-a-japanese-person-bows-to-you) covers general protocol. [Bowing when saying thank you](/why-japanese-people-bow-instead-of-shaking-hands) covers the *arigatō* hinge at a receipt. Here the question is only why the door gets a voice and a dip.
 
 There is no law requiring *irasshaimase* or a bow at entry. Ordinary people do not carry a protractor into a drugstore. Retail and hospitality freeze an opening line with a posture so the floor can treat the visit as started. The feeling of “they are welcoming *me*” is real for the visitor alone in the doorway. From the staff side, the loop is often “customer entered my zone,” then back to stock.
 
@@ -68,7 +68,7 @@ When staff need to pass you in a narrow aisle, the word may switch to **sumimase
 
 Several conditions support the entry pair without turning it into mysticism.
 
-**Openings want a visible start.** A sale, a table, a hotel stay — each visit needs a clear beginning. Words can do that. In service Japan, the body often makes the opening obvious. Closing phrases get their own hinge later; [thanks with a bow](/why-japanese-people-bow-when-saying-thank-you) is that later job.
+**Openings want a visible start.** A sale, a table, a hotel stay — each visit needs a clear beginning. Words can do that. In service Japan, the body often makes the opening obvious. Closing phrases get their own hinge later; [thanks with a bow](/why-japanese-people-bow-instead-of-shaking-hands) is that later job.
 
 **Training freezes the gesture.** After enough repetitions, *irasshaimase* and the dip are one unit, the way some call-center voices elsewhere smile on the first “hello.” The smile is not theology. It is the sentence’s posture.
 
@@ -78,7 +78,7 @@ Several conditions support the entry pair without turning it into mysticism.
 
 **Classroom angles are not street law.** Training manuals sometimes group light dips and deeper waist bows as categories. Those are teaching labels, not visitor homework, and not what every clerk measures at a door. If a guidebook tells you to hold a ceremonial angle every time someone says *irasshaimase*, it is selling a protractor Japan that locals do not shop in.
 
-**Casualization changed the costume, not always the function.** Some apparel brands and cafes teach a smile first, a smaller dip, sometimes a softer *irasshaimase*. The greeting can still be there. The angle got smaller. That wider shift belongs with [whether people still bow every day](/do-japanese-people-still-bow-every-day). At the store door, the script shrank in some brands; it did not become a personal message.
+**Casualization changed the costume, not always the function.** Some apparel brands and cafes teach a smile first, a smaller dip, sometimes a softer *irasshaimase*. The greeting can still be there. The angle got smaller. That wider shift belongs with [whether people still bow every day](/why-japanese-people-bow-instead-of-shaking-hands). At the store door, the script shrank in some brands; it did not become a personal message.
 
 The entry bow persists because face-to-face retail still needs a quick, non-contact way to mark “someone came in,” and because chains still drill the pair. It is service manners plus shop geography — not a ranking of the customer.
 
@@ -166,7 +166,7 @@ Optional. A nod or quiet greeting is fine. Silence while entering is also ordina
 
 ### Is this the same as the thank-you bow at the register?
 
-Related retail body language, different moment. Entry opens the visit. [Thanks with a bow](/why-japanese-people-bow-when-saying-thank-you) closes a handoff — receipt, bag, change.
+Related retail body language, different moment. Entry opens the visit. [Thanks with a bow](/why-japanese-people-bow-instead-of-shaking-hands) closes a handoff — receipt, bag, change.
 
 ---
 
