@@ -42,7 +42,7 @@ Visitors meet the system first as luggage forwarding: send a bag ahead, ride [tr
 
 The other half of the story is absence. If nobody is home, the driver cannot complete the classic handoff. Japan’s daytime empty-house pattern—long commutes, dual-income apartments, auto-lock buildings—made redelivery a national operational problem. Lockers, konbini pickup, and time-specified delivery are answers to *missed doors*, not a love of cardboard.
 
-[Konbini parcel services](/why-japanese-convenience-stores-have-so-many-services) sit in this stack: you send or receive a box at a store that is already open late. The clerk is not a post office. The store is a node the carrier already visits.
+[Konbini parcel services](/why-japanese-convenience-stores-feel-so-different) sit in this stack: you send or receive a box at a store that is already open late. The clerk is not a post office. The store is a node the carrier already visits.
 
 ---
 
@@ -104,7 +104,7 @@ Several conditions made takkyubin and lockers a fit.
 
 **Okihai** (leave at door) grew with e-commerce. It reduces redelivery. It also requires a place to hide a box from rain and from being kicked in a shared corridor. Buildings differ. This is not a universal right.
 
-**Workplace and school receiving** still happens, with limits. Some offices refuse personal parcels. Some schools will not hold a student’s online order. That pushes volume back onto lockers and konbini after 6 p.m.—the same hours when [convenience-store counters](/why-japanese-convenience-stores-have-so-many-services) are already busy with bills and copies.
+**Workplace and school receiving** still happens, with limits. Some offices refuse personal parcels. Some schools will not hold a student’s online order. That pushes volume back onto lockers and konbini after 6 p.m.—the same hours when [convenience-store counters](/why-japanese-convenience-stores-feel-so-different) are already busy with bills and copies.
 
 None of these is “the Japanese way.” They are competing patches on one missed-delivery problem. Visitors who only see hotel forwarding are looking at the travel-sized version of a domestic receiving culture built for people who are rarely standing behind their own front door at 2 p.m.
 
@@ -120,7 +120,7 @@ None of these is “the Japanese way.” They are competing patches on one misse
 
 **Auto-lock building.** The driver cannot enter. The slip points to a locker two blocks away. The resident is not angry; they expected this.
 
-**Konbini on a Sunday.** Someone drops a return. The line includes a bill payer and a snack buyer. Parcel is one more [counter service](/why-japanese-convenience-stores-have-so-many-services).
+**Konbini on a Sunday.** Someone drops a return. The line includes a bill payer and a snack buyer. Parcel is one more [counter service](/why-japanese-convenience-stores-feel-so-different).
 
 **Redelivery loop.** A slip on the door, a website, a new evening slot. This is the failure mode lockers were meant to shorten.
 

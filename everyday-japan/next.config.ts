@@ -15,6 +15,7 @@ const LEGACY_ARTICLE_REDIRECTS: Array<[string, string]> = [
   ["why-japanese-people-bow-while-on-the-phone", "why-japanese-people-bow-instead-of-shaking-hands"],
   ["do-japanese-people-shake-hands-with-foreigners", "what-should-you-do-when-a-japanese-person-bows-to-you"],
   ["why-japanese-people-still-wear-masks-after-covid", "why-japanese-people-wear-masks-even-when-not-sick"],
+  ["why-japanese-convenience-stores-have-so-many-services", "why-japanese-convenience-stores-feel-so-different"],
 ];
 
 const nextConfig: NextConfig = {

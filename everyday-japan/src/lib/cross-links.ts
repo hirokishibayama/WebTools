@@ -69,7 +69,7 @@ const ARTICLE_TO_TOOLS: Record<string, CrossLinkItem[]> = {
     FEATURED_BENRI_TOOLS[4],
     FEATURED_BENRI_TOOLS[3],
   ],
-  "why-japanese-convenience-stores-have-so-many-services": [FEATURED_BENRI_TOOLS[3]],
+  "why-japanese-convenience-stores-feel-so-different": [FEATURED_BENRI_TOOLS[3]],
   "why-japanese-homes-feel-different-from-western-homes": [FEATURED_BENRI_TOOLS[4]],
   "why-japanese-toilets-have-so-many-buttons": [FEATURED_BENRI_TOOLS[3]],
 };
