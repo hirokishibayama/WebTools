@@ -4,14 +4,14 @@ export const imageCompressConfig: Omit<ToolDefinition, "loadComponent"> = {
   slug: "image-compress",
   name: "画像圧縮",
   description:
-    "PNG / JPEG / WebP をブラウザ内で圧縮。元サイズ・圧縮後サイズ・削減率を確認してダウンロード。",
+    "画像を軽量化して容量を小さく。PNG / JPEG / WebP をブラウザ内で圧縮し、元サイズ・圧縮後サイズ・削減率を確認してダウンロード。",
   category: "image",
-  keywords: ["画像圧縮", "PNG", "JPEG", "WebP", "容量削減"],
+  keywords: ["画像圧縮", "画像 軽量化", "容量を小さく", "PNG", "JPEG", "WebP", "容量削減", "写真 圧縮"],
   seo: {
-    title: "画像圧縮｜PNG・JPEG・WebPを無料で軽量化",
+    title: "画像の軽量化・圧縮｜PNG・JPEG・WebPの容量を無料で小さく",
     description:
-      "画像をブラウザ内で圧縮する無料ツール。PNG / JPEG / WebP対応。アップロード不要で、削減率を確認できます。",
-    h1: "画像圧縮ツール",
+      "画像を軽量化して容量を小さくする無料ツール。PNG / JPEG / WebP対応。写真をサーバーに送らずブラウザ内で圧縮し、削減率を確認してダウンロードできます。",
+    h1: "画像圧縮（軽量化）ツール",
   },
   howTo: [
     {
