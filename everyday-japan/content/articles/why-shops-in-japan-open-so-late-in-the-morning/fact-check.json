@@ -1,0 +1,51 @@
+{
+  "verdict": "pass-with-notes",
+  "claims_checked": [
+    {
+      "claim": "Typical urban shop hours are 10:00 a.m. to 8:00 p.m. every day; rural shops often close earlier, sometimes by 6 p.m.",
+      "status": "supported",
+      "note": "JNTO business hours page.",
+      "sources": [
+        "https://www.japan.travel/en/plan/business-hours-and-holidays/"
+      ]
+    },
+    {
+      "claim": "Many convenience stores operate 24 hours, even on holidays.",
+      "status": "supported",
+      "note": "JNTO.",
+      "sources": [
+        "https://www.japan.travel/en/plan/business-hours-and-holidays/"
+      ]
+    },
+    {
+      "claim": "The old Large-Scale Retail Store Act covered closing times and closing days of large stores; it was abolished and replaced by the Large-Scale Retail Store Location Act, effective June 1, 2000, focused on effects on the surrounding living environment.",
+      "status": "supported",
+      "note": "Hiroshima City answer page.",
+      "sources": [
+        "https://www.city.hiroshima.lg.jp/site/kaitou/8281.html"
+      ]
+    },
+    {
+      "claim": "Department stores open around 10:00 or 10:30; fashion shops often 10–11; supermarkets often 9–10.",
+      "status": "supported-hedged",
+      "note": "Typical patterns, written with 'often/around'; readers told to check store sites."
+    },
+    {
+      "claim": "Department store staff often bow to customers at opening.",
+      "status": "supported-hedged",
+      "note": "Common, widely described; written as 'often'."
+    },
+    {
+      "claim": "Morning demand is low because people are commuting; shopping peaks after work and on weekends.",
+      "status": "interpretation",
+      "note": "Presented as the main reason; reasonable and hedged, not a statistic."
+    }
+  ],
+  "caveats_about_absolutes": [
+    "Hours vary by store, area and season"
+  ],
+  "notes": [
+    "Human review required before publish",
+    "Written to match Search Console queries seen 2026-12"
+  ]
+}
