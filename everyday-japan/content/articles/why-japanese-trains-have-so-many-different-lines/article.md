@@ -1,6 +1,6 @@
 ---
 title: Why Japanese Trains Have So Many Different Lines
-seo_title: Why Japanese Trains Have So Many Different Lines
+seo_title: Why Japan Has So Many Train Lines (and Tokyo Has Two Subways)
 description: >-
   Tokyo and other Japanese cities stack JR, subways, and private railways in one
   station. Learn why so many companies and colors exist, how through-running
@@ -14,7 +14,7 @@ tags:
   - Tokyo subway
   - everyday Japan
 published_at: '2026-08-15'
-updated_at: '2026-08-15'
+updated_at: '2026-12-20'
 status: published
 hero_prompt: >-
   Documentary editorial photograph of a Japanese station concourse with multiple
@@ -143,6 +143,10 @@ Station numbering (letters plus numbers on subway maps) was added partly to help
 ---
 
 ## Japanese Train Lines FAQ
+
+### Why does Tokyo have two subway systems?
+
+Tokyo Metro and Toei grew up under different owners. Toei is run by the Tokyo Metropolitan Government. Tokyo Metro grew out of the Teito Rapid Transit Authority, a public body funded by the national government and Tokyo, and became a company in 2004. The two were never merged, so they keep separate lines, colors and fares, even though they share stations and an IC card works on both.
 
 ### Why are there so many train companies in Tokyo?
 

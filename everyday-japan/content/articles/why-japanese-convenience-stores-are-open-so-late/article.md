@@ -1,6 +1,6 @@
 ---
 title: Why Japanese Convenience Stores Are Open So Late
-seo_title: Why Japanese Convenience Stores Are Open So Late
+seo_title: Why Japanese Convenience Stores Are Open 24 Hours (and Why Some Now Close)
 description: >-
   Many Japanese konbini stay open late or all night—but not every store, and
   hours are shifting. Learn why night retail became ordinary, who actually uses
@@ -14,7 +14,7 @@ tags:
   - night life Japan
   - everyday Japan
 published_at: '2026-08-15'
-updated_at: '2026-08-15'
+updated_at: '2026-12-20'
 status: published
 hero_prompt: >-
   Documentary editorial photograph of a Japanese convenience store at night on a
