@@ -2,16 +2,16 @@ import type { ToolDefinition } from "@/tools/types";
 
 export const aiProofreadConfig: Omit<ToolDefinition, "loadComponent"> = {
   slug: "ai-proofread",
-  name: "AI文章校正",
+  name: "AI文章校正・推敲",
   description:
-    "誤字チェック、自然な文章への修正、ビジネス向け表現、敬語チェックをAIがサポート。",
+    "誤字脱字のチェック、読みやすい文章への推敲、ビジネス向けの言い回し、敬語チェックをAIが無料でサポート。",
   category: "ai",
-  keywords: ["文章校正", "誤字", "敬語", "ビジネスメール", "AI"],
+  keywords: ["文章校正", "推敲", "添削", "誤字脱字", "敬語", "ビジネスメール", "AI", "生成AI", "文章チェック"],
   seo: {
-    title: "AI文章校正｜誤字・敬語・ビジネス表現をチェック",
+    title: "AI文章校正・推敲ツール｜誤字脱字・敬語・言い回しを無料でチェック",
     description:
-      "無料のAI文章校正ツール。誤字脱字、自然な修正、ビジネス向け表現、敬語チェックに対応。",
-    h1: "AI文章校正ツール",
+      "無料のAI文章校正・推敲ツール。誤字脱字のチェック、読みやすい文章への手直し（推敲・添削）、ビジネスメールの言い回し、敬語チェックに対応。登録不要で使えます。",
+    h1: "AI文章校正・推敲ツール",
   },
   howTo: [
     {
