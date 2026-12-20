@@ -25,7 +25,7 @@ Later the same morning, a [drugstore](/why-japanese-drugstores-feel-like-mini-su
 
 Why do Japanese people wear masks for pollen?
 
-Because for a large share of the country, late winter and spring are allergy season — and allergy here has a household name: **kafunshō (花粉症)**, hay fever driven especially by Japanese cedar (*sugi*) and cypress (*hinoki*) pollen. A mask is one imperfect tool in a kit that also includes medicine, eye care, laundry habits, and calendar planning. It is not the whole story of [mask use when people do not look sick](/why-japanese-people-wear-masks-even-when-not-sick), and it is not the same story as [masks that lingered after COVID](/why-japanese-people-still-wear-masks-after-covid). This article stays with pollen.
+Because for a large share of the country, late winter and spring are allergy season — and allergy here has a household name: **kafunshō (花粉症)**, hay fever driven especially by Japanese cedar (*sugi*) and cypress (*hinoki*) pollen. A mask is one imperfect tool in a kit that also includes medicine, eye care, laundry habits, and calendar planning. It is not the whole story of [mask use when people do not look sick](/why-japanese-people-wear-masks-even-when-not-sick), and it is not the same story as [masks that lingered after COVID](/why-japanese-people-wear-masks-even-when-not-sick). This article stays with pollen.
 
 ---
 
@@ -119,7 +119,7 @@ A few disposable masks, lubricating eye drops, and any medication you already us
 
 ### Do not assume every mask is about COVID
 
-In pollen months, allergy is often the simpler read. Curiosity is fine; panic is not. For the wider mask stack — courtesy, flu, habit — use the [general mask explainer](/why-japanese-people-wear-masks-even-when-not-sick) and the [post-COVID persistence piece](/why-japanese-people-still-wear-masks-after-covid).
+In pollen months, allergy is often the simpler read. Curiosity is fine; panic is not. For the wider mask stack — courtesy, flu, habit — use the [general mask explainer](/why-japanese-people-wear-masks-even-when-not-sick) and the [post-COVID persistence piece](/why-japanese-people-wear-masks-even-when-not-sick).
 
 ### Check pollen forecasts the way you check rain
 

@@ -52,7 +52,7 @@ You will see the same family of movement doing different jobs: a clerk dipping w
 
 **Fact vs interpretation:** There is no law requiring you to bow back, and no official tourist angle. The useful interpretation is that bows have a social size. Your job is to show you received this one — not to reproduce a textbook diagram.
 
-[People still bow in daily life](/do-japanese-people-still-bow-every-day) in shops, stations, and introductions. Friends often barely nod. Your response should track the setting, not a national costume.
+[People still bow in daily life](/why-japanese-people-bow-instead-of-shaking-hands) in shops, stations, and introductions. Friends often barely nod. Your response should track the setting, not a national costume.
 
 ---
 
@@ -82,7 +82,7 @@ Pausing and facing them is the other half. Bowing while walking, turning away, o
 
 Eye contact is not a forbidden zone. There is no rule that you must look at the floor and never at the person. People typically face each other. During a deeper dip the gaze falls because the head is down — physics, not a ban. For the small nod you will use most of the day, looking at them, dipping, and looking back up is ordinary. Invented eye rules make visitors stiffer, which is the opposite of a receipt.
 
-Handshakes sit on a parallel track. When someone [offers a hand to a foreigner](/do-japanese-people-shake-hands-with-foreigners), they have often already chosen the mixed greeting. Take the hand. A small nod during the shake is enough. A deep bow with an arm out is how people bump heads. Meeting the hand is the useful half.
+Handshakes sit on a parallel track. When someone offers a hand to a foreigner, they have often already chosen the mixed greeting. Take the hand. A small nod during the shake is enough. A deep bow with an arm out is how people bump heads. Meeting the hand is the useful half.
 
 **Fact vs interpretation:** Matching is not “copy the exact angle.” It is staying in the same social size. Japanese greetings work like volume knobs. You do not need to hit a frequency. You also do not need to blast or go silent.
 
@@ -90,7 +90,7 @@ Handshakes sit on a parallel track. When someone [offers a hand to a foreigner](
 
 ## Shop, Hotel, Host, Apology, Handshake
 
-**Convenience store, 8 p.m.** The clerk bows as they hand the bag and say thanks. A smile and a small nod, maybe *arigatō*, is plenty. Walking out without nodding is also fine. The bow was part of closing the sale, the same family as the [thanks that rides with *arigatō*](/why-japanese-people-bow-when-saying-thank-you).
+**Convenience store, 8 p.m.** The clerk bows as they hand the bag and say thanks. A smile and a small nod, maybe *arigatō*, is plenty. Walking out without nodding is also fine. The bow was part of closing the sale, the same family as the [thanks that rides with *arigatō*](/why-japanese-people-bow-instead-of-shaking-hands).
 
 **Hotel front desk.** Staff often bow when you approach and again when the interaction ends. Pause at the counter. Face them. Return something in the same small range. You do not need to bow to the elevator afterward.
 
@@ -98,9 +98,9 @@ Handshakes sit on a parallel track. When someone [offers a hand to a foreigner](
 
 **Thanks.** A clerk, a driver, or a friend thanks you with a dip. Receive it. You are not required to out-thank them. A deeper return bow can restart the cycle you were trying to close.
 
-**Apology.** If the wrong dish arrives, or a booking is missing, you may see a longer hold and language such as *mōshiwake gozaimasen*. The [apology bow](/why-japanese-people-bow-when-saying-sorry) is doing social work: we recognize the inconvenience. A slightly longer nod than a shop thanks shows you received it; then let them fix the thing. Nodding is not accepting legal blame, signing a waiver, or agreeing the matter is closed in a contractual sense. Everyday apology in a shop is not a courtroom. It is a receipt so the conversation can continue into the solution.
+**Apology.** If the wrong dish arrives, or a booking is missing, you may see a longer hold and language such as *mōshiwake gozaimasen*. The [apology bow](/why-japanese-people-bow-instead-of-shaking-hands) is doing social work: we recognize the inconvenience. A slightly longer nod than a shop thanks shows you received it; then let them fix the thing. Nodding is not accepting legal blame, signing a waiver, or agreeing the matter is closed in a contractual sense. Everyday apology in a shop is not a courtroom. It is a receipt so the conversation can continue into the solution.
 
-**Hybrid handshake.** A guide, a business contact, or a hotel manager may bow and extend a hand. Take the hand if it is offered. Do not freeze between the two gestures, and do not try to win the bow. The mixed-greeting question belongs in more detail [when Japanese people shake hands with foreigners](/do-japanese-people-shake-hands-with-foreigners); the protocol here is: hand offered, shake; no hand, small match.
+**Hybrid handshake.** A guide, a business contact, or a hotel manager may bow and extend a hand. Take the hand if it is offered. Do not freeze between the two gestures, and do not try to win the bow. The mixed-greeting question belongs in more detail when Japanese people shake hands with foreigners; the protocol here is: hand offered, shake; no hand, small match.
 
 **Train staff bowing to a car.** You are not the addressee. Do not bow from your seat.
 
@@ -158,7 +158,7 @@ Complete the receipt late if they are still facing you: a small nod now. If they
 
 ### What if they offer a handshake too?
 
-Take the hand. That is the mixed greeting. Details live in the article on [whether Japanese people shake hands with foreigners](/do-japanese-people-shake-hands-with-foreigners); do not fight the offered hand with a deep bow.
+Take the hand. That is the mixed greeting. Details live in the article on whether Japanese people shake hands with foreigners; do not fight the offered hand with a deep bow.
 
 ### If I nod at an apology, am I accepting blame?
 

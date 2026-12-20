@@ -11,7 +11,7 @@ tags:
   - everyday Japan
   - public health
 published_at: "2026-08-06"
-updated_at: "2026-08-06"
+updated_at: "2026-12-20"
 status: "published"
 hero_prompt: "Documentary editorial photograph on a quiet Tokyo commuter train in early spring: a few passengers wearing white surgical-style masks alongside others without, soft morning light through windows, candid and realistic, muted neutral tones, no staged poses, no stereotypes, no visible brand logos, no text, 16:9."
 og_image: "/why-japanese-people-wear-masks-even-when-not-sick/opengraph-image"
@@ -59,7 +59,7 @@ In spring, when cedar and cypress pollen counts rise, pharmacies restock mask di
 
 In winter, the logic shifts. Colds and flu circulate, and some people wear masks when they feel slightly unwell — not because they believe a mask fully protects them, but because it signals a basic awareness that respiratory symptoms can affect people nearby. The feeling is often closer to “I do not want to spread this” than “I am terrified of getting sick.”
 
-After COVID-19, mask use became more widespread and more normalized across age groups. As official guidance relaxed, usage declined in many settings, but it did not return to pre-2020 levels for everyone. Some people continued wearing masks on crowded trains. Others stopped entirely. Both choices are ordinary. For the post-peak “still wearing them” question, see [why Japanese people still wear masks after COVID](/why-japanese-people-still-wear-masks-after-covid).
+After COVID-19, mask use became more widespread and more normalized across age groups. As official guidance relaxed, usage declined in many settings, but it did not return to pre-2020 levels for everyone. Some people continued wearing masks on crowded trains. Others stopped entirely. Both choices are ordinary. For the post-peak “still wearing them” question, see why Japanese people still wear masks after COVID.
 
 From inside daily life, mask-wearing is rarely analyzed as “Japanese culture.” It is simply one option among several — along with allergy medicine, hand washing, staying home when feverish, and opening windows for ventilation. What can look like a uniform national habit to visitors often feels, to locals, like a situational tool used when the season or the crowd calls for it.
 
@@ -132,6 +132,15 @@ Masks can muffle speech slightly. Speak a little more slowly, use simple words, 
 ---
 
 ---
+
+## Why Masks Stayed After COVID
+
+Japan's government stopped recommending masks as a general rule on March 13, 2023, and left the choice to each person. Many people kept wearing them anyway.
+
+- **The habit was older than COVID.** Masks were common in winter and hay fever season long before 2020, so taking them off was the change, not putting them on.
+- **Hay fever.** Spring pollen keeps masks on many faces from February into April. [Masks for pollen](/why-japanese-people-wear-masks-for-pollen) has the details.
+- **Comfort and privacy.** Some people like a mask on a crowded train, on a cold morning, or on a day without makeup.
+- **No pressure either way.** As a visitor, you can wear one or not. Hospitals and some clinics may still ask for one.
 
 ## How Japanese People Experience This
 
