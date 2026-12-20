@@ -6,6 +6,8 @@ import { SisterSiteLinks } from "@/components/SisterSiteLinks";
 import { AdSlot } from "@/components/ads/AdSlot";
 import { getArticle, listArticleSlugs } from "@/lib/articles";
 import { getRelatedToolsForArticle } from "@/lib/cross-links";
+import { getRelatedArticles } from "@/lib/related-articles";
+import { RelatedArticles } from "@/components/RelatedArticles";
 
 export function generateStaticParams() {
   return listArticleSlugs().map((slug) => ({ slug }));
@@ -72,6 +74,7 @@ export default async function ArticlePage({
   });
 
   const relatedTools = getRelatedToolsForArticle(slug);
+  const relatedArticles = getRelatedArticles(slug);
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -115,6 +118,8 @@ export default async function ArticlePage({
             </p>
             <Link href="/">← Back to Everyday Japan</Link>
           </footer>
+
+          <RelatedArticles articles={relatedArticles} />
 
           <AdSlot slot="bottom" />
 
