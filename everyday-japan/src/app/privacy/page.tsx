@@ -70,6 +70,15 @@ export default function PrivacyPage() {
               aggregated statistics. You can block cookies in your browser settings.
             </p>
 
+            <h2 id="affiliate-links">Affiliate links</h2>
+            <p>
+              Some articles include links to travel booking sites such as Klook and GetYourGuide.
+              These are affiliate links, provided through Travelpayouts: if you book through them,
+              Everyday Japan may earn a small commission at no extra cost to you. To track this, a
+              Travelpayouts script runs on our pages and the booking sites may set cookies. We only
+              add these links where they fit the article.
+            </p>
+
             <h2>Links to other sites</h2>
             <p>
               Articles may link to other websites, including our sister site of free utility tools.
@@ -81,7 +90,7 @@ export default function PrivacyPage() {
               We may update this policy from time to time. The latest version is always on this
               page.
             </p>
-            <p>Last updated: December 14, 2026</p>
+            <p>Last updated: December 21, 2026</p>
           </div>
           <footer className="article-footer">
             <Link href="/">← Back to Everyday Japan</Link>

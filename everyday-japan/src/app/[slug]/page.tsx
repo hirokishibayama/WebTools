@@ -8,6 +8,8 @@ import { getArticle, listArticleSlugs } from "@/lib/articles";
 import { getRelatedToolsForArticle } from "@/lib/cross-links";
 import { getRelatedArticles } from "@/lib/related-articles";
 import { RelatedArticles } from "@/components/RelatedArticles";
+import { TripLinks } from "@/components/affiliate/TripLinks";
+import { getTripLinks } from "@/lib/trip-links";
 
 export function generateStaticParams() {
   return listArticleSlugs().map((slug) => ({ slug }));
@@ -75,6 +77,7 @@ export default async function ArticlePage({
 
   const relatedTools = getRelatedToolsForArticle(slug);
   const relatedArticles = getRelatedArticles(slug);
+  const tripLinks = getTripLinks(slug);
 
   const articleSchema = {
     "@context": "https://schema.org",
@@ -118,6 +121,8 @@ export default async function ArticlePage({
             </p>
             <Link href="/">← Back to Everyday Japan</Link>
           </footer>
+
+          <TripLinks links={tripLinks} />
 
           <RelatedArticles articles={relatedArticles} />
 

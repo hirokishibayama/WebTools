@@ -340,3 +340,10 @@ a {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 12px;
 }
+
+.trip-links .trip-links-disclosure {
+  margin: 12px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--muted);
+}
