@@ -72,10 +72,10 @@ export default function PrivacyPage() {
 
             <h2 id="affiliate-links">Affiliate links</h2>
             <p>
-              Some articles include links to travel booking sites such as Klook and GetYourGuide.
-              These are affiliate links, provided through Travelpayouts: if you book through them,
+              Some articles include links to travel booking sites such as Klook, GetYourGuide, KKday,
+              and Pelago. These are affiliate links, provided through Travelpayouts and impact.com: if you book through them,
               Everyday Japan may earn a small commission at no extra cost to you. To track this, a
-              Travelpayouts script runs on our pages and the booking sites may set cookies. We only
+              Travelpayouts script runs on our pages, links may pass through a tracking address, and the booking sites may set cookies. We only
               add these links where they fit the article.
             </p>
 
