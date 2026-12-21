@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { AdSenseScript } from "@/components/ads/AdSenseScript";
 import { Analytics } from "@/components/analytics/Analytics";
+import { TravelpayoutsScript } from "@/components/affiliate/TravelpayoutsScript";
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ??
@@ -38,6 +39,7 @@ export default function RootLayout({
         {children}
         <AdSenseScript />
         <Analytics />
+        <TravelpayoutsScript />
       </body>
     </html>
   );
