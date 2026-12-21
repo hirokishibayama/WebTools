@@ -130,6 +130,7 @@ Ryokan large baths sit in between. You may be a paying guest among other guests,
 - **Shower thoughtfully during busy hours.** Do not block multiple shower heads with luggage-sized toiletry kits.
 - **Dry off before returning to the changing room** enough that you do not soak the tatami or carpet if present.
 - **Read posted health restrictions** without assuming every rule is aimed at foreigners personally.
+- **For a first onsen, a guided day trip can take the guesswork out.** Hakone is the usual choice from Tokyo; [Hakone onsen tours](https://www.getyourguide.com/hakone-onsen-l225587/) often include bath entry and someone to explain the routine.
 
 If you only remember one sentence: **the tub is for soaking cleaned bodies, not for washing dirty ones.**
 

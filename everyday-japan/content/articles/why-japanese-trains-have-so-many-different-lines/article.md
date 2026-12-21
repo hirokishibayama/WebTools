@@ -140,6 +140,8 @@ Station numbering (letters plus numbers on subway maps) was added partly to help
 
 **Limited express vs local is a second overlay.** Private railways sell reserved limited-express seats on the same corridor as stopping trains. The line name stays; the product changes. Buy the right ticket type, not only the right color.
 
+**A JR pass covers JR, not the whole patchwork.** If your trip includes several long JR rides, such as Tokyo to Kyoto and back, it is worth pricing a [Japan Rail Pass](https://www.klook.com/activity/1420-7-day-whole-japan-rail-pass-jr-pass/) against single tickets. Subways and private railways still need your IC card.
+
 ---
 
 ## Japanese Train Lines FAQ

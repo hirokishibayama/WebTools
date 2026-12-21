@@ -9,7 +9,7 @@ import { getRelatedToolsForArticle } from "@/lib/cross-links";
 import { getRelatedArticles } from "@/lib/related-articles";
 import { RelatedArticles } from "@/components/RelatedArticles";
 import { TripLinks } from "@/components/affiliate/TripLinks";
-import { getTripLinks } from "@/lib/trip-links";
+import { getTripLinks, isAffiliateHref } from "@/lib/trip-links";
 
 export function generateStaticParams() {
   return listArticleSlugs().map((slug) => ({ slug }));
@@ -67,11 +67,16 @@ export default async function ArticlePage({
   const { content } = await compileMDX({
     source: article.content,
     components: {
-      a: ({ href, children }) => (
-        <a href={href} rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}>
-          {children}
-        </a>
-      ),
+      a: ({ href, children }) =>
+        isAffiliateHref(href) ? (
+          <a href={href} target="_blank" rel="sponsored noopener noreferrer">
+            {children}
+          </a>
+        ) : (
+          <a href={href} rel={href?.startsWith("http") ? "noopener noreferrer" : undefined}>
+            {children}
+          </a>
+        ),
     },
   });
 
@@ -108,6 +113,7 @@ export default async function ArticlePage({
             <p className="mb-4 text-sm text-[var(--muted)]">Status: {article.meta.status} (preview)</p>
           )}
           <div className="article-content">{content}</div>
+          <TripLinks links={tripLinks} />
           <AdSlot slot="in-article" />
           <footer className="article-footer">
             <p>
@@ -121,8 +127,6 @@ export default async function ArticlePage({
             </p>
             <Link href="/">← Back to Everyday Japan</Link>
           </footer>
-
-          <TripLinks links={tripLinks} />
 
           <RelatedArticles articles={relatedArticles} />
 
