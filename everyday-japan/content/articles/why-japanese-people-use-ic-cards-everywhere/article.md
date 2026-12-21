@@ -132,7 +132,7 @@ Foreign-issued cards and tourist IC products add another layer. A welcome card c
 
 ## Visitor Tips Without Overconfidence
 
-- **Get a card or mobile IC you can charge**, and keep enough balance for a day of trains plus snacks.
+- **Get a card or mobile IC you can charge**, and keep enough balance for a day of trains plus snacks. If you would rather not hunt for a ticket machine after a long flight, you can [order a Suica card online before your trip](https://www.klook.com/activity/16917-suica-ic-card-tokyo/) and pick it up at the airport.
 - **Carry some cash anyway.** Dual carry is how many locals move through mixed retail.
 - **Look for the IC mark** on gates, buses, vending machines, and registers — absence of a mark is information.
 - **Charge before last trains and rural legs**, where machines may be fewer or closing approaches.

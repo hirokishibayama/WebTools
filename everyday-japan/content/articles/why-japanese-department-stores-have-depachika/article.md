@@ -133,6 +133,7 @@ Prepared foods for tonight sit beside gift foods for tomorrow. That adjacency is
 - **Do not confuse it with a food court only.** Some floors have eat-in corners; many purchases are takeaway.
 - **Compare with supermarket sozai** before assuming depachika is the everyday default price.
 - **Keep small bills or a working IC/credit option ready**; queues move fast at peak times.
+- **If the maze feels like too much on day one,** a [Tokyo food tour](https://www.getyourguide.com/tokyo-l193/local-food-tours-tc532/) with a local guide often includes a depachika stop and explains what to try.
 
 If you only remember one sentence: **the basement is where department stores sell dinner and gifts at commute speed.**
 

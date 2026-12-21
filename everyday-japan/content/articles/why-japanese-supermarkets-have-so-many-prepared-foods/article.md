@@ -199,6 +199,7 @@ Supermarkets near major stations may see heavy evening traffic from commuters gr
 5. **Bring a bag** and expect packaging; ask about bag charges where relevant.
 6. **Do not assume every fried item is a full meal.** Sides are sides; calories add up.
 7. **Use hotel microwaves carefully** — some packs are ready-to-eat cold; others need heating.
+8. **Want a guided first taste?** A [Tokyo local food tour](https://www.getyourguide.com/tokyo-l193/local-food-tours-tc532/) is an easy way to try sozai-style dishes with someone who can read the labels.
 
 If you only want snacks, konbini may be enough. If you want dinner variety for a few people, supermarket *sozai* often wins on volume.
 
