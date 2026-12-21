@@ -34,12 +34,12 @@ export default function RootLayout({
           name="impact-site-verification"
           {...{ value: "a8429463-9031-44ef-be6b-31898dc20192" }}
         />
+        <TravelpayoutsScript />
       </head>
       <body className="min-h-screen antialiased">
         {children}
         <AdSenseScript />
         <Analytics />
-        <TravelpayoutsScript />
       </body>
     </html>
   );
