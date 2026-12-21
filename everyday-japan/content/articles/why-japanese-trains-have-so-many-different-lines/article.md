@@ -148,7 +148,7 @@ Station numbering (letters plus numbers on subway maps) was added partly to help
 
 ### Why does Tokyo have two subway systems?
 
-Tokyo Metro and Toei grew up under different owners. Toei is run by the Tokyo Metropolitan Government. Tokyo Metro grew out of the Teito Rapid Transit Authority, a public body funded by the national government and Tokyo, and became a company in 2004. The two were never merged, so they keep separate lines, colors and fares, even though they share stations and an IC card works on both.
+Tokyo Metro and Toei grew up under different owners. Toei is run by the Tokyo Metropolitan Government. Tokyo Metro grew out of the Teito Rapid Transit Authority, a public body funded by the national government and Tokyo, and became a company in 2004. The two were never merged, so they keep separate lines, colors and fares, even though they share stations and an IC card works on both. For visitors riding a lot in one or two days, the [Tokyo Subway Ticket](https://kkdayjp.pxf.io/3kndQX?u=https%3A%2F%2Fwww.kkday.com%2Fen-us%2Fproduct%2F5989-24-48-72-hr-tokyo-subway-ticket-japan) covers both systems for 24 to 72 hours, though not JR.
 
 ### Why are there so many train companies in Tokyo?
 
