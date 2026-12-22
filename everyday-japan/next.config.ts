@@ -18,14 +18,36 @@ const LEGACY_ARTICLE_REDIRECTS: Array<[string, string]> = [
   ["why-japanese-convenience-stores-have-so-many-services", "why-japanese-convenience-stores-feel-so-different"],
 ];
 
+// The site moved from the shared vercel.app address to its own domain (Dec 2026).
+// Every request to the old production host goes permanently to the same path on
+// the new domain, so Google can move its signals over (Search Console change of address).
+const OLD_HOST = "everyday-japan.vercel.app";
+const NEW_ORIGIN = "https://everyday-japan.jp";
+const onOldHost = [{ type: "host" as const, value: OLD_HOST }];
+
 const nextConfig: NextConfig = {
   pageExtensions: ["ts", "tsx", "md", "mdx"],
   async redirects() {
-    return LEGACY_ARTICLE_REDIRECTS.map(([from, to]) => ({
-      source: `/${from}`,
-      destination: `/${to}`,
-      permanent: true,
-    }));
+    return [
+      // Old host + legacy slug: go straight to the final page in one hop.
+      ...LEGACY_ARTICLE_REDIRECTS.map(([from, to]) => ({
+        source: `/${from}`,
+        has: onOldHost,
+        destination: `${NEW_ORIGIN}/${to}`,
+        permanent: true,
+      })),
+      {
+        source: "/:path*",
+        has: onOldHost,
+        destination: `${NEW_ORIGIN}/:path*`,
+        permanent: true,
+      },
+      ...LEGACY_ARTICLE_REDIRECTS.map(([from, to]) => ({
+        source: `/${from}`,
+        destination: `/${to}`,
+        permanent: true,
+      })),
+    ];
   },
 };
 
