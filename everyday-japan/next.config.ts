@@ -21,6 +21,8 @@ const LEGACY_ARTICLE_REDIRECTS: Array<[string, string]> = [
 // The site moved from the shared vercel.app address to its own domain (Dec 2026).
 // Every request to the old production host goes permanently to the same path on
 // the new domain, so Google can move its signals over (Search Console change of address).
+// These use an explicit 301 rather than Next.js's default 308 for `permanent`,
+// because Search Console's change of address check asks for 301 redirects.
 const OLD_HOST = "everyday-japan.vercel.app";
 const NEW_ORIGIN = "https://everyday-japan.jp";
 const onOldHost = [{ type: "host" as const, value: OLD_HOST }];
@@ -34,13 +36,13 @@ const nextConfig: NextConfig = {
         source: `/${from}`,
         has: onOldHost,
         destination: `${NEW_ORIGIN}/${to}`,
-        permanent: true,
+        statusCode: 301,
       })),
       {
         source: "/:path*",
         has: onOldHost,
         destination: `${NEW_ORIGIN}/:path*`,
-        permanent: true,
+        statusCode: 301,
       },
       ...LEGACY_ARTICLE_REDIRECTS.map(([from, to]) => ({
         source: `/${from}`,
