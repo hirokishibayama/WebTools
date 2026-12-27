@@ -14,6 +14,7 @@ import { gensenChoshuConfig } from "@/tools/gensen-choshu/config";
 import { tsuboHeibeiConfig } from "@/tools/tsubo-heibei/config";
 import { inchCmConfig } from "@/tools/inch-cm/config";
 import { waribikiKeisanConfig } from "@/tools/waribiki-keisan/config";
+import { kaigyoSakujoConfig } from "@/tools/kaigyo-sakujo/config";
 
 /**
  * Central tool registry.
@@ -80,6 +81,10 @@ export const tools: ToolDefinition[] = [
   {
     ...waribikiKeisanConfig,
     loadComponent: () => import("@/tools/waribiki-keisan/component"),
+  },
+  {
+    ...kaigyoSakujoConfig,
+    loadComponent: () => import("@/tools/kaigyo-sakujo/component"),
   },
 ];
 
