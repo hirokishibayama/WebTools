@@ -3,12 +3,12 @@
 import Script from "next/script";
 
 /**
- * Google tag shared by Benri Toolbox and Everyday Japan.
+ * Google tag for Everyday Japan (its own GA4 property, separate from Benri Toolbox).
  * NEXT_PUBLIC_GOOGLE_TAG_ID (or the older NEXT_PUBLIC_GA_MEASUREMENT_ID) overrides the default.
  * - GTM-/GT- container IDs load gtm.js, as in the snippet Google Analytics gives for this property.
  * - G- measurement IDs load gtag.js and send a config call.
  */
-const DEFAULT_GOOGLE_TAG_ID = "GTM-T8HJSR8Z";
+const DEFAULT_GOOGLE_TAG_ID = "G-ST4SQZGPN4";
 
 const TAG_ID =
   process.env.NEXT_PUBLIC_GOOGLE_TAG_ID?.trim() ||
